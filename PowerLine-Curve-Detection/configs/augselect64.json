@@ -1,0 +1,58 @@
+{
+  "purpose": "M3A 64/22 augmentation + detection-based checkpoint selection, single seed pilot",
+  "protocol_version": "m3a_detection_v1",
+  "representation": "bezier_4",
+  "seed": 0,
+  "dim": 128,
+  "queries": 64,
+  "slots": 5,
+  "freeze_backbone": false,
+  "epochs": 100,
+  "eval_every_epochs": 5,
+  "lr": 0.0003,
+  "backbone_lr": 3e-05,
+  "warmup_epochs": 5,
+  "final_lr_fraction": 0.1,
+  "weight_decay": 0.0001,
+  "batch_size": 1,
+  "gradient_clip_norm": 1.0,
+  "amp": true,
+  "confidence": 0.5,
+  "augmentation": {
+    "version": "flip_photo_v1",
+    "horizontal_flip_probability": 0.5,
+    "photometric_probability": 0.8,
+    "brightness": [
+      0.85,
+      1.15
+    ],
+    "contrast": [
+      0.85,
+      1.15
+    ],
+    "saturation": [
+      0.9,
+      1.1
+    ],
+    "gamma": [
+      0.9,
+      1.1
+    ],
+    "excluded": "no crop, resize, vertical flip, blur, noise, erasing or synthetic occlusion",
+    "randomness": "numpy local RNG seed + epoch*1000003 + sorted train index; same for both representations"
+  },
+  "batchnorm": "fixed ImageNet running statistics; affine parameters trainable",
+  "checkpoint_selection": "lexicographic maximum: val instance F1@4px, val instance F1@8px, negative val loss; earlier epoch wins exact tie; every 5 epochs",
+  "initialization": "fresh ImageNet ResNet18 and seed 0 heads; no four-image checkpoint",
+  "detection_thresholds_px": [
+    2,
+    4,
+    8
+  ],
+  "fragment_match": "bidirectional mean distance <= threshold, pooled p95 <= 2*threshold, max endpoint error <= 2*threshold; orientation invariant",
+  "instance_match": "exact active fragment count, with one-to-one valid matching of every fragment; one-to-one maximum-cardinality matching of instances",
+  "metric_note": "Engineering localization tolerances, not guaranteed safe relative to neighboring wire spacing. Report all thresholds; no AP claim.",
+  "experiment_version": "m3a_augselect_v1",
+  "selection_metric": "instance_f1_4px",
+  "save_each_validation_checkpoint": true
+}

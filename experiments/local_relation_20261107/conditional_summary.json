@@ -1,0 +1,12 @@
+{
+  "candidate_pairs": 2521,
+  "positive_pairs": 1974,
+  "consecutive_cut_pairs": 1276,
+  "consecutive_cut_pairs_in_candidates": 1269,
+  "pair_tp": 1920,
+  "pair_fp": 13,
+  "pair_fn": 54,
+  "rejected_pairs": 588,
+  "selected_links": 1257,
+  "correct_identity_links": 1252
+}

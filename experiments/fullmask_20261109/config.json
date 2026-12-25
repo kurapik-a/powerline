@@ -1,0 +1,16 @@
+{
+  "seed": 0,
+  "pretrain_epochs": 5,
+  "full_pool": 1490,
+  "updates_each": 935,
+  "fine_epochs": [
+    100,
+    100
+  ],
+  "architecture": "unchanged LocalDetector",
+  "pretrain_targets": "auto_suggested mask skeleton heat only",
+  "conflict_weight": 0.5,
+  "threshold": 0.35,
+  "min_path": 12,
+  "plan_sha256": "91efd49fbb6635a476828fe8ca216a375c5d228a656e388cb5f98dbc2f1a1c1e"
+}

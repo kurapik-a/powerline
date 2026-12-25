@@ -1,0 +1,60 @@
+{
+  "manual_protected_unchanged": true,
+  "protected_count": 699,
+  "all_1492_image_mask_hashes_unchanged": true,
+  "training_only_original_train": true,
+  "test_geometry_read": false,
+  "completed_runs": [
+    "full_ep10_seed0",
+    "full_ep10_seed1",
+    "full_ep10_seed2",
+    "full_ep5_seed0",
+    "full_ep5_seed1",
+    "full_ep5_seed2",
+    "small_ep10_seed0",
+    "small_ep10_seed1",
+    "small_ep10_seed2",
+    "small_ep5_seed0",
+    "small_ep5_seed1",
+    "small_ep5_seed2"
+  ],
+  "paired_checks": {
+    "small_ep10_seed0_vs_full_ep10_seed0": {
+      "same_initial_model": true,
+      "shared_fine_input_plan": true,
+      "equal_pretrain_updates": 1870,
+      "equal_fine_updates": 1600
+    },
+    "small_ep10_seed1_vs_full_ep10_seed1": {
+      "same_initial_model": true,
+      "shared_fine_input_plan": true,
+      "equal_pretrain_updates": 1870,
+      "equal_fine_updates": 1600
+    },
+    "small_ep10_seed2_vs_full_ep10_seed2": {
+      "same_initial_model": true,
+      "shared_fine_input_plan": true,
+      "equal_pretrain_updates": 1870,
+      "equal_fine_updates": 1600
+    },
+    "small_ep5_seed0_vs_full_ep5_seed0": {
+      "same_initial_model": true,
+      "shared_fine_input_plan": true,
+      "equal_pretrain_updates": 935,
+      "equal_fine_updates": 1600
+    },
+    "small_ep5_seed1_vs_full_ep5_seed1": {
+      "same_initial_model": true,
+      "shared_fine_input_plan": true,
+      "equal_pretrain_updates": 935,
+      "equal_fine_updates": 1600
+    },
+    "small_ep5_seed2_vs_full_ep5_seed2": {
+      "same_initial_model": true,
+      "shared_fine_input_plan": true,
+      "equal_pretrain_updates": 935,
+      "equal_fine_updates": 1600
+    }
+  },
+  "complete": true
+}

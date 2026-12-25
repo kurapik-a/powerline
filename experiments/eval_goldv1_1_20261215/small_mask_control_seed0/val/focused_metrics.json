@@ -1,0 +1,20 @@
+{
+  "empty_images": [
+    {
+      "image_id": "snow_14_2_1",
+      "paths": 12,
+      "sample_points": 268,
+      "arc_length_px": 251.7798916108025
+    },
+    {
+      "image_id": "snow_15_2_1",
+      "paths": 7,
+      "sample_points": 385,
+      "arc_length_px": 373.6031031748573
+    }
+  ],
+  "empty_arc_length_px": 625.3829947856598,
+  "short_fragments": 34,
+  "short_near_total_misses": 3,
+  "short_majority_misses": 6
+}

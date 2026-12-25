@@ -1,0 +1,7 @@
+﻿pretrain_epochs,seed,delta_precision4_pp,delta_recall4_pp,delta_short_recall4_pp,delta_near_total_misses,delta_majority_misses,delta_empty_false_paths,delta_empty_arc_length_px
+ep5,0,1.1775,-0.2341,-6.4179,0,2,-107,-1816.19
+ep5,1,0.3529,0.1318,0.6627,-2,1,-25,-481.34
+ep5,2,-0.3119,0.5716,3.3136,-1,0,-8,-79.92
+ep10,0,4.2112,0.5353,1.744,0,-1,-176,-4446.24
+ep10,1,-0.4555,0.6546,3.1043,-3,-2,0,-33.85
+ep10,2,1.2074,0.8171,1.8486,-1,-1,1,-1435.34

@@ -1,0 +1,6 @@
+{
+  "gold_release_hashes_match": true,
+  "manual_annotations_match_release": true,
+  "exported_train_val_images": 86,
+  "test_labels_exported": 0
+}

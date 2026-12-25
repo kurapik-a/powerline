@@ -1,0 +1,8 @@
+{
+  "initial_output_max_difference": 0.0,
+  "new_contrast_grad_sum": 2.7871460914611816,
+  "new_context_grad_sum": 0.4081265926361084,
+  "empty_loss_finite": true,
+  "source_rgb_unchanged": true,
+  "coordinates_unchanged": "photometric only; crop is shared by RGB and all target maps"
+}

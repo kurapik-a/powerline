@@ -1,0 +1,514 @@
+[
+  {
+    "image_id": "1364_20240519_173100_1_0_2_1",
+    "manual_instances": 4,
+    "manual_points": 2151,
+    "manual_points_near_mask2": 2151,
+    "skeleton_points": 1891,
+    "skeleton_points_near_manual4": 1891
+  },
+  {
+    "image_id": "1373_20240519_190215_2_0_2_1",
+    "manual_instances": 7,
+    "manual_points": 3585,
+    "manual_points_near_mask2": 3585,
+    "skeleton_points": 3519,
+    "skeleton_points_near_manual4": 3519
+  },
+  {
+    "image_id": "1406_20240520_013215_2_0_2_1",
+    "manual_instances": 6,
+    "manual_points": 887,
+    "manual_points_near_mask2": 887,
+    "skeleton_points": 852,
+    "skeleton_points_near_manual4": 851
+  },
+  {
+    "image_id": "1417_20240519_213215_2_0_2_1",
+    "manual_instances": 5,
+    "manual_points": 3307,
+    "manual_points_near_mask2": 3307,
+    "skeleton_points": 3226,
+    "skeleton_points_near_manual4": 3226
+  },
+  {
+    "image_id": "1420_20240520_020214_2_0_2_1",
+    "manual_instances": 5,
+    "manual_points": 3281,
+    "manual_points_near_mask2": 3281,
+    "skeleton_points": 3226,
+    "skeleton_points_near_manual4": 3226
+  },
+  {
+    "image_id": "146_20240519_003214_2_0_2_1",
+    "manual_instances": 19,
+    "manual_points": 6385,
+    "manual_points_near_mask2": 6385,
+    "skeleton_points": 5957,
+    "skeleton_points_near_manual4": 5956
+  },
+  {
+    "image_id": "1711_20240520_133101_1_0_2_1",
+    "manual_instances": 6,
+    "manual_points": 1462,
+    "manual_points_near_mask2": 1462,
+    "skeleton_points": 1340,
+    "skeleton_points_near_manual4": 1340
+  },
+  {
+    "image_id": "1740_20240519_023214_2_0_2_1",
+    "manual_instances": 13,
+    "manual_points": 6021,
+    "manual_points_near_mask2": 6021,
+    "skeleton_points": 5523,
+    "skeleton_points_near_manual4": 5523
+  },
+  {
+    "image_id": "1782_20240519_083101_1_0_2_1",
+    "manual_instances": 13,
+    "manual_points": 5287,
+    "manual_points_near_mask2": 5287,
+    "skeleton_points": 5084,
+    "skeleton_points_near_manual4": 5084
+  },
+  {
+    "image_id": "1898_20240519_173101_1_0_2_1",
+    "manual_instances": 6,
+    "manual_points": 2873,
+    "manual_points_near_mask2": 2873,
+    "skeleton_points": 2812,
+    "skeleton_points_near_manual4": 2811
+  },
+  {
+    "image_id": "190_20240520_133100_1_0_2_1",
+    "manual_instances": 13,
+    "manual_points": 7050,
+    "manual_points_near_mask2": 7050,
+    "skeleton_points": 6666,
+    "skeleton_points_near_manual4": 6666
+  },
+  {
+    "image_id": "20240518185145_0177_2_1",
+    "manual_instances": 2,
+    "manual_points": 303,
+    "manual_points_near_mask2": 303,
+    "skeleton_points": 246,
+    "skeleton_points_near_manual4": 246
+  },
+  {
+    "image_id": "20240518_073100_1_0_2_1",
+    "manual_instances": 9,
+    "manual_points": 1722,
+    "manual_points_near_mask2": 1722,
+    "skeleton_points": 1615,
+    "skeleton_points_near_manual4": 1615
+  },
+  {
+    "image_id": "20240518_170101_1_0_2_1",
+    "manual_instances": 12,
+    "manual_points": 4861,
+    "manual_points_near_mask2": 4861,
+    "skeleton_points": 4925,
+    "skeleton_points_near_manual4": 4882
+  },
+  {
+    "image_id": "20240518_180215_2_0_2_1",
+    "manual_instances": 12,
+    "manual_points": 7410,
+    "manual_points_near_mask2": 7410,
+    "skeleton_points": 7558,
+    "skeleton_points_near_manual4": 7412
+  },
+  {
+    "image_id": "20240518_190214_2_0_2_1",
+    "manual_instances": 5,
+    "manual_points": 3294,
+    "manual_points_near_mask2": 3294,
+    "skeleton_points": 3215,
+    "skeleton_points_near_manual4": 3214
+  },
+  {
+    "image_id": "20240518_193215_2_0_2_1",
+    "manual_instances": 5,
+    "manual_points": 3295,
+    "manual_points_near_mask2": 3295,
+    "skeleton_points": 3218,
+    "skeleton_points_near_manual4": 3216
+  },
+  {
+    "image_id": "20240518_224515_2_0_2_1",
+    "manual_instances": 3,
+    "manual_points": 1143,
+    "manual_points_near_mask2": 1143,
+    "skeleton_points": 1073,
+    "skeleton_points_near_manual4": 1073
+  },
+  {
+    "image_id": "20240519_020001_2_0_2_1",
+    "manual_instances": 6,
+    "manual_points": 1285,
+    "manual_points_near_mask2": 1285,
+    "skeleton_points": 1226,
+    "skeleton_points_near_manual4": 1226
+  },
+  {
+    "image_id": "20240519_033015_2_0_2_1",
+    "manual_instances": 3,
+    "manual_points": 1329,
+    "manual_points_near_mask2": 1329,
+    "skeleton_points": 1245,
+    "skeleton_points_near_manual4": 1242
+  },
+  {
+    "image_id": "20240519_040014_2_0_2_1",
+    "manual_instances": 3,
+    "manual_points": 1398,
+    "manual_points_near_mask2": 1398,
+    "skeleton_points": 1311,
+    "skeleton_points_near_manual4": 1309
+  },
+  {
+    "image_id": "20240519_041500_2_0_2_1",
+    "manual_instances": 2,
+    "manual_points": 487,
+    "manual_points_near_mask2": 487,
+    "skeleton_points": 472,
+    "skeleton_points_near_manual4": 472
+  },
+  {
+    "image_id": "20240519_043216_2_0_2_1",
+    "manual_instances": 6,
+    "manual_points": 1862,
+    "manual_points_near_mask2": 1862,
+    "skeleton_points": 1711,
+    "skeleton_points_near_manual4": 1711
+  },
+  {
+    "image_id": "20240519_050216_2_0_2_1",
+    "manual_instances": 4,
+    "manual_points": 2616,
+    "manual_points_near_mask2": 2616,
+    "skeleton_points": 2359,
+    "skeleton_points_near_manual4": 2359
+  },
+  {
+    "image_id": "20240519_053216_2_0_2_1",
+    "manual_instances": 11,
+    "manual_points": 7837,
+    "manual_points_near_mask2": 7837,
+    "skeleton_points": 7708,
+    "skeleton_points_near_manual4": 7707
+  },
+  {
+    "image_id": "20240519_093100_1_0_2_1",
+    "manual_instances": 5,
+    "manual_points": 1929,
+    "manual_points_near_mask2": 1929,
+    "skeleton_points": 1829,
+    "skeleton_points_near_manual4": 1829
+  },
+  {
+    "image_id": "20240519_101500_1_0_2_1",
+    "manual_instances": 14,
+    "manual_points": 7904,
+    "manual_points_near_mask2": 7904,
+    "skeleton_points": 7505,
+    "skeleton_points_near_manual4": 7505
+  },
+  {
+    "image_id": "20240519_113059_1_0_2_1",
+    "manual_instances": 5,
+    "manual_points": 3291,
+    "manual_points_near_mask2": 3291,
+    "skeleton_points": 3229,
+    "skeleton_points_near_manual4": 3229
+  },
+  {
+    "image_id": "20240519_153101_1_0_2_1",
+    "manual_instances": 13,
+    "manual_points": 5224,
+    "manual_points_near_mask2": 5223,
+    "skeleton_points": 5025,
+    "skeleton_points_near_manual4": 5025
+  },
+  {
+    "image_id": "20240519_163501_1_0_2_1",
+    "manual_instances": 9,
+    "manual_points": 3246,
+    "manual_points_near_mask2": 3246,
+    "skeleton_points": 3136,
+    "skeleton_points_near_manual4": 3131
+  },
+  {
+    "image_id": "20240519_170101_1_0_2_1",
+    "manual_instances": 12,
+    "manual_points": 5181,
+    "manual_points_near_mask2": 5181,
+    "skeleton_points": 5043,
+    "skeleton_points_near_manual4": 5043
+  },
+  {
+    "image_id": "20240519_180501_1_0_2_1",
+    "manual_instances": 26,
+    "manual_points": 4040,
+    "manual_points_near_mask2": 4038,
+    "skeleton_points": 3940,
+    "skeleton_points_near_manual4": 3920
+  },
+  {
+    "image_id": "20240519_183015_2_0_2_1",
+    "manual_instances": 19,
+    "manual_points": 2107,
+    "manual_points_near_mask2": 2106,
+    "skeleton_points": 2083,
+    "skeleton_points_near_manual4": 2066
+  },
+  {
+    "image_id": "20240519_223000_2_0_2_1",
+    "manual_instances": 6,
+    "manual_points": 1279,
+    "manual_points_near_mask2": 1279,
+    "skeleton_points": 1198,
+    "skeleton_points_near_manual4": 1198
+  },
+  {
+    "image_id": "20240520_030214_2_0_2_1",
+    "manual_instances": 17,
+    "manual_points": 3779,
+    "manual_points_near_mask2": 3779,
+    "skeleton_points": 3508,
+    "skeleton_points_near_manual4": 3503
+  },
+  {
+    "image_id": "20240520_043215_2_0_2_1",
+    "manual_instances": 13,
+    "manual_points": 7800,
+    "manual_points_near_mask2": 7800,
+    "skeleton_points": 7555,
+    "skeleton_points_near_manual4": 7553
+  },
+  {
+    "image_id": "20240520_084001_1_0_2_1",
+    "manual_instances": 18,
+    "manual_points": 3709,
+    "manual_points_near_mask2": 3709,
+    "skeleton_points": 4009,
+    "skeleton_points_near_manual4": 4009
+  },
+  {
+    "image_id": "20240520_092900_1_0_2_1",
+    "manual_instances": 0,
+    "manual_points": 0,
+    "manual_points_near_mask2": 0,
+    "skeleton_points": 0,
+    "skeleton_points_near_manual4": 0
+  },
+  {
+    "image_id": "243_20240519_103100_1_0_2_1",
+    "manual_instances": 8,
+    "manual_points": 2116,
+    "manual_points_near_mask2": 2116,
+    "skeleton_points": 1918,
+    "skeleton_points_near_manual4": 1918
+  },
+  {
+    "image_id": "257_20240518_183215_2_0_2_1",
+    "manual_instances": 29,
+    "manual_points": 7954,
+    "manual_points_near_mask2": 7954,
+    "skeleton_points": 7415,
+    "skeleton_points_near_manual4": 7410
+  },
+  {
+    "image_id": "269_20240519_143100_1_0_2_1",
+    "manual_instances": 13,
+    "manual_points": 5280,
+    "manual_points_near_mask2": 5280,
+    "skeleton_points": 5081,
+    "skeleton_points_near_manual4": 5081
+  },
+  {
+    "image_id": "31_20240519_220214_2_0_2_1",
+    "manual_instances": 5,
+    "manual_points": 1636,
+    "manual_points_near_mask2": 1636,
+    "skeleton_points": 1555,
+    "skeleton_points_near_manual4": 1554
+  },
+  {
+    "image_id": "373_20240519_003215_2_0_2_1",
+    "manual_instances": 11,
+    "manual_points": 6305,
+    "manual_points_near_mask2": 6305,
+    "skeleton_points": 6035,
+    "skeleton_points_near_manual4": 6029
+  },
+  {
+    "image_id": "459_20240519_023215_2_0_2_1",
+    "manual_instances": 3,
+    "manual_points": 1811,
+    "manual_points_near_mask2": 1811,
+    "skeleton_points": 1732,
+    "skeleton_points_near_manual4": 1731
+  },
+  {
+    "image_id": "521_20240518_183215_2_0_2_1",
+    "manual_instances": 12,
+    "manual_points": 6961,
+    "manual_points_near_mask2": 6961,
+    "skeleton_points": 6922,
+    "skeleton_points_near_manual4": 6769
+  },
+  {
+    "image_id": "554_20240519_220215_2_0_2_1",
+    "manual_instances": 9,
+    "manual_points": 3688,
+    "manual_points_near_mask2": 3688,
+    "skeleton_points": 3338,
+    "skeleton_points_near_manual4": 3338
+  },
+  {
+    "image_id": "557_20240519_223215_2_0_2_1",
+    "manual_instances": 12,
+    "manual_points": 6628,
+    "manual_points_near_mask2": 6628,
+    "skeleton_points": 6762,
+    "skeleton_points_near_manual4": 6686
+  },
+  {
+    "image_id": "585_20240520_113100_1_0_2_1",
+    "manual_instances": 8,
+    "manual_points": 3553,
+    "manual_points_near_mask2": 3553,
+    "skeleton_points": 3508,
+    "skeleton_points_near_manual4": 3508
+  },
+  {
+    "image_id": "726_20240519_103100_1_0_2_1",
+    "manual_instances": 5,
+    "manual_points": 3297,
+    "manual_points_near_mask2": 3297,
+    "skeleton_points": 3230,
+    "skeleton_points_near_manual4": 3229
+  },
+  {
+    "image_id": "852_20240520_090100_1_0_2_1",
+    "manual_instances": 7,
+    "manual_points": 4016,
+    "manual_points_near_mask2": 4016,
+    "skeleton_points": 3864,
+    "skeleton_points_near_manual4": 3864
+  },
+  {
+    "image_id": "894_20240519_003214_2_0_2_1",
+    "manual_instances": 5,
+    "manual_points": 1720,
+    "manual_points_near_mask2": 1720,
+    "skeleton_points": 1597,
+    "skeleton_points_near_manual4": 1597
+  },
+  {
+    "image_id": "8_20240520_040215_2_0_2_1",
+    "manual_instances": 6,
+    "manual_points": 2832,
+    "manual_points_near_mask2": 2832,
+    "skeleton_points": 2776,
+    "skeleton_points_near_manual4": 2776
+  },
+  {
+    "image_id": "955_20240519_020215_2_0_2_1",
+    "manual_instances": 5,
+    "manual_points": 3095,
+    "manual_points_near_mask2": 3095,
+    "skeleton_points": 3040,
+    "skeleton_points_near_manual4": 3035
+  },
+  {
+    "image_id": "997_20240518_183215_2_0_2_1",
+    "manual_instances": 6,
+    "manual_points": 3884,
+    "manual_points_near_mask2": 3884,
+    "skeleton_points": 3740,
+    "skeleton_points_near_manual4": 3736
+  },
+  {
+    "image_id": "998_20240519_113100_1_0_2_1",
+    "manual_instances": 5,
+    "manual_points": 1941,
+    "manual_points_near_mask2": 1941,
+    "skeleton_points": 1889,
+    "skeleton_points_near_manual4": 1889
+  },
+  {
+    "image_id": "snow_104_2_1",
+    "manual_instances": 19,
+    "manual_points": 7834,
+    "manual_points_near_mask2": 7834,
+    "skeleton_points": 7653,
+    "skeleton_points_near_manual4": 7502
+  },
+  {
+    "image_id": "snow_111_2_1",
+    "manual_instances": 19,
+    "manual_points": 8322,
+    "manual_points_near_mask2": 8306,
+    "skeleton_points": 8280,
+    "skeleton_points_near_manual4": 7868
+  },
+  {
+    "image_id": "snow_112_2_1",
+    "manual_instances": 19,
+    "manual_points": 8182,
+    "manual_points_near_mask2": 8182,
+    "skeleton_points": 8212,
+    "skeleton_points_near_manual4": 8107
+  },
+  {
+    "image_id": "snow_113_2_1",
+    "manual_instances": 18,
+    "manual_points": 8108,
+    "manual_points_near_mask2": 8108,
+    "skeleton_points": 8331,
+    "skeleton_points_near_manual4": 7884
+  },
+  {
+    "image_id": "snow_114_2_1",
+    "manual_instances": 11,
+    "manual_points": 5242,
+    "manual_points_near_mask2": 5242,
+    "skeleton_points": 5924,
+    "skeleton_points_near_manual4": 5876
+  },
+  {
+    "image_id": "snow_195_2_1",
+    "manual_instances": 13,
+    "manual_points": 6683,
+    "manual_points_near_mask2": 6683,
+    "skeleton_points": 6563,
+    "skeleton_points_near_manual4": 6532
+  },
+  {
+    "image_id": "snow_21_2_1",
+    "manual_instances": 10,
+    "manual_points": 4831,
+    "manual_points_near_mask2": 4831,
+    "skeleton_points": 4405,
+    "skeleton_points_near_manual4": 4401
+  },
+  {
+    "image_id": "snow_240_2_1",
+    "manual_instances": 12,
+    "manual_points": 4006,
+    "manual_points_near_mask2": 4006,
+    "skeleton_points": 3830,
+    "skeleton_points_near_manual4": 3794
+  },
+  {
+    "image_id": "snow_78_2_1",
+    "manual_instances": 4,
+    "manual_points": 2126,
+    "manual_points_near_mask2": 2126,
+    "skeleton_points": 2000,
+    "skeleton_points_near_manual4": 1991
+  }
+]

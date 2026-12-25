@@ -1,0 +1,17 @@
+{
+  "run_name": "full_ep10_seed2",
+  "pool_type": "full",
+  "pretrain_epochs": 10,
+  "seed": 2,
+  "initial_state_sha256": "982c380401ca16f16ffcd5cd6747e2bab327a72c527ed7a5bc21ef72d04e9b30",
+  "pretrain_pool": 1492,
+  "pretrain_updates": 1870,
+  "pretrain_presentations": 14920,
+  "pretrain_skips": 0,
+  "fine_updates": 1600,
+  "fine_skips": 0,
+  "fine_plan_sha256": "9d84454c699d7964ce05eac8918a9068bd5431238cdd6e7b760e743b696eb830",
+  "pretrain_seconds": 210.09851026535034,
+  "total_training_seconds": 434.15026116371155,
+  "final_state_sha256": "75913d05ea1fca382361e9446ebfd5727ec7c938ff04233125e461e5dd8a60d6"
+}

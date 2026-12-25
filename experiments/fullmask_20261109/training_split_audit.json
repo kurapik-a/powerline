@@ -1,0 +1,16 @@
+{
+  "small_mask_control": {
+    "unique_pretrain_images": 64,
+    "presentations": 7450,
+    "updates": 935,
+    "val_test_intersection": 0,
+    "overlays": 22
+  },
+  "full_mask": {
+    "unique_pretrain_images": 1490,
+    "presentations": 7450,
+    "updates": 935,
+    "val_test_intersection": 0,
+    "overlays": 22
+  }
+}

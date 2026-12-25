@@ -1,0 +1,17 @@
+{
+  "run_name": "full_ep5_seed2",
+  "pool_type": "full",
+  "pretrain_epochs": 5,
+  "seed": 2,
+  "initial_state_sha256": "982c380401ca16f16ffcd5cd6747e2bab327a72c527ed7a5bc21ef72d04e9b30",
+  "pretrain_pool": 1492,
+  "pretrain_updates": 935,
+  "pretrain_presentations": 7460,
+  "pretrain_skips": 0,
+  "fine_updates": 1600,
+  "fine_skips": 0,
+  "fine_plan_sha256": "9d84454c699d7964ce05eac8918a9068bd5431238cdd6e7b760e743b696eb830",
+  "pretrain_seconds": 161.96447134017944,
+  "total_training_seconds": 464.5568356513977,
+  "final_state_sha256": "9bde9488984d70f384b11d3e7f59c1894d3cf88a52aec159f3450baddd5fd4f6"
+}

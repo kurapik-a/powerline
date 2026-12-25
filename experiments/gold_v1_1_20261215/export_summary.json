@@ -1,0 +1,23 @@
+{
+  "created_at": "2026-12-15T19:00:07.446185+08:00",
+  "gold_release": "d:\\实验室\\paper\\paper_work\\transmission_line_dataset_v1_20261024\\exports\\reviewed_curves_gold_v1_1_20261215",
+  "labels_train_val": "d:\\实验室\\paper\\paper_work\\experiments\\gold_v1_1_20261215\\labels_train_val",
+  "train_images": 64,
+  "val_images": 22,
+  "test_labels_exported": 0,
+  "test_geometry_read_for_export": false,
+  "changed_samples_vs_gold_v1": [
+    {
+      "sample_index": 1,
+      "image_id": "487_20240518_230214_2_0_2_1",
+      "split": "val",
+      "old_sha256": "0ef0fa292a51a41150ebd0038795f706ff9b3f16959d9b210526dd19dbad07cd",
+      "new_sha256": "ab1e6f1cc031bfcda21b249b9b063d3add74ca0c9148f640b5615533d2d75380"
+    }
+  ],
+  "observed_train_val_max_K": 21,
+  "observed_max_fragments_per_instance": 5,
+  "observed_max_instances_per_image": 33,
+  "old_gold_v1_untouched": true,
+  "warnings_count": 0
+}

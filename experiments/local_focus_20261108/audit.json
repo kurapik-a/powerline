@@ -1,0 +1,12 @@
+{
+  "protected_files_unchanged": true,
+  "protected_count": 398,
+  "focused_input_plans_identical": true,
+  "input_plan_hashes": {
+    "control": "ec9e3c1022a7e108bcb29af7f98c26833492557b5e4b0282f16b595605335f84",
+    "hard_training": "292c887938f0708b29408d7168f030f136496726b03dfc17b8cd9b8b55b3bcc6",
+    "contrast_model": "292c887938f0708b29408d7168f030f136496726b03dfc17b8cd9b8b55b3bcc6"
+  },
+  "test_geometry_read": false,
+  "all_runs_completed": true
+}

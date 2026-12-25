@@ -1,0 +1,96 @@
+{
+  "gold": "transmission_line_dataset_v1_20261024\\exports\\reviewed_curves_gold_v1_20261025",
+  "methods": [
+    [
+      "polyline_8",
+      "polyline",
+      8
+    ],
+    [
+      "polyline_16",
+      "polyline",
+      16
+    ],
+    [
+      "polyline_32",
+      "polyline",
+      32
+    ],
+    [
+      "polyline_64",
+      "polyline",
+      64
+    ],
+    [
+      "bezier_1",
+      "fixed_bezier",
+      1
+    ],
+    [
+      "bezier_2",
+      "fixed_bezier",
+      2
+    ],
+    [
+      "bezier_4",
+      "fixed_bezier",
+      4
+    ],
+    [
+      "bezier_8",
+      "fixed_bezier",
+      8
+    ],
+    [
+      "adaptive_0.0005",
+      "adaptive",
+      0.0005
+    ],
+    [
+      "adaptive_0.001",
+      "adaptive",
+      0.001
+    ],
+    [
+      "adaptive_0.002",
+      "adaptive",
+      0.002
+    ],
+    [
+      "adaptive_0.004",
+      "adaptive",
+      0.004
+    ],
+    [
+      "adaptive_0.008",
+      "adaptive",
+      0.008
+    ],
+    [
+      "adaptive_2px",
+      "adaptive_px",
+      2.0
+    ]
+  ],
+  "fit_spacing_px": 0.75,
+  "curve_tessellation_max_edge_px": 0.5,
+  "evaluation_spacing_px": 1.0,
+  "source_smoothing": "none",
+  "fixed_piece_boundaries": "equal source arclength",
+  "adaptive": "greedy max parameterized residual split; not globally minimal K",
+  "metric": "bidirectional sample-to-polyline segment distances; max estimates refined in convergence check",
+  "splits_used": [
+    "train",
+    "val"
+  ],
+  "held_out_test_images": 14,
+  "seed": 20261025,
+  "tighter_tolerance_reason": "additional 0.0005/0.001 to assess dense adjacent wires; 2px editor reference",
+  "environment": {
+    "python": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:09:58) [MSC v.1929 64 bit (AMD64)]",
+    "numpy": "2.3.5",
+    "scipy": "1.16.3",
+    "platform": "Windows-11-10.0.26200-SP0"
+  },
+  "script_sha256": "fe114544af49f6ce153d9acd6dcb9b39a840970057b18784e2d84645618710eb"
+}

@@ -1,0 +1,53 @@
+{
+  "same_configuration_except_representation_and_start_time": true,
+  "same_training_order": true,
+  "runs": {
+    "Bezier-4": {
+      "best_epoch": 30,
+      "best_val_loss": 1.1841707229614258,
+      "last_val_loss": 1.840219083326784,
+      "last_train_epoch_loss": 0.107996271990487,
+      "train_presentations": 6400,
+      "optimizer_updates": 6399,
+      "skipped_updates": [
+        {
+          "epoch": 68,
+          "step": 4303,
+          "image_id": "1898_20240519_173101_1_0_2_1"
+        }
+      ],
+      "training_only_train_ids": true,
+      "every_train_image_seen_100_times": true,
+      "protected_hashes_unchanged": true,
+      "backbone_conv1_weight_change_l2": 0.0935850441455841,
+      "best_checkpoint_sha256": "b43af36dc20e4e99700dc7e82022821feb13d023a253e54470c3964cc11425aa",
+      "last_checkpoint_sha256": "e8564d7236ff34bb270c2ad57c0581cb1c7ee80e880ba9418be066f54b8832bc"
+    },
+    "Polyline-16": {
+      "best_epoch": 20,
+      "best_val_loss": 1.2368929982185364,
+      "last_val_loss": 2.0013342774049803,
+      "last_train_epoch_loss": 0.0706226966531176,
+      "train_presentations": 6400,
+      "optimizer_updates": 6400,
+      "skipped_updates": [],
+      "training_only_train_ids": true,
+      "every_train_image_seen_100_times": true,
+      "protected_hashes_unchanged": true,
+      "backbone_conv1_weight_change_l2": 0.09177858382463455,
+      "best_checkpoint_sha256": "6d6717ec2eaf056c9acb77c97fa6f6ef0e077434dfe30c21cd9cd66136786e29",
+      "last_checkpoint_sha256": "4aee2fe8ceff3b162a685e4d29e718b1f90103d02dbdce3fa796bbc7ac3e3a8b"
+    }
+  },
+  "training_source_identical": {
+    "model.py": true,
+    "data.py": true,
+    "loss.py": true,
+    "full_train.py": true
+  },
+  "evaluation_source_identical": {
+    "full_evaluate.py": true,
+    "detection_metrics.py": true,
+    "infer.py": true
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "all_passed": true,
+  "checked": [
+    [
+      "small_mask_control",
+      "148_20240520_130100_1_0_2_1"
+    ],
+    [
+      "small_mask_control",
+      "snow_14_2_1"
+    ],
+    [
+      "full_mask",
+      "148_20240520_130100_1_0_2_1"
+    ],
+    [
+      "full_mask",
+      "snow_14_2_1"
+    ]
+  ]
+}

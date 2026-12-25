@@ -1,0 +1,130 @@
+{
+  "baseline_name": "FullMask-Base-v1",
+  "frozen_date": "2026-12-15",
+  "selected_recipe": "full_ep10",
+  "pretrain_epochs": 10,
+  "pretrain_updates": 1870,
+  "fine_epochs": [
+    100,
+    100
+  ],
+  "fine_updates": 1600,
+  "labels_version": "gold_v1_1_20261215",
+  "mask_manifest_version": "train_mask_manifest_v2_20261215",
+  "architecture": "LocalDetector (unchanged)",
+  "inference_protocol": {
+    "threshold": 0.35,
+    "min_path_px": 12,
+    "linking": false
+  },
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "checkpoints": {
+    "seed0": "experiments/fullmask_multiseed_20261215/full_ep10_seed0/fine_phase2.pt",
+    "seed1": "experiments/fullmask_multiseed_20261215/full_ep10_seed1/fine_phase2.pt",
+    "seed2": "experiments/fullmask_multiseed_20261215/full_ep10_seed2/fine_phase2.pt"
+  },
+  "checkpoints_sha256": {
+    "seed0": "bb86fabf5ce23969102646d62226526c1f803fc3c9587298f061276c97a0a480",
+    "seed1": "9a878d4a2d963fef448eff96eed6d9bd7d5568cd4dd23d01afd2886dc351993c",
+    "seed2": "6e56af98da05559d5c04cc60ffff79f8b7813532bc21d35aa0e0417586e720a8"
+  },
+  "three_seed_val_gold_v1_1": {
+    "precision4": {
+      "values": [
+        0.9516682501536914,
+        0.95764451160378,
+        0.9480938188989464
+      ],
+      "mean": 0.952468860218806,
+      "sample_std": 0.00482541864948651,
+      "min": 0.9480938188989464,
+      "max": 0.95764451160378
+    },
+    "recall4": {
+      "values": [
+        0.9624865049150519,
+        0.9616455480425025,
+        0.965179839763623
+      ],
+      "mean": 0.9631039642403926,
+      "sample_std": 0.001846279097626558,
+      "min": 0.9616455480425025,
+      "max": 0.965179839763623
+    },
+    "short_recall4": {
+      "values": [
+        0.8099058249040809,
+        0.788280432507848,
+        0.802929891873038
+      ],
+      "mean": 0.8003720497616555,
+      "sample_std": 0.011037269421049451,
+      "min": 0.788280432507848,
+      "max": 0.8099058249040809
+    },
+    "near_total_misses": {
+      "values": [
+        4,
+        2,
+        3
+      ],
+      "mean": 3.0,
+      "sample_std": 1.0,
+      "min": 2.0,
+      "max": 4.0
+    },
+    "majority_misses": {
+      "values": [
+        8,
+        10,
+        8
+      ],
+      "mean": 8.666666666666666,
+      "sample_std": 1.1547005383792517,
+      "min": 8.0,
+      "max": 10.0
+    },
+    "empty_false_paths": {
+      "values": [
+        12,
+        6,
+        15
+      ],
+      "mean": 11.0,
+      "sample_std": 4.58257569495584,
+      "min": 6.0,
+      "max": 15.0
+    },
+    "empty_arc_length_px": {
+      "values": [
+        392.17646499909773,
+        272.3252576447167,
+        925.3553885800043
+      ],
+      "mean": 529.9523704079396,
+      "sample_std": 347.6330508751423,
+      "min": 272.3252576447167,
+      "max": 925.3553885800043
+    }
+  },
+  "paired_vs_small_control": {
+    "ep_tag": "ep10",
+    "wins_short": 3,
+    "wins_arc": 3,
+    "wins_miss_le0": 3,
+    "mean_delta_short_pp": 2.2323,
+    "mean_delta_arc_px": -1971.8100000000002,
+    "mean_delta_prec_pp": 1.6543666666666665,
+    "mean_delta_rec_pp": 0.669
+  },
+  "limitations": [
+    "Position 4px coverage is not per-wire instance identity accuracy.",
+    "Only 2 empty images exist in the 22-image dev val set.",
+    "Weak-light case 20240519_032001_2_0_2_1 remains unsolved without architectural/signal improvements.",
+    "14 test images remain sealed and untouched."
+  ]
+}

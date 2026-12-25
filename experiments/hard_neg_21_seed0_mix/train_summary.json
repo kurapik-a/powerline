@@ -1,0 +1,14 @@
+{
+  "base_sha256": "bb86fabf5ce23969102646d62226526c1f803fc3c9587298f061276c97a0a480",
+  "initial_state_sha256": "8122b0b93eca1a48f2d831043b2ac357f0d16e5e0b7942f325cc78e64de7563c",
+  "final_state_sha256": "e998d9521128eb913a571279bff98cc65f72f10502daef3fc6874692739df1bc",
+  "final_sha256": "51a67c1e4794f666c3f9b049f40d82947f22ee5a79e9656ab8fa08df9dddea3e",
+  "input_plan_sha256": "f7d496c0c8f8a3f48b17b66e70945f0bae1c21d2d4a52266b974a95594d02b1a",
+  "attempted_updates": 580,
+  "skipped": 0,
+  "training_seconds": 120.68498706817627,
+  "epochs": 20,
+  "crops_per_image": 8,
+  "mix_train_crops_per_epoch": 64,
+  "hard_lambda": 0.15
+}

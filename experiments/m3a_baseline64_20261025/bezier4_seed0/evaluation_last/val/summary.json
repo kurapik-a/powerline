@@ -1,0 +1,98 @@
+{
+  "images": 22,
+  "detection": {
+    "2": {
+      "fragment": {
+        "tp": 5,
+        "fp": 232,
+        "fn": 223,
+        "pred": 237,
+        "gt": 228,
+        "precision": 0.02109704641350211,
+        "recall": 0.021929824561403508,
+        "f1": 0.02150537634408602
+      },
+      "instance": {
+        "tp": 5,
+        "fp": 243,
+        "fn": 213,
+        "pred": 248,
+        "gt": 218,
+        "precision": 0.020161290322580645,
+        "recall": 0.022935779816513763,
+        "f1": 0.021459227467811162
+      },
+      "tp_fragment_geometry": {
+        "mean_px": 1.5576835332716465,
+        "p95_px": 2.644820952232096,
+        "endpoint_px": 2.0188348583976437
+      }
+    },
+    "4": {
+      "fragment": {
+        "tp": 14,
+        "fp": 223,
+        "fn": 214,
+        "pred": 237,
+        "gt": 228,
+        "precision": 0.05907172995780591,
+        "recall": 0.06140350877192982,
+        "f1": 0.06021505376344086
+      },
+      "instance": {
+        "tp": 14,
+        "fp": 234,
+        "fn": 204,
+        "pred": 248,
+        "gt": 218,
+        "precision": 0.056451612903225805,
+        "recall": 0.06422018348623854,
+        "f1": 0.060085836909871244
+      },
+      "tp_fragment_geometry": {
+        "mean_px": 1.852852970942434,
+        "p95_px": 3.4488485293251805,
+        "endpoint_px": 4.3078369772833165
+      }
+    },
+    "8": {
+      "fragment": {
+        "tp": 33,
+        "fp": 204,
+        "fn": 195,
+        "pred": 237,
+        "gt": 228,
+        "precision": 0.13924050632911392,
+        "recall": 0.14473684210526316,
+        "f1": 0.14193548387096774
+      },
+      "instance": {
+        "tp": 32,
+        "fp": 216,
+        "fn": 186,
+        "pred": 248,
+        "gt": 218,
+        "precision": 0.12903225806451613,
+        "recall": 0.14678899082568808,
+        "f1": 0.13733905579399142
+      },
+      "tp_fragment_geometry": {
+        "mean_px": 3.3756493175019937,
+        "p95_px": 6.164877810729095,
+        "endpoint_px": 8.611798798798349
+      }
+    }
+  },
+  "image_mean_absolute_instance_count_error": 3.1818181818181817,
+  "image_mean_absolute_fragment_count_error": 3.8636363636363638,
+  "empty_images": 2,
+  "empty_image_false_positive_instances": 17,
+  "association_at4px": {
+    "pred_instances_covering_multiple_gt_instances": 0,
+    "gt_instances_split_across_multiple_pred_instances": 0
+  },
+  "ungated_matched_fragment_count": 190,
+  "ungated_matched_fragment_mean_px": 62.065349048053854,
+  "ungated_image_mean_normalized_diagonal": 0.06984014580151468,
+  "note": "Ungated assignment diagnostics exclude unmatched fragments and ignore parent identity; never substitute for detection P/R/F1."
+}

@@ -1,0 +1,19 @@
+{
+  "purpose": "M3A four-training-image pipeline/overfit diagnostic, not generalization evaluation",
+  "representation": "bezier_4",
+  "image_ids": ["1364_20240519_173100_1_0_2_1", "20240518185145_0177_2_1", "20240519_053216_2_0_2_1", "20240520_092900_1_0_2_1"],
+  "selection_rule": "train only: simple four-instance image, small-resolution image, multi-fragment image, empty image",
+  "seed": 0,
+  "dim": 128,
+  "queries": 64,
+  "slots": 5,
+  "freeze_backbone": true,
+  "steps": 1200,
+  "lr": 0.0003,
+  "final_lr_fraction": 0.1,
+  "amp": true,
+  "eval_every": 200,
+  "confidence": 0.5,
+  "diagnostic_gate": {"mean_curve_error_px_max": 4.0, "max_fragment_endpoint_error_px_max": 12.0, "exact_instance_and_fragment_counts": true},
+  "gate_note": "Engineering debugging gate only; not a scientific acceptance threshold or neighbor-safe detection tolerance. Defined before training."
+}
