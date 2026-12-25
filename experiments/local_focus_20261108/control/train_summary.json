@@ -1,9 +1,0 @@
-{
-  "epochs": 100,
-  "attempted_updates": 800,
-  "skipped": 0,
-  "training_seconds": 58.12814974784851,
-  "input_plan_sha256": "ec9e3c1022a7e108bcb29af7f98c26833492557b5e4b0282f16b595605335f84",
-  "parameters": 11337901,
-  "model_sha256": "192d366b297b94e09abeb864643e0ce03b82768518c95466691b689e489ca322"
-}

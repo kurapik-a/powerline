@@ -1,9 +1,0 @@
-{
-  "seed": 0,
-  "initial_state_sha256": "18095fc2090c68b0519fe9cdf8a2a8d2652b28b0d803c407023b88b51ccd27eb",
-  "final_state_sha256": "ccc606533fd7ab0a394162bd61d463f02fe3b5f9f452caf154fa7fe057f08dfe",
-  "input_plan_sha256": "28eda243e51728ed8442cd9787e93eb2431ef428edbd83851bbe37bd1f30938f",
-  "attempted_updates": 1600,
-  "skipped": 0,
-  "training_seconds": 304.15546441078186
-}

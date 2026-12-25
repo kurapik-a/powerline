@@ -1,1 +1,0 @@
-Initial run stopped before its first optimizer update: AMP's default loss scale (65536) overflowed gradients and the original explicit finite check raised. No model checkpoint or successful training result exists in this directory. The next run uses initial loss scale 1024 and records GradScaler skips. Source snapshot here retains the failed implementation.
