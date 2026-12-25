@@ -1,0 +1,26 @@
+{
+  "experiment": "light_hr_frontend_v1_seed0_20261225",
+  "date": "2026-12-25",
+  "arms": [
+    "L1_resnet18_hr",
+    "L2_hrnet_w18_hr",
+    "L3_convnext_t_hr",
+    "L4_thinline_hrnet"
+  ],
+  "seed": 0,
+  "crop_size": 512,
+  "lr_schedule": "exact_B0_Full_aligned",
+  "loss": "standard_local_loss",
+  "refreshed_train_ids": [
+    "726_20240519_103100_1_0_2_1",
+    "snow_78_2_1"
+  ],
+  "reused_crops_file": "experiments\\dred_frontend_v1_seed0_20261224\\crops_512_seed0.json",
+  "crops_512_sha256": "6b51318ea10999868b1df9d850ba262a7dcca4f8277d842aaa6b583ecab9f5e6",
+  "val_manifest_sha256": "76e371e127b373b5642b331e049948d36ccd0c911078c3efd573f552e1798044",
+  "resnet18_sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+  "convnext_tiny_sha256": "983f1562536e84ff750a1576fb08e54de751dbf2e17c0d8a4a13704341fdcd3d",
+  "hrnet_w18_path": "C:\\Users\\DuHongTai\\.cache\\huggingface\\hub\\models--timm--hrnet_w18.ms_aug_in1k\\snapshots\\7e2c5583769f54514fd87e3ba9de408e33eaba0f\\model.safetensors",
+  "hrnet_w18_sha256": "f9e3c451448c037d4dd549c96f3013d2926b492f69f27c74bbcc909e053e677c",
+  "test_sealed": true
+}

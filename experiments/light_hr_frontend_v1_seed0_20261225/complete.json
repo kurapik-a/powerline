@@ -1,0 +1,18 @@
+{
+  "completed_at": "2026-12-25T21:21:11+08:00",
+  "seed": 0,
+  "completed_arms": [
+    "L1_resnet18_hr",
+    "L2_hrnet_w18_hr",
+    "L3_convnext_t_hr",
+    "L4_thinline_hrnet"
+  ],
+  "protected_files_verified": 398,
+  "skips": {
+    "L1_resnet18_hr": 0,
+    "L2_hrnet_w18_hr": 0,
+    "L3_convnext_t_hr": 0,
+    "L4_thinline_hrnet": 0
+  },
+  "test_sealed": true
+}

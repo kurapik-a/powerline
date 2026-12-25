@@ -1,0 +1,21 @@
+{
+  "arm": "L3_convnext_t_hr",
+  "seed": 0,
+  "crop_size": 512,
+  "lr_schedule": "exact_B0_Full_aligned",
+  "adaptive_target": false,
+  "use_skel_loss": false,
+  "use_conv_loss": false,
+  "weak_replay_weight": 0.3,
+  "params_M": 13.514,
+  "initial_state_sha256": "6387ae90a92e27f825f71ab0eded6e5611ce5e6565ee2965560b2904ba1105c5",
+  "pretrain_state_sha256": "5b5cc42a6650f1f6dae878da7f000e9e6f3f61647946396f1015890dc9fd1be0",
+  "final_state_sha256": "a001754e383d4275d8db03d9f43c388deb8a1db60f9991fdce7a9169dbb95ff2",
+  "pretrain_updates": 935,
+  "pretrain_skips": 0,
+  "fine_updates": 1600,
+  "fine_skips": 0,
+  "pretrain_seconds": 733.9,
+  "total_seconds": 2714.1,
+  "plan_sha256": "6b51318ea10999868b1df9d850ba262a7dcca4f8277d842aaa6b583ecab9f5e6"
+}

@@ -1,5 +1,16 @@
 # 固定摄像头输电线自适应 Bézier Transformer 研究实施方案
 
+## 2026-12-25　轻量化现代高分辨率前端 4 臂 Seed 0 消融完成（`L1–L4`，含 `HRNet-W18-HR` 与 `ThinLine-HRNet`）
+
+详见 `experiments/light_hr_frontend_v1_seed0_20261225/comparison/轻量现代高分辨率前端Seed0消融报告.md`（4 臂全部 `skips=0`，398 份受保护文件与冻结源码 SHA-256 一致，测试集封存，100% 复用 `C0_vgg512_base` Seed 0 裁块与双池）。
+
+- **算力较 `VGG16-UNet`（`18.70M / 291.25 GFLOPs`）下降 `3.9–7.2×`**：`L1_resnet18_hr`（`12.69M / 40.62 G` / `17.1 ms`）、`L2_hrnet_w18_hr`（**`9.72M / 50.90 G`** / `48.3 ms`）、`L3_convnext_t_hr`（`13.51M / 71.36 G` / `23.0 ms`）、`L4_thinline_hrnet`（`13.53M / 74.64 G` / **`27.2 ms`**，仅比 `L3` 多 `+0.016M`）。
+- **核心验证发现**：
+  - 证实 **“保 `1/1` 高分辨细线特征”** 是精度跃升根因：`L1` 完整导线 `161/218` 反超 `C0` `158/218`，全部 4 臂在 `063014 ID 6`（`47–49 vs 0`）与 `031501` 夜间（`99.2%–100.0% vs 93.6%`）显著领先 `C0`；
+  - **`L4_thinline_hrnet`（SGF 门控 + 分层 DW-Strip）** 相对 `L3` 实现 12/13 项指标净胜，`F1@4=96.64%`、空图从 `9/569.6 px` 骤降至 **`1/29.1 px`（-94.9%）**，但强门控略微压低 `M4A` 极端遮挡残余边缘召回；
+  - **`L2_hrnet_w18_hr`（真 4 分支并行 HRNetV2）+ `BV-PhysCat v3`** 为端到端抗遮挡冠军：`M4A` `Spacer` **`83.64%` (`CWSR 4.84%`)**、`Glare` **`85.32%` (`CWSR 4.41%`)**、`LowContrast` **`89.77%` (`CWSR 8.82%`)**，`val22` `Comp=169/218`、`short4=84.72%`、`ep_med=2.37 px`、`020214 ID 15=39 pts`。
+- **后续建议**：补齐 `L2_hrnet_w18_hr`（及可选 `C1` 自适应核/骨架损失或轻量 `SGF` 组合）与 `L4_thinline_hrnet` 3 种子复核，随后进入 `TTPLA` 外部公开基准与最终测试集揭盲。
+
 ## 2026-12-25　BV-PhysCat v3 闭环定型（凸单调解析物理能量 + 曲率收缩悬链桥 + 同束 MILP）
 
 详见 `experiments/bv_physcat_assoc_v3_20261225/comparison/BV_PhysCat_v3闭环实验报告.md` 与 `learned_physics_weights.csv`（保留 `v1`/`v2` 只读不动，398 份受保护文件与 4 份冻结源码 SHA-256 一致，测试集封存，单图最大 MILP 耗时 `24.6–54.4 ms`）。

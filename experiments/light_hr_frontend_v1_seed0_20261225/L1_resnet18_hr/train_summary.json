@@ -1,0 +1,21 @@
+{
+  "arm": "L1_resnet18_hr",
+  "seed": 0,
+  "crop_size": 512,
+  "lr_schedule": "exact_B0_Full_aligned",
+  "adaptive_target": false,
+  "use_skel_loss": false,
+  "use_conv_loss": false,
+  "weak_replay_weight": 0.3,
+  "params_M": 12.688,
+  "initial_state_sha256": "f90718d591a2469bf5619732982c6f98a374d55264cd1aaa080e2bc4ea79189e",
+  "pretrain_state_sha256": "616ac1e6a9f77f397dc31f99e2af423a5bca4c7794536b72551d32faf785f8b3",
+  "final_state_sha256": "17be5d0155a0aef1f61bb650ea641a5abda303fbd005732be4bc8e9bb522ac81",
+  "pretrain_updates": 935,
+  "pretrain_skips": 0,
+  "fine_updates": 1600,
+  "fine_skips": 0,
+  "pretrain_seconds": 587.6,
+  "total_seconds": 2129.0,
+  "plan_sha256": "6b51318ea10999868b1df9d850ba262a7dcca4f8277d842aaa6b583ecab9f5e6"
+}
