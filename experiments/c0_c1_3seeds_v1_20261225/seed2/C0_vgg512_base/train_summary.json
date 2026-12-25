@@ -1,0 +1,21 @@
+{
+  "arm": "C0_vgg512_base",
+  "seed": 2,
+  "crop_size": 512,
+  "lr_schedule": "exact_B0_Full_aligned",
+  "adaptive_target": false,
+  "use_skel_loss": false,
+  "use_conv_loss": false,
+  "reused_c0_pretrain": false,
+  "weak_replay_weight": 0.3,
+  "initial_state_sha256": "4ddc3f6d92be7164ec31945a6469f9e54af396b9b658a754d203ea97cea868d7",
+  "pretrain_state_sha256": "2a979d1864f77f399b9dcb6d2c8d837a6cbeff0ddd44c60f8c1e1cbd3f294997",
+  "final_state_sha256": "42084594da2e10f0da6bd0d0b9b27fb2d33e1021a8454181368bfa70988bfac6",
+  "pretrain_updates": 935,
+  "pretrain_skips": 0,
+  "fine_updates": 1600,
+  "fine_skips": 0,
+  "pretrain_seconds": 1087.3,
+  "total_seconds": 3896.9,
+  "plan_sha256": "0fbb3c6e4bab59d6f24b12fd18c93cf2d1e421e5499061d4d85f99f2c00b52c6"
+}

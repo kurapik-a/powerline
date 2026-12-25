@@ -1,0 +1,30 @@
+{
+  "experiment": "bv_physcat_assoc_v1_20261225",
+  "date": "2026-12-25",
+  "frontends": [
+    "C0_vgg512_base",
+    "C1_ada_skel",
+    "B0_Full"
+  ],
+  "m4a_frontends": [
+    "C0_vgg512_base",
+    "C1_ada_skel"
+  ],
+  "arms": [
+    "A0_unconnected",
+    "A1_geom_legacy",
+    "A2_mlp_legacy",
+    "A3_physcat_pairwise",
+    "A4_bv_physcat_full"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "max_gap_px": 120.0,
+  "train_count": 64,
+  "val_count": 22,
+  "test_sealed": true,
+  "protected_files_count": 398
+}

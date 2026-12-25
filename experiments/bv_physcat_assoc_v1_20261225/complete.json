@@ -1,0 +1,46 @@
+{
+  "completed_at": "2026-12-25T16:35:20+08:00",
+  "elapsed_seconds": 1038.42,
+  "protected_files_unchanged": true,
+  "protected_files_count": 398,
+  "test_sealed": true,
+  "checkpoints": {
+    "C0_vgg512_base_seed0": {
+      "path": "experiments\\dred_frontend_v1_seed0_20261224\\C0_vgg512_base\\fine_phase2.pt",
+      "state_sha256": "2988bb0d1badc685591fce9f6b9a389df10510dbfa09570cf0185dd827d7cb97"
+    },
+    "C0_vgg512_base_seed1": {
+      "path": "experiments\\c0_c1_3seeds_v1_20261225\\seed1\\C0_vgg512_base\\fine_phase2.pt",
+      "state_sha256": "9b4827d2b184510a7ce6815e0bfae13caf6ce9f24d8f4a609c8d73fb7e271692"
+    },
+    "C0_vgg512_base_seed2": {
+      "path": "experiments\\c0_c1_3seeds_v1_20261225\\seed2\\C0_vgg512_base\\fine_phase2.pt",
+      "state_sha256": "42084594da2e10f0da6bd0d0b9b27fb2d33e1021a8454181368bfa70988bfac6"
+    },
+    "C1_ada_skel_seed0": {
+      "path": "experiments\\dred_frontend_v1_seed0_20261224\\C1_ada_skel\\fine_phase2.pt",
+      "state_sha256": "26dcca00b3338b7bedea93c8c93687312aeee577d660acb8e4acb5997cefbe3f"
+    },
+    "C1_ada_skel_seed1": {
+      "path": "experiments\\c0_c1_3seeds_v1_20261225\\seed1\\C1_ada_skel\\fine_phase2.pt",
+      "state_sha256": "91c07134e3548deb2d8a5d5cabe5d8c7a816d0e1977e5d76345556bbb8b763c5"
+    },
+    "C1_ada_skel_seed2": {
+      "path": "experiments\\c0_c1_3seeds_v1_20261225\\seed2\\C1_ada_skel\\fine_phase2.pt",
+      "state_sha256": "24bc5db4e16b487c74046206234dc05b31e8ae617234cc11bf55803cefb76aed"
+    },
+    "B0_Full_seed0": {
+      "path": "experiments\\fullmask_reviewed_v1\\seed0\\full_mask\\fine_phase2.pt",
+      "state_sha256": "5d36ba64896d4700880013f8cf3bfab43ceaa968c9f1b84c365d69f11c678c3e"
+    },
+    "B0_Full_seed1": {
+      "path": "experiments\\fullmask_reviewed_v1\\seed1\\full_mask\\fine_phase2.pt",
+      "state_sha256": "cb6491d10cd5bfadd9476d16475f2fd206e8f2677a9f85861e6ac755defacb99"
+    },
+    "B0_Full_seed2": {
+      "path": "experiments\\fullmask_reviewed_v1\\seed2\\full_mask\\fine_phase2.pt",
+      "state_sha256": "4d32871ff437ae09489194c64316741e0051241909e1eb5e6065a7cd80d436fe"
+    }
+  },
+  "unit_checks_passed": true
+}

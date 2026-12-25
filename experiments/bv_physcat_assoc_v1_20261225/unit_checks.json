@@ -1,0 +1,13 @@
+{
+  "swap_symmetry_max_err": 7.586140782223083e-08,
+  "same_wire_max_E_bend": 0.020797100213076295,
+  "cross_wire_min_E_bend": 0.3797796384358209,
+  "same_wire_max_r_cat_rms": 1.4664442649405339e-05,
+  "cross_wire_min_r_cat_rms": 1.0135970057027595,
+  "cross_wire_min_I_inflect": 1.0222626604041642,
+  "zero_gap_finite": true,
+  "milp_fixed_crossing_swap": true,
+  "milp_conflicts_detected": 1,
+  "milp_coop_pairs_detected": 1,
+  "all_passed": true
+}

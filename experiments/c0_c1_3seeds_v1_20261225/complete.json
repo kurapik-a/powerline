@@ -1,0 +1,13 @@
+{
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "arms": [
+    "C0_vgg512_base",
+    "C1_ada_skel"
+  ],
+  "protected_files_verified": 398,
+  "all_zero_skips": true
+}

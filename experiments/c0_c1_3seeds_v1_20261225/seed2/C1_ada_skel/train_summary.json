@@ -1,0 +1,21 @@
+{
+  "arm": "C1_ada_skel",
+  "seed": 2,
+  "crop_size": 512,
+  "lr_schedule": "exact_B0_Full_aligned",
+  "adaptive_target": true,
+  "use_skel_loss": true,
+  "use_conv_loss": false,
+  "reused_c0_pretrain": true,
+  "weak_replay_weight": 0.3,
+  "initial_state_sha256": "4ddc3f6d92be7164ec31945a6469f9e54af396b9b658a754d203ea97cea868d7",
+  "pretrain_state_sha256": "2a979d1864f77f399b9dcb6d2c8d837a6cbeff0ddd44c60f8c1e1cbd3f294997",
+  "final_state_sha256": "24bc5db4e16b487c74046206234dc05b31e8ae617234cc11bf55803cefb76aed",
+  "pretrain_updates": 935,
+  "pretrain_skips": 0,
+  "fine_updates": 1600,
+  "fine_skips": 0,
+  "pretrain_seconds": 0.0,
+  "total_seconds": 2884.4,
+  "plan_sha256": "0fbb3c6e4bab59d6f24b12fd18c93cf2d1e421e5499061d4d85f99f2c00b52c6"
+}

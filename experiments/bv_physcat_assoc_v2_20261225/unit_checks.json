@@ -1,0 +1,9 @@
+{
+  "swap_symmetry_max_err": 5.401670932769775e-07,
+  "noisy_tip_catenary_err_px": 0.906840292335437,
+  "noisy_tip_bezier_err_px": 1.5753506657392466,
+  "noisy_tip_linear_err_px": 1.4445409611212092,
+  "zero_gap_finite": true,
+  "milp_fixed_crossing_swap": true,
+  "all_passed": true
+}

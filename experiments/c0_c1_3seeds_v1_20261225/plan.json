@@ -1,0 +1,27 @@
+{
+  "arms": [
+    "C0_vgg512_base",
+    "C1_ada_skel"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "crop_size": 512,
+  "lr_schedule": "exact_B0_Full_aligned",
+  "seed0_reused_from": "experiments/dred_frontend_v1_seed0_20261224",
+  "refreshed_train_ids": [
+    "726_20240519_103100_1_0_2_1",
+    "snow_78_2_1"
+  ],
+  "val_manifest_sha256": "76e371e127b373b5642b331e049948d36ccd0c911078c3efd573f552e1798044",
+  "pool_manifest_sha256": "99c7f1d4544be85b1497efeb4ef0c60635f892ebde429b69221b84a51685ad00",
+  "v2_weak_sha256": "e33544ece7accff902c533ff1a26d21044094fcd3ba706ae429d3dc87ba4c6f4",
+  "crops_512_sha256": {
+    "0": "6b51318ea10999868b1df9d850ba262a7dcca4f8277d842aaa6b583ecab9f5e6",
+    "1": "ea4d88880ccd81d08bd82bb9126260da47dec90fced7822b37b183db9b56db3c",
+    "2": "0fbb3c6e4bab59d6f24b12fd18c93cf2d1e421e5499061d4d85f99f2c00b52c6"
+  },
+  "vgg16_imagenet_sha256": "397923af8e79cdbb6a7127f12361acd7a2f83e06b05044ddf496e83de57a5bf0"
+}
