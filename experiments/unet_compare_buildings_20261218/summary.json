@@ -1,0 +1,125 @@
+[
+  {
+    "image_id": "20240519_063014_2_0_2_1",
+    "desc": "白天高层楼体（双模型均未训练）",
+    "shape": [
+      864,
+      648
+    ],
+    "b0_split": "val",
+    "unet_split": "val",
+    "gt_mask_px": 7662,
+    "unet_pred_px": 11309,
+    "mask_iou": 0.5742,
+    "mask_prec": 0.6119,
+    "mask_rec": 0.9032,
+    "unet_sk_rec4": 0.8681,
+    "unet_sk_prec4": 0.9921,
+    "b0_rec4": 0.8256,
+    "b0_prec4": 0.9353,
+    "facade_pts": 328,
+    "unet_facade_rec4": 0.7439,
+    "b0_facade_rec4": 0.5122
+  },
+  {
+    "image_id": "20240518185145_0177_2_1",
+    "desc": "远景高层楼群",
+    "shape": [
+      213,
+      120
+    ],
+    "b0_split": "train",
+    "unet_split": "train",
+    "gt_mask_px": 1084,
+    "unet_pred_px": 767,
+    "mask_iou": 0.6352,
+    "mask_prec": 0.9374,
+    "mask_rec": 0.6633,
+    "unet_sk_rec4": 0.7459,
+    "unet_sk_prec4": 1.0,
+    "b0_rec4": 0.9637,
+    "b0_prec4": 1.0
+  },
+  {
+    "image_id": "20240518_224515_2_0_2_1",
+    "desc": "夜间亮灯楼体",
+    "shape": [
+      864,
+      648
+    ],
+    "b0_split": "train",
+    "unet_split": "train",
+    "gt_mask_px": 6460,
+    "unet_pred_px": 9456,
+    "mask_iou": 0.5843,
+    "mask_prec": 0.6208,
+    "mask_rec": 0.9087,
+    "unet_sk_rec4": 0.9676,
+    "unet_sk_prec4": 0.8089,
+    "b0_rec4": 0.9983,
+    "b0_prec4": 1.0
+  },
+  {
+    "image_id": "20240519_033015_2_0_2_1",
+    "desc": "凌晨暗灯楼体（同机位）",
+    "shape": [
+      864,
+      648
+    ],
+    "b0_split": "train",
+    "unet_split": "train",
+    "gt_mask_px": 11630,
+    "unet_pred_px": 4403,
+    "mask_iou": 0.3114,
+    "mask_prec": 0.8646,
+    "mask_rec": 0.3273,
+    "unet_sk_rec4": 0.4266,
+    "unet_sk_prec4": 0.9667,
+    "b0_rec4": 0.9067,
+    "b0_prec4": 0.8843,
+    "facade_pts": 247,
+    "unet_facade_rec4": 0.1377,
+    "b0_facade_rec4": 0.5992
+  },
+  {
+    "image_id": "20240519_040014_2_0_2_1",
+    "desc": "拂晓亮楼体（同机位）",
+    "shape": [
+      864,
+      648
+    ],
+    "b0_split": "train",
+    "unet_split": "train",
+    "gt_mask_px": 10479,
+    "unet_pred_px": 10738,
+    "mask_iou": 0.6894,
+    "mask_prec": 0.8063,
+    "mask_rec": 0.8262,
+    "unet_sk_rec4": 0.9299,
+    "unet_sk_prec4": 0.8946,
+    "b0_rec4": 0.9886,
+    "b0_prec4": 0.9671,
+    "facade_pts": 265,
+    "unet_facade_rec4": 0.7585,
+    "b0_facade_rec4": 0.9509
+  },
+  {
+    "image_id": "20240519_183015_2_0_2_1",
+    "desc": "厂房+铁塔背景",
+    "shape": [
+      864,
+      648
+    ],
+    "b0_split": "train",
+    "unet_split": "val",
+    "gt_mask_px": 8886,
+    "unet_pred_px": 11169,
+    "mask_iou": 0.5961,
+    "mask_prec": 0.6706,
+    "mask_rec": 0.8429,
+    "unet_sk_rec4": 0.9549,
+    "unet_sk_prec4": 0.8053,
+    "b0_rec4": 0.9938,
+    "b0_prec4": 0.914
+  }
+]

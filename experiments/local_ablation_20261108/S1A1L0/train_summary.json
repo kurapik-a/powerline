@@ -1,0 +1,13 @@
+{
+  "sampling": 1,
+  "augmentation": 1,
+  "background_loss": 0,
+  "positive_loss": 0,
+  "epochs": 100,
+  "attempted_updates": 800,
+  "skipped": 0,
+  "seconds": 64.16219925880432,
+  "input_plan_sha256": "183dd85d32ec8a2cc5d3305cc6c100514597380203e831c803541fb7d94847bb",
+  "rgb_stream_sha256": "a629fcdd723c831f777d48505b594bc08faef6942c39a487af6a7b2f207a0557",
+  "model_sha256": "134259f8976e00f47ff4a27c67279024bff0a1c5e317091824134571d76668a0"
+}

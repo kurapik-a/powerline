@@ -1,0 +1,41 @@
+{
+  "name": "LocalDetector-B0",
+  "version": "B0-deterministic-v1",
+  "architecture": "ResNet18 + 48-channel pyramid + original RGB shallow fusion; heat1 direction2 offset2 embedding8",
+  "train_val_test": [
+    64,
+    22,
+    14
+  ],
+  "inference": "unconnected native-resolution local paths",
+  "threshold": 0.35,
+  "min_path_px": 12,
+  "augmentation": false,
+  "additional_loss": false,
+  "relation": false,
+  "training_phases": [
+    {
+      "epochs": 100,
+      "updates": 800
+    },
+    {
+      "epochs": 100,
+      "updates": 800,
+      "restart_optimizer_scaler_rng": true
+    }
+  ],
+  "seed_statistics": [
+    0,
+    1,
+    2
+  ],
+  "seed0_repeat_counted_once": true,
+  "source_sha256": {
+    "local_model.py": "45bd29c6891769ad6cd6fefc80938d921338b85d0b938a9c9ef9f9b7e1b3066e",
+    "local_data.py": "0b248a7ec00d02d8021fba2fa417e0e2ed6a3cadbf91e4d814268097269deff8",
+    "local_graph.py": "6ce3b2866a117de0ab842c615c3440653560a570918bd2326aba92e2b4db0aab",
+    "local_focus.py": "b369dc64174bbf80a2eec2e14bca77714d6c2098866c3845617adb9ca74f47f2",
+    "local_ablation.py": "16b4e5251f37b14e0bce9107c2ba68700620420d62229cd7c2f1f5c30b2bdb82",
+    "b0_freeze.py": "5ca30627ccbdef5efca71e9305746728c39a50f7e2706c41ce2622d17a8719fa"
+  }
+}

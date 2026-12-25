@@ -1,0 +1,19 @@
+{
+ "arms": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "seed": 0,
+ "lr_schedule": "exact_B0_Full_aligned",
+ "refresh": [
+  "726_20240519_103100_1_0_2_1",
+  "snow_78_2_1"
+ ],
+ "val_sha": "76e371e127b373b5642b331e049948d36ccd0c911078c3efd573f552e1798044",
+ "pool_sha": "99c7f1d4544be85b1497efeb4ef0c60635f892ebde429b69221b84a51685ad00",
+ "pretrain_sha": "247e2a875a94697398f64d896f3bf4e36810c79274e154121ab646d382dbd2ea",
+ "fine_sha": "ba6b3e476a000a42b75250980087d8d776828994a9215680b5786ce1b9b93128",
+ "v2_sha": "e33544ece7accff902c533ff1a26d21044094fcd3ba706ae429d3dc87ba4c6f4",
+ "plan_md_sha": "fdf96d0c817808fb236644962c33b9cb759a72f07aefc0d289d1024569a378d5"
+}

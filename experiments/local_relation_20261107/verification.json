@@ -1,0 +1,31 @@
+{
+  "reload_prediction_agreement_images": [
+    "148_20240520_130100_1_0_2_1",
+    "snow_14_2_1"
+  ],
+  "finite_full_image_outputs": true,
+  "crossing_unique_identity_masked": true,
+  "reverse_direction_target_invariance": true,
+  "parallel_lines_separate_targets": true,
+  "learned_relation_exchange_invariance": true,
+  "source_sha256": {
+    "augmentation.py": "d19ac520f89bea9e09af957a1a072d682b0566ecc560c3bc3f41a56f74537a58",
+    "data.py": "00d7d4e281483e09fd5f98aba77c8a69c3f72093182aac03a4c7629b1a1b8208",
+    "detection_metrics.py": "22ced60be684835222781619dbed9b01458d6e6184fddeb76efe6d0835669f8b",
+    "evaluate.py": "347d44a1b1676eda5580fc39283dae9ff2d67f1fa0aa754a0719c7bb0cd09b51",
+    "full_evaluate.py": "49be0adc0fe96e33e141fea518d0d7bb6b1967876d644b64d7dc77a673a06c22",
+    "full_train.py": "d4d42d165afc2a29e3bc33fb5c017a8eaf3a8e8a7263556c099a4204ea2e55e8",
+    "infer.py": "134fb440ba781e10020a93c4193206014a90461ecc8dea4857cc9751bdbe5386",
+    "local_data.py": "0b248a7ec00d02d8021fba2fa417e0e2ed6a3cadbf91e4d814268097269deff8",
+    "local_graph.py": "6ce3b2866a117de0ab842c615c3440653560a570918bd2326aba92e2b4db0aab",
+    "local_model.py": "45bd29c6891769ad6cd6fefc80938d921338b85d0b938a9c9ef9f9b7e1b3066e",
+    "local_relation.py": "526a1ef267a7a4f722ee71b3c6a54aa82e77a47a833333ee367b7f61ce3f0f57",
+    "local_run.py": "24338035ae7d40671905cbf11ff4d07ba9e25e82f846e7803bb02be8f8abccda",
+    "loss.py": "6721057e87921accdabee7526257d505e1677014d13528449c0d32fced948ac6",
+    "model.py": "00554ee0774435826d2bd39a0b3d4a986fa305cc05b1fadcd7e3a9f322c305a4",
+    "selection.py": "ac18e62f288d5e5ec2a368e54c17fc0f0ef51e46fbf33377957bb8b88971e0d9",
+    "train.py": "fc062c07ff39108e466d0431823c09712d831c36db78aed89b39d4ca4ab37027"
+  },
+  "model_sha256": "3cfaff5eb2032b61cbba4406b195b31165e5deef7d45379f097b1cd71c0396b5",
+  "relation_sha256": "d127fc178b8a70af39fcc8497c6a39b8a0cc36dba43a3133c389c22875b1fa52"
+}

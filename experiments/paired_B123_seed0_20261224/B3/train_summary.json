@@ -1,0 +1,18 @@
+{
+ "seed": 0,
+ "arm": "B3",
+ "steps": [
+  935,
+  800,
+  800
+ ],
+ "skips": [
+  0,
+  0,
+  0
+ ],
+ "seconds": 405.7040157318115,
+ "initial": "18095fc2090c68b0519fe9cdf8a2a8d2652b28b0d803c407023b88b51ccd27eb",
+ "final": "b5eff3afa2deaf7d9658645ef3fe1fc5f36b27ce67ffac3ff109d3f603a28172",
+ "plan_sha": "e9b52b8abcd3072b3238d01c7e92035624887fc9682ae850efdef8e3becd4328"
+}

@@ -1,0 +1,14 @@
+{
+  "arm": "res18_ctx512_mix",
+  "seed": 0,
+  "crop_size": 512,
+  "weak_replay_weight": 0.3,
+  "initial_state_sha256": "18095fc2090c68b0519fe9cdf8a2a8d2652b28b0d803c407023b88b51ccd27eb",
+  "final_state_sha256": "b7fe5864f4e22cf1b18dc976371584823bb2d60a977e9ab26a0e862b39ccdb02",
+  "pretrain_updates": 935,
+  "pretrain_skips": 0,
+  "fine_updates": 1600,
+  "fine_skips": 0,
+  "pretrain_seconds": 521.8,
+  "total_seconds": 1846.5
+}

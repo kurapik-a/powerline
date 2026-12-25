@@ -1,0 +1,67 @@
+// Read-only navigation check against the local service, with an isolated browser profile.
+const {chromium}=require('playwright'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path')
+async function main(){
+ const browser=await chromium.launch({executablePath:'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',headless:true})
+ try{
+  const p=await browser.newPage({viewport:{width:1440,height:900}})
+  const errors=[],posts=[]
+  p.on('pageerror',e=>errors.push(e.message))
+  p.setDefaultTimeout(5000)
+  await p.route('**/*',route=>{
+   const r=route.request()
+   if(r.method()!=='GET'||!r.url().startsWith('http://127.0.0.1:3186/')){
+    posts.push(r.url());return route.abort()
+   }
+   return route.continue()
+  })
+  const csv=fs.readFileSync(path.join(__dirname,'../../experiments/wire_continuous_20261220/shared_chain.csv'),'utf8')
+    .trim().split(/\r?\n/).slice(1).map(s=>s.split(','))
+  assert.equal(csv.length,33)
+  const wait=async n=>p.waitForFunction(n=>ready&&!busy&&risk?.no===n,n)
+  await p.goto('http://127.0.0.1:3186/#risk-1')
+  await wait(1)
+  await p.screenshot({path:'work/review_shared_qa.png'})
+  for(let [index,row] of csv.entries()){
+   if(index)await p.keyboard.press('ArrowRight')
+   await wait(index+1)
+   const v=await p.evaluate(()=>[cur.id,...risk.ids,cx-.5,cy-.5,cur.split,mode,
+    risk.ids.every(id=>cur.lines.some(l=>String(l.id)===id)),scale>=4])
+   assert.deepEqual(v,[...row.slice(0,3),+row[8],+row[9],'train','compare',true,true])
+  }
+  await p.click('#riskOpen')
+  await p.fill('#riskQuery','ID 27')
+  await p.locator('#riskRows button').first().click()
+  await wait(1)
+  await p.click('#pairB')
+  assert.equal(await p.evaluate(()=>selected.id),'53')
+  await p.click('#edit')
+  assert(await p.isDisabled('#seenNext'))
+  assert(await p.isDisabled('#next'))
+  await p.click('#cancelEdit')
+  await p.click('#seenNext')
+  await wait(2)
+  await p.reload()
+  await wait(2)
+  await p.click('#prev')
+  await wait(1)
+  assert(await p.isChecked('#seen'))
+  await p.click('#exitRisk')
+  assert(!await p.isVisible('#riskbar'))
+  await p.fill('#search','SNOW_113_2_1.jpg')
+  await p.press('#search','Enter')
+  await p.waitForFunction(()=>ready&&!busy&&cur.id==='snow_113_2_1'&&!risk)
+  await p.fill('#search','疑点 4')
+  await p.press('#search','Enter')
+  await wait(4)
+  await p.setViewportSize({width:1280,height:720})
+  await p.click('#riskOpen')
+  await p.click('#onlyNew')
+  assert.equal(await p.locator('#riskRows button').count(),32)
+  await p.click('#resumeRisk')
+  await wait(2)
+  assert.deepEqual(errors,[])
+  assert.deepEqual(posts,[])
+  console.log('OK: 33 locations, 66 IDs, keyboard, search, edit guards, progress, zero POST')
+ }finally{await browser.close()}
+}
+main().catch(e=>{console.error(e);process.exitCode=1})

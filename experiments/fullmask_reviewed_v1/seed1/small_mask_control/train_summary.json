@@ -1,0 +1,13 @@
+{
+  "initial_state_sha256": "2a0901d3358572a0c92620419ac0fc2589992e5bcb483c3d64d1aaaff4f252e3",
+  "pretrain_pool": 64,
+  "pretrain_updates": 935,
+  "pretrain_presentations": 7460,
+  "pretrain_skips": 0,
+  "fine_updates": 1600,
+  "fine_skips": 0,
+  "fine_plan_sha256": "2686de7e12243fe72f750f7abf1e82862f7099ffc24da9dc5f8f4e9e3b72d50d",
+  "pretrain_seconds": 147.58946776390076,
+  "total_training_seconds": 420.2724997997284,
+  "final_state_sha256": "2f61fa03db49e3e099b1b7f0bfd053d9c36d9a40122f8d2da93e9783a5074ba6"
+}

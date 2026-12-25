@@ -1,0 +1,14 @@
+{
+  "arm": "vgg_unet_ctx512_mix",
+  "seed": 0,
+  "crop_size": 512,
+  "weak_replay_weight": 0.3,
+  "initial_state_sha256": "7dcd8920fae9dc1072af5a359d2548cca4b859f50636b9987f78c6ed5571d844",
+  "final_state_sha256": "add26ca63f642b7e66e1d6a2f0b54f2bc7f3d5d32298826a412e66dd95cc454a",
+  "pretrain_updates": 935,
+  "pretrain_skips": 0,
+  "fine_updates": 1600,
+  "fine_skips": 0,
+  "pretrain_seconds": 1016.3,
+  "total_seconds": 3680.4
+}

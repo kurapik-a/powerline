@@ -1,0 +1,19 @@
+{
+ "seed": 0,
+ "arm": "B2",
+ "lr_schedule": "exact_B0_Full_aligned",
+ "steps": [
+  935,
+  800,
+  800
+ ],
+ "skips": [
+  0,
+  0,
+  0
+ ],
+ "seconds": 443.2110085487366,
+ "initial": "18095fc2090c68b0519fe9cdf8a2a8d2652b28b0d803c407023b88b51ccd27eb",
+ "final": "b217973c284275af9387cc1a762051940e96020aa8b90d96ca1058d22de072f0",
+ "plan_sha": "e9b52b8abcd3072b3238d01c7e92035624887fc9682ae850efdef8e3becd4328"
+}

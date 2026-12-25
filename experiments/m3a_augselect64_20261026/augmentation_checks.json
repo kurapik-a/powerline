@@ -1,0 +1,11 @@
+{
+  "all_64_train_images_both_representations_checked": true,
+  "normalized_coordinate_double_flip_max_error": 3.253808245062828e-08,
+  "curve_sampling_affine_commutation_max_error": 2.384185791015625e-07,
+  "input_image_and_labels_unchanged": true,
+  "padding_remains_zero": true,
+  "val_augmentation_rejected": true,
+  "selection_order_tests": "passed",
+  "real_five_fragment_amp_backward": "passed",
+  "protected_file_hashes_unchanged": true
+}

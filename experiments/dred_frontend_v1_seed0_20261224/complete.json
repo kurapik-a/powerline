@@ -1,0 +1,14 @@
+{
+  "seed": 0,
+  "completed_arms": [
+    "C0_vgg512_base",
+    "C1_ada_skel",
+    "C2_dred_full"
+  ],
+  "protected_files_verified": 398,
+  "skips": {
+    "C0_vgg512_base": 0,
+    "C1_ada_skel": 0,
+    "C2_dred_full": 0
+  }
+}

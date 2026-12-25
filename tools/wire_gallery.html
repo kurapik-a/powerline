@@ -1,0 +1,24 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><title>86 张中心线几何复查</title><style>
+body{margin:0;background:#0b1523;color:#d9e8f6;font:15px/1.7 "Microsoft YaHei",sans-serif}header{padding:14px 2vw;background:#132234}main{padding:12px 2vw}select,button{font:inherit;color:inherit;border-radius:5px;padding:4px 10px;background:#213548;border:1px solid #47617b;max-width:100%}button{cursor:pointer}b{color:#58ebd0}small{color:#a9c1d7}canvas{width:100%;display:block;background:#08111b;margin-top:10px}#flags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.sel{border-color:#ffbc40;color:#ffbc40}input{accent-color:#51c9ad}</style>
+<header><b>精标几何复查　/　86 张</b>　按折返、末端提示数量排序　<small>只读快照 · 点击下方疑点放大，回到复核台用图像 ID 定位修改</small></header>
+<main><button onclick="go(-1)">←</button> <select id="list"></select> <button onclick="go(1)">→</button>　<button onclick="focusOn(-1)">整图</button> <label><input type="checkbox" id="dots" checked onchange="draw()">标注点</label>　<span id="info"></span>
+<canvas width="1800" height="530"></canvas><div id="flags"></div>
+<p id="location"></p><small>提示仅按几何阈值筛查。实际弧垂、回弯、金具与遮挡边缘需结合原图判断。无提示不等于人工通过。左右键翻图，上下键切换疑点。坐标为原图像素。</small></main>
+<script>const data=/*DATA*/,el=id=>document.getElementById(id),list=el('list'),cv=document.querySelector('canvas'),c=cv.getContext('2d')
+let n=0,k=-1,img
+data.forEach((a,i)=>list.add(new Option((i+1)+' · '+a.split+' · '+a.id+'　('+a.flags.length+')',i)))
+function go(step){n=(n+step+data.length)%data.length;list.value=n;let a=data[n];img=new Image();img.onload=draw;img.src=a.rgb;el('info').textContent=(a.edit?'最新修订':'沿用原版')+' / '+a.status+' / '+a.current.length+' 个片段';el('flags').replaceChildren(...a.flags.map((v,j)=>{let b=document.createElement('button');b.textContent='#'+v[0]+' '+v[2]+' ('+Math.round(v[3])+','+Math.round(v[4])+')';b.onclick=()=>focusOn(j);return b}));focusOn(a.flags.length?0:-1)}
+function focusOn(j){k=j;[...el('flags').children].forEach((b,i)=>b.classList.toggle('sel',k===i));draw()}
+function draw(){
+ if(!img||!img.naturalWidth)return
+ const a=data[n],v=a.flags[k],z=v?7:Math.min(590/img.width,470/img.height),x=v?v[3]:img.width/2,y=v?v[4]:img.height/2
+ el('location').textContent=a.id+(v?'　ID '+v[0]+' / '+v[1]+'　'+v[2]+'　('+v[3].toFixed(1)+', '+v[4].toFixed(1)+')':'　全图')
+ c.clearRect(0,0,1800,530)
+ for(let panel=0;panel<3;panel++){
+ c.save();c.translate(600*panel,0);c.font='22px sans-serif';c.fillStyle=['white','#ffd055','#40f9dc'][panel];c.fillText(['原图','修改前',a.edit?'人工修订后':'原版 · 未另存'][panel],12,31);c.beginPath();c.rect(3,46,594,480);c.clip()
+ c.translate(300,288);c.scale(z,z);c.translate(-x-.5,-y-.5);c.imageSmoothingEnabled=z<3;c.drawImage(img,0,0)
+ if(panel)for(let l of panel===1?a.original:a.current){
+ c.globalAlpha=v&&l.id!==v[0]?.38:1;c.strokeStyle=panel===1?'#ffce40':'#00ffe4';c.lineWidth=2.4/z;c.beginPath();for(let p of l.p)c.lineTo(p[0]+.5,p[1]+.5);c.stroke()
+ if(el('dots').checked)for(let p of l.p){c.fillStyle='white';c.beginPath();c.arc(p[0]+.5,p[1]+.5,3.2/z,0,7);c.fill();c.strokeStyle='black';c.lineWidth=1/z;c.stroke()}}
+ if(v){c.globalAlpha=1;c.beginPath();c.arc(x+.5,y+.5,15/z,0,7);c.strokeStyle='#f34b65';c.lineWidth=2/z;c.stroke()}c.restore()}}
+list.onchange=()=>{n=+list.value;go(0);list.blur()};document.onkeydown=e=>{if(e.target===list)return;if(e.key==='ArrowLeft')go(-1);if(e.key==='ArrowRight')go(1);let m=data[n].flags.length;if(m&&['ArrowDown','ArrowUp'].includes(e.key)){e.preventDefault();focusOn((k+m+(e.key==='ArrowDown'?1:-1))%m)}};go(0)</script></html>

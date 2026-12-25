@@ -1,0 +1,26 @@
+{
+  "export_counts": {
+    "train": 64,
+    "val": 22
+  },
+  "instances": 829,
+  "fragments": 897,
+  "max_coordinate_roundtrip_px": 5.684341886080802e-14,
+  "device": "NVIDIA GeForce RTX 5060 Ti",
+  "torch": "2.9.0+cu128",
+  "cuda_runtime": "12.8",
+  "bezier_4_assignment_reversal_empty": "passed",
+  "polyline_16_assignment_reversal_empty": "passed",
+  "fp32": {
+    "loss": 4.329906940460205,
+    "backbone_gradient_norm": 0.20491692423820496,
+    "finite_gradients": true
+  },
+  "amp": {
+    "loss": 4.329908847808838,
+    "backbone_gradient_norm": 0.20378048717975616,
+    "finite_gradients": true
+  },
+  "raw_rgb_vs_feature_cache": "passed",
+  "peak_cuda_allocated_mb": 362.27392578125
+}

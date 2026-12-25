@@ -1,0 +1,13 @@
+{
+  "image_id": "snow_90_2_1",
+  "split": "val",
+  "phase": "fine",
+  "id": "20261218_200934_339686_f230ef84",
+  "file": "revisions/fine/val/snow_90_2_1/20261218_200934_339686_f230ef84/snow_90_2_1.json",
+  "source": "labels_train_val/snow_90_2_1.json",
+  "source_sha256": "d4fa4c0dbb59f8ce369b5bdb78e3df174f1ae5d6afe2da785b7969542005afb9",
+  "created": "2026-12-18T20:09:34+08:00",
+  "parent": "20261218_200813_300734_fe1b6519",
+  "baseline": null,
+  "authoring": "manual_revision_pending_review"
+}

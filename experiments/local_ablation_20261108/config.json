@@ -1,0 +1,13 @@
+{
+  "design": "2x2x2 S/A/L; conditional loss split",
+  "initial": "D:\\DeepLearning\\paper_work\\experiments\\local_relation_20261107\\epoch_100\\model.pt",
+  "initial_sha256": "3cfaff5eb2032b61cbba4406b195b31165e5deef7d45379f097b1cd71c0396b5",
+  "seed": 0,
+  "epochs": 100,
+  "updates_per_arm": 800,
+  "plan_sha256": "6cbcd8ce5b56d94e01a0bfa82dbce939710377632dbb1c4058701fa3ce4b7bf1",
+  "selection": "fixed final epoch",
+  "relation": false,
+  "threshold": 0.35,
+  "min_path": 12
+}

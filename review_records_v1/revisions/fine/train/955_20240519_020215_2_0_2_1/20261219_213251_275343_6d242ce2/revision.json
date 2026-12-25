@@ -1,0 +1,13 @@
+{
+  "image_id": "955_20240519_020215_2_0_2_1",
+  "split": "train",
+  "phase": "fine",
+  "id": "20261219_213251_275343_6d242ce2",
+  "file": "revisions/fine/train/955_20240519_020215_2_0_2_1/20261219_213251_275343_6d242ce2/955_20240519_020215_2_0_2_1.json",
+  "source": "labels_train_val/955_20240519_020215_2_0_2_1.json",
+  "source_sha256": "22f2739c7506d7d78d3f69760c8e6242499e8a8f48a67c241ec833cc2df7ccd0",
+  "created": "2026-12-19T21:32:51+08:00",
+  "parent": null,
+  "baseline": null,
+  "authoring": "manual_revision_pending_review"
+}

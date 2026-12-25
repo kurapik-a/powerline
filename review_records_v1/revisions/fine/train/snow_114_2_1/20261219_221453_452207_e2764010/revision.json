@@ -1,0 +1,13 @@
+{
+  "image_id": "snow_114_2_1",
+  "split": "train",
+  "phase": "fine",
+  "id": "20261219_221453_452207_e2764010",
+  "file": "revisions/fine/train/snow_114_2_1/20261219_221453_452207_e2764010/snow_114_2_1.json",
+  "source": "labels_train_val/snow_114_2_1.json",
+  "source_sha256": "864eeb9d663a1db12d6a9edc136ff8b9bbe2b0f5e211d751065176a94103aa6b",
+  "created": "2026-12-19T22:14:53+08:00",
+  "parent": null,
+  "baseline": null,
+  "authoring": "manual_revision_pending_review"
+}

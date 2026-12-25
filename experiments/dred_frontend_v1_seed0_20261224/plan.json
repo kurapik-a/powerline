@@ -1,0 +1,19 @@
+{
+  "arms": [
+    "C0_vgg512_base",
+    "C1_ada_skel",
+    "C2_dred_full"
+  ],
+  "seed": 0,
+  "crop_size": 512,
+  "lr_schedule": "exact_B0_Full_aligned",
+  "refreshed_train_ids": [
+    "726_20240519_103100_1_0_2_1",
+    "snow_78_2_1"
+  ],
+  "val_manifest_sha256": "76e371e127b373b5642b331e049948d36ccd0c911078c3efd573f552e1798044",
+  "pool_manifest_sha256": "99c7f1d4544be85b1497efeb4ef0c60635f892ebde429b69221b84a51685ad00",
+  "v2_weak_sha256": "e33544ece7accff902c533ff1a26d21044094fcd3ba706ae429d3dc87ba4c6f4",
+  "crops_512_sha256": "6b51318ea10999868b1df9d850ba262a7dcca4f8277d842aaa6b583ecab9f5e6",
+  "vgg16_imagenet_sha256": "397923af8e79cdbb6a7127f12361acd7a2f83e06b05044ddf496e83de57a5bf0"
+}

@@ -1,0 +1,27 @@
+{
+ "seed": 0,
+ "lr_aligned": true,
+ "arms": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "skips": {
+  "B1": [
+   0,
+   0,
+   0
+  ],
+  "B2": [
+   0,
+   0,
+   0
+  ],
+  "B3": [
+   0,
+   0,
+   0
+  ]
+ },
+ "protected_files_verified": 398
+}

@@ -1,0 +1,732 @@
+{
+  "schema_version": "visible_polylines_revision_v1",
+  "image_id": "20240520_030214_2_0_2_1",
+  "width": 864,
+  "height": 648,
+  "image_path": "D:\\DeepLearning\\paper_work\\transmission_line_dataset_v1_20261024\\VOCdevkit\\VOC2007\\JPEGImages\\20240520_030214_2_0_2_1.jpg",
+  "mask_path": "D:\\DeepLearning\\paper_work\\transmission_line_dataset_v1_20261024\\VOCdevkit\\VOC2007\\SegmentationClass\\20240520_030214_2_0_2_1.png",
+  "split": "train",
+  "coordinate_system": "original_image_pixel_xy",
+  "annotation_status": "human_revision_pending_review",
+  "qa_status": "pending_review",
+  "all_target_instances_confirmed_by_annotator": false,
+  "unknown_or_ignored_regions": [],
+  "occlusion_annotation_status": "not_separately_annotated",
+  "mask_provenance": "unknown_until_confirmed",
+  "source_annotation_sha256": "3091493d92ef7f8c7c828f190fff2f5c8a106e6c1b91647d2b03ed8815ae5da6",
+  "notes": "",
+  "source_gold_label": "D:\\DeepLearning\\paper_work\\transmission_line_dataset_v1_20261024\\exports\\reviewed_curves_gold_v1_20261025\\labels\\20240520_030214_2_0_2_1.json",
+  "instances": [
+    {
+      "instance_id": "11",
+      "group_id": null,
+      "track_id": null,
+      "fragment_order_rule": "manual_storage_order",
+      "occluded_geometry_ground_truth_available": false,
+      "fragments": [
+        {
+          "fragment_id": "c001",
+          "polyline_xy": [
+            [
+              248.1,
+              1.4
+            ],
+            [
+              306,
+              188
+            ],
+            [
+              327,
+              251
+            ],
+            [
+              328,
+              259
+            ]
+          ],
+          "length_px": 269.8465713317361,
+          "visibility": "observed_candidate",
+          "visibility_provenance": "manual_revision_pending_review",
+          "curve_review_status": "pending_review"
+        }
+      ]
+    },
+    {
+      "instance_id": "20",
+      "group_id": null,
+      "track_id": null,
+      "fragment_order_rule": "manual_storage_order",
+      "occluded_geometry_ground_truth_available": false,
+      "fragments": [
+        {
+          "fragment_id": "c002",
+          "polyline_xy": [
+            [
+              722,
+              7
+            ],
+            [
+              679,
+              133
+            ],
+            [
+              662,
+              178
+            ],
+            [
+              651,
+              211
+            ]
+          ],
+          "length_px": 216.02437770201843,
+          "visibility": "observed_candidate",
+          "visibility_provenance": "manual_revision_pending_review",
+          "curve_review_status": "pending_review"
+        },
+        {
+          "fragment_id": "c011",
+          "polyline_xy": [
+            [
+              618,
+              295
+            ],
+            [
+              618,
+              301
+            ],
+            [
+              613,
+              317
+            ],
+            [
+              604,
+              335
+            ]
+          ],
+          "length_px": 42.88766641173832,
+          "visibility": "observed_candidate",
+          "visibility_provenance": "manual_revision_pending_review",
+          "curve_review_status": "pending_review"
+        },
+        {
+          "fragment_id": "c017",
+          "polyline_xy": [
+            [
+              563.2812957763672,
+              426.5277900695801
+            ],
+            [
+              558,
+              435
+            ],
+            [
+              552.7256927490234,
+              444.30559158325195
+            ],
+            [
+              543,
+              454
+            ]
+          ],
+          "length_px": 34.41198171188725,
+          "visibility": "observed_candidate",
+          "visibility_provenance": "manual_revision_pending_review",
+          "curve_review_status": "pending_review"
+        }
+      ]
+    },
+    {
+      "instance_id": "8",
+      "group_id": null,
+      "track_id": null,
+      "fragment_order_rule": "manual_storage_order",
+      "occluded_geometry_ground_truth_available": false,
+      "fragments": [
+        {
+          "fragment_id": "c003",
+          "polyline_xy": [
+            [
+              142.5,
+              0.7
+            ],
+            [
+              148,
+              12
+            ],
+            [
+              191,
+              112
+            ],
+            [
+              272,
+              293
+            ],
+            [
+              294,
+              336
+            ],
+            [
+              308,
+              368
+            ],
+            [
+              329,
+              410
+            ],
+            [
+              331,
+              411
+            ]
+          ],
+          "length_px": 452.141418741599,
+          "visibility": "observed_candidate",
+          "visibility_provenance": "manual_revision_pending_review",
+          "curve_review_status": "pending_review"
+        }
+      ]
+    },
+    {
+      "instance_id": "9",
+      "group_id": null,
+      "track_id": null,
+      "fragment_order_rule": "manual_storage_order",
+      "occluded_geometry_ground_truth_available": false,
+      "fragments": [
+        {
+          "fragment_id": "c004",
+          "polyline_xy": [
+            [
+              170.1,
+              1
+            ],
+            [
+              179,
+              21
+            ],
+            [
+              228,
+              146
+            ],
+            [
+              277,
+              260
+            ],
+            [
+              306,
+              332
+            ],
+            [
+              339,
+              406
+            ],
+            [
+              342,
+              409
+            ]
+          ],
+          "length_px": 443.12465592987644,
+          "visibility": "observed_candidate",
+          "visibility_provenance": "manual_revision_pending_review",
+          "curve_review_status": "pending_review"
+        }
+      ]
+    },
+    {
+      "instance_id": "10",
+      "group_id": null,
+      "track_id": null,
+      "fragment_order_rule": "manual_storage_order",
+      "occluded_geometry_ground_truth_available": false,
+      "fragments": [
+        {
+          "fragment_id": "c005",
+          "polyline_xy": [
+            [
+              231.3,
+              2.2
+            ],
+            [
+              299,
+              207
+            ],
+            [
+              312,
+              244
+            ],
+            [
+              314,
+              246
+            ]
+          ],
+          "length_px": 257.74539934119343,
+          "visibility": "observed_candidate",
+          "visibility_provenance": "manual_revision_pending_review",
+          "curve_review_status": "pending_review"
+        }
+      ]
+    },
+    {
+      "instance_id": "16",
+      "group_id": null,
+      "track_id": null,
+      "fragment_order_rule": "manual_storage_order",
+      "occluded_geometry_ground_truth_available": false,
+      "fragments": [
+        {
+          "fragment_id": "c006",
+          "polyline_xy": [
+            [
+              613,
+              8
+            ],
+            [
+              575,
+              203
+            ],
+            [
+              572,
+              218
+            ]
+          ],
+          "length_px": 213.9651234128156,
+          "visibility": "observed_candidate",
+          "visibility_provenance": "manual_revision_pending_review",
+          "curve_review_status": "pending_review"
+        }
+      ]
+    },
+    {
+      "instance_id": "22",
+      "group_id": null,
+      "track_id": null,
+      "fragment_order_rule": "manual_storage_order",
+      "occluded_geometry_ground_truth_available": false,
+      "fragments": [
+        {
+          "fragment_id": "c007",
+          "polyline_xy": [
+            [
+              778,
+              3
+            ],
+            [
+              771,
+              19
+            ],
+            [
+              692,
+              216
+            ],
+            [
+              667,
+              272
+            ],
+            [
+              661.1,
+              287.4
+            ]
+          ],
+          "length_px": 307.5326073591291,
+          "visibility": "observed_candidate",
+          "visibility_provenance": "manual_revision_pending_review",
+          "curve_review_status": "pending_review"
+        },
+        {
+          "fragment_id": "c013",
+          "polyline_xy": [
+            [
+              646,
+              323
+            ],
+            [
+              646,
+              327
+            ],
+            [
+              638,
+              344
+            ],
+            [
+              636,
+              352
+            ],
+            [
+              612,
+              401
+            ],
+            [
+              606,
+              409
+            ]
+          ],
+          "length_px": 95.59639694210622,
+          "visibility": "observed_candidate",
+          "visibility_provenance": "manual_revision_pending_review",
+          "curve_review_status": "pending_review"
+        },
+        {
+          "fragment_id": "c019",
+          "polyline_xy": [
+            [
+              585,
+              458
+            ],
+            [
+              584,
+              464
+            ],
+            [
+              570,
+              489
+            ]
+          ],
+          "length_px": 34.73586009408702,
+          "visibility": "observed_candidate",
+          "visibility_provenance": "manual_revision_pending_review",
+          "curve_review_status": "pending_review"
+        }
+      ]
+    },
+    {
+      "instance_id": "21",
+      "group_id": null,
+      "track_id": null,
+      "fragment_order_rule": "manual_storage_order",
+      "occluded_geometry_ground_truth_available": false,
+      "fragments": [
+        {
+          "fragment_id": "c008",
+          "polyline_xy": [
+            [
+              806,
+              1
+            ],
+            [
+              791,
+              31
+            ],
+            [
+              712,
+              214
+            ],
+            [
+              666,
+              315
+            ],
+            [
+              632,
+              384
+            ],
+            [
+              619,
+              405
+            ]
+          ],
+          "length_px": 445.4670737837131,
+          "visibility": "observed_candidate",
+          "visibility_provenance": "manual_revision_pending_review",
+          "curve_review_status": "pending_review"
+        },
+        {
+          "fragment_id": "c020",
+          "polyline_xy": [
+            [
+              591,
+              466
+            ],
+            [
+              588,
+              475
+            ],
+            [
+              581,
+              485
+            ],
+            [
+              577,
+              488
+            ]
+          ],
+          "length_px": 26.69338859623884,
+          "visibility": "observed_candidate",
+          "visibility_provenance": "manual_revision_pending_review",
+          "curve_review_status": "pending_review"
+        }
+      ]
+    },
+    {
+      "instance_id": "17",
+      "group_id": null,
+      "track_id": null,
+      "fragment_order_rule": "manual_storage_order",
+      "occluded_geometry_ground_truth_available": false,
+      "fragments": [
+        {
+          "fragment_id": "c009",
+          "polyline_xy": [
+            [
+              611,
+              288
+            ],
+            [
+              611,
+              293
+            ],
+            [
+              602,
+              320
+            ],
+            [
+              596,
+              331
+            ]
+          ],
+          "length_px": 45.99046302765708,
+          "visibility": "observed_candidate",
+          "visibility_provenance": "manual_revision_pending_review",
+          "curve_review_status": "pending_review"
+        }
+      ]
+    },
+    {
+      "instance_id": "5",
+      "group_id": null,
+      "track_id": null,
+      "fragment_order_rule": "manual_storage_order",
+      "occluded_geometry_ground_truth_available": false,
+      "fragments": [
+        {
+          "fragment_id": "c010",
+          "polyline_xy": [
+            [
+              117,
+              292
+            ],
+            [
+              3,
+              304
+            ]
+          ],
+          "length_px": 114.6298390472568,
+          "visibility": "observed_candidate",
+          "visibility_provenance": "manual_revision_pending_review",
+          "curve_review_status": "pending_review"
+        }
+      ]
+    },
+    {
+      "instance_id": "1",
+      "group_id": null,
+      "track_id": null,
+      "fragment_order_rule": "manual_storage_order",
+      "occluded_geometry_ground_truth_available": false,
+      "fragments": [
+        {
+          "fragment_id": "c014",
+          "polyline_xy": [
+            [
+              3,
+              332
+            ],
+            [
+              5,
+              334
+            ],
+            [
+              55,
+              333
+            ],
+            [
+              83.83680725097656,
+              333.7500190734863
+            ],
+            [
+              111.05903625488281,
+              332.6389045715332
+            ]
+          ],
+          "length_px": 108.9298808202933,
+          "visibility": "observed_candidate",
+          "visibility_provenance": "manual_revision_pending_review",
+          "curve_review_status": "pending_review"
+        }
+      ]
+    },
+    {
+      "instance_id": "7",
+      "group_id": null,
+      "track_id": null,
+      "fragment_order_rule": "manual_storage_order",
+      "occluded_geometry_ground_truth_available": false,
+      "fragments": [
+        {
+          "fragment_id": "c015",
+          "polyline_xy": [
+            [
+              112.17013549804688,
+              335.9722480773926
+            ],
+            [
+              99.39236450195312,
+              337.0833625793457
+            ],
+            [
+              83.83680725097656,
+              338.7500190734863
+            ],
+            [
+              66.61457824707031,
+              339.86113357543945
+            ],
+            [
+              54,
+              341
+            ],
+            [
+              5,
+              346
+            ]
+          ],
+          "length_px": 107.6489356659601,
+          "visibility": "observed_candidate",
+          "visibility_provenance": "manual_revision_pending_review",
+          "curve_review_status": "pending_review"
+        }
+      ]
+    },
+    {
+      "instance_id": "4",
+      "group_id": null,
+      "track_id": null,
+      "fragment_order_rule": "manual_storage_order",
+      "occluded_geometry_ground_truth_available": false,
+      "fragments": [
+        {
+          "fragment_id": "c016",
+          "polyline_xy": [
+            [
+              101.5,
+              383.5
+            ],
+            [
+              9,
+              397
+            ],
+            [
+              6,
+              397
+            ],
+            [
+              4,
+              395
+            ]
+          ],
+          "length_px": 99.30837149785758,
+          "visibility": "observed_candidate",
+          "visibility_provenance": "manual_revision_pending_review",
+          "curve_review_status": "pending_review"
+        }
+      ]
+    },
+    {
+      "instance_id": "3",
+      "group_id": null,
+      "track_id": null,
+      "fragment_order_rule": "manual_storage_order",
+      "occluded_geometry_ground_truth_available": false,
+      "fragments": [
+        {
+          "fragment_id": "c018",
+          "polyline_xy": [
+            [
+              101,
+              430.2
+            ],
+            [
+              14,
+              441
+            ],
+            [
+              4,
+              441
+            ],
+            [
+              2,
+              439
+            ]
+          ],
+          "length_px": 100.49620912018622,
+          "visibility": "observed_candidate",
+          "visibility_provenance": "manual_revision_pending_review",
+          "curve_review_status": "pending_review"
+        }
+      ]
+    },
+    {
+      "instance_id": "6",
+      "group_id": null,
+      "track_id": null,
+      "fragment_order_rule": "manual_storage_order",
+      "occluded_geometry_ground_truth_available": false,
+      "fragments": [
+        {
+          "fragment_id": "c021",
+          "polyline_xy": [
+            [
+              93.4,
+              486.1
+            ],
+            [
+              4,
+              506
+            ]
+          ],
+          "length_px": 91.58804507139564,
+          "visibility": "observed_candidate",
+          "visibility_provenance": "manual_revision_pending_review",
+          "curve_review_status": "pending_review"
+        }
+      ]
+    },
+    {
+      "instance_id": "2",
+      "group_id": null,
+      "track_id": null,
+      "fragment_order_rule": "manual_storage_order",
+      "occluded_geometry_ground_truth_available": false,
+      "fragments": [
+        {
+          "fragment_id": "c022",
+          "polyline_xy": [
+            [
+              102,
+              531
+            ],
+            [
+              4,
+              548
+            ]
+          ],
+          "length_px": 99.46356116689167,
+          "visibility": "observed_candidate",
+          "visibility_provenance": "manual_revision_pending_review",
+          "curve_review_status": "pending_review"
+        }
+      ]
+    }
+  ],
+  "training_ready": false,
+  "revision": {
+    "image_id": "20240520_030214_2_0_2_1",
+    "split": "train",
+    "phase": "fine",
+    "id": "20261219_203957_441137_e7c52e99",
+    "file": "revisions/fine/train/20240520_030214_2_0_2_1/20261219_203957_441137_e7c52e99/20240520_030214_2_0_2_1.json",
+    "source": "labels_train_val/20240520_030214_2_0_2_1.json",
+    "source_sha256": "293ada437ae2b9483fcce32357406d8dc042791bd242f7da5a7d7b93496a6bf9",
+    "created": "2026-12-19T20:39:57+08:00",
+    "parent": null,
+    "baseline": null,
+    "authoring": "manual_revision_pending_review"
+  }
+}

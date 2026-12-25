@@ -1,0 +1,22 @@
+{
+  "epochs": 100,
+  "patch": 256,
+  "batch": 8,
+  "seed": 0,
+  "check_steps": 300,
+  "check_gate": "positive response > background + .3 and last loss < .7 first loss",
+  "eval_epochs": [
+    20,
+    40,
+    60,
+    80,
+    100
+  ],
+  "heat_threshold": 0.35,
+  "min_path": 12,
+  "max_gap": 80,
+  "relation_threshold": 0.5,
+  "relation_steps": 400,
+  "feature_symmetry": "sorted paired geometry features; absolute embedding differences",
+  "test_geometry_read": false
+}

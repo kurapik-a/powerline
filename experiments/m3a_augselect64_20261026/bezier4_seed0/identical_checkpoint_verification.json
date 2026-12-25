@@ -1,0 +1,8 @@
+{
+  "best_epoch": 100,
+  "last_epoch": 100,
+  "identical_model_tensors": 191,
+  "best_sha256": "3415119b8cf4778a8e8cda2760987622df2d884626792c9741537c1e5512c330",
+  "last_sha256": "f3a48a2cce3026611d1309770128b01f3bca5c03d6651bc248b28a358abc5e0e",
+  "evaluation_reused": true
+}
