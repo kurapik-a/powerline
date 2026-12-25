@@ -1,0 +1,14 @@
+{
+  "swap_symmetry_max_err": 8.926178461611187e-08,
+  "straight_shrink_factor": 0.0,
+  "straight_cat_err_px": 0.7795362760082669,
+  "straight_lin_err_px": 0.7795362830795048,
+  "straight_bez_err_px": 0.9867538649325421,
+  "curved_shrink_factor": 0.999206680810935,
+  "curved_cat_err_px": 0.8589940354276023,
+  "curved_lin_err_px": 1.5208645032063863,
+  "curved_bez_err_px": 1.1402582204731728,
+  "zero_gap_finite": true,
+  "milp_fixed_crossing_swap": true,
+  "all_passed": true
+}

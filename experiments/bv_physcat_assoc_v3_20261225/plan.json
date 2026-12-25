@@ -1,0 +1,23 @@
+{
+  "experiment": "bv_physcat_assoc_v3_20261225",
+  "date": "2026-12-25",
+  "max_gap_px": 100.0,
+  "frontends": [
+    "C0_vgg512_base",
+    "C1_ada_skel",
+    "B0_Full"
+  ],
+  "arms": [
+    "A0_unconnected",
+    "A1_geom_legacy",
+    "A2_mlp_legacy",
+    "A3_physcat_v3_energy",
+    "A4_bv_physcat_v3_full"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "test_sealed": true
+}
