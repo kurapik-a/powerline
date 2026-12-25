@@ -1,0 +1,2 @@
+﻿model,params_M,backbone_params_M,head_decoder_params_M,gflops_512,gmacs_512,lat_fp16_ms_512,lat_fp32_ms_512,gflops_864x648,gmacs_864x648,lat_fp16_ms_864x648,lat_fp32_ms_864x648
+L2_hrnet_w18_sgf,9.726,9.562,0.163,52.31,26.16,56.33,42.29,115.86,57.93,72.88,63.14

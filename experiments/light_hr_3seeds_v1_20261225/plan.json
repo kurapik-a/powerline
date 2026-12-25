@@ -1,0 +1,23 @@
+{
+  "experiment": "light_hr_3seeds_v1_20261225",
+  "date": "2026-12-25",
+  "arms": [
+    "L2_hrnet_w18_hr",
+    "L4_thinline_hrnet",
+    "L2_hrnet_w18_sgf"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "crop_sha256": {
+    "seed0": "6b51318ea10999868b1df9d850ba262a7dcca4f8277d842aaa6b583ecab9f5e6",
+    "seed1": "ea4d88880ccd81d08bd82bb9126260da47dec90fced7822b37b183db9b56db3c",
+    "seed2": "0fbb3c6e4bab59d6f24b12fd18c93cf2d1e421e5499061d4d85f99f2c00b52c6"
+  },
+  "hrnet_w18_sha256": "f9e3c451448c037d4dd549c96f3013d2926b492f69f27c74bbcc909e053e677c",
+  "convnext_tiny_sha256": "983f1562536e84ff750a1576fb08e54de751dbf2e17c0d8a4a13704341fdcd3d",
+  "val_manifest_sha256": "76e371e127b373b5642b331e049948d36ccd0c911078c3efd573f552e1798044",
+  "test_sealed": true
+}

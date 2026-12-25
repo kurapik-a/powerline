@@ -1,0 +1,21 @@
+{
+  "arm": "L2_hrnet_w18_sgf",
+  "seed": 0,
+  "crop_size": 512,
+  "lr_schedule": "exact_B0_Full_aligned",
+  "adaptive_target": false,
+  "use_skel_loss": false,
+  "use_conv_loss": false,
+  "weak_replay_weight": 0.3,
+  "params_M": 9.726,
+  "initial_state_sha256": "a7ac64254e748bdd04633ae7e2fbc0946f6fc415459718d9db502837d8c8eb4c",
+  "pretrain_state_sha256": "aebbf26bc94c060477a5a10b637582da728eaea18fd13f1f8ddf8cfb2b96e681",
+  "final_state_sha256": "1805c2dbd0b24ba17a2afd9126d0865eb5f8fd15f693c11dfe7b5d9312ea29ef",
+  "pretrain_updates": 935,
+  "pretrain_skips": 0,
+  "fine_updates": 1600,
+  "fine_skips": 0,
+  "pretrain_seconds": 930.1,
+  "total_seconds": 3335.8,
+  "plan_sha256": "6b51318ea10999868b1df9d850ba262a7dcca4f8277d842aaa6b583ecab9f5e6"
+}

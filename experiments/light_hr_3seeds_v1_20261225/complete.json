@@ -1,0 +1,26 @@
+{
+  "completed_at": "2026-12-26T04:18:20+08:00",
+  "arms": [
+    "L2_hrnet_w18_hr",
+    "L4_thinline_hrnet",
+    "L2_hrnet_w18_sgf"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "skips": {
+    "L2_hrnet_w18_hr_s0": 0,
+    "L2_hrnet_w18_hr_s1": 0,
+    "L2_hrnet_w18_hr_s2": 0,
+    "L4_thinline_hrnet_s0": 0,
+    "L4_thinline_hrnet_s1": 0,
+    "L4_thinline_hrnet_s2": 0,
+    "L2_hrnet_w18_sgf_s0": 0,
+    "L2_hrnet_w18_sgf_s1": 0,
+    "L2_hrnet_w18_sgf_s2": 0
+  },
+  "protected_files_verified": 398,
+  "test_sealed": true
+}
