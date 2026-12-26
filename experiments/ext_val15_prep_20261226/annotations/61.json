@@ -1,0 +1,75 @@
+{
+  "schema_version": "visible_polylines_revision_v1",
+  "image_id": "ext_val15_61",
+  "ext_id": "61",
+  "viewpoint_group": "C19",
+  "category": "closeup",
+  "width": 640,
+  "height": 640,
+  "image_path": "D:\\DeepLearning\\paper_work\\experiments\\img_inference_20261226\\rgb\\61.png",
+  "split": "ext_val15",
+  "coordinate_system": "original_image_pixel_xy",
+  "annotation_status": "human_verified",
+  "qa_status": "verified",
+  "all_target_instances_confirmed_by_annotator": true,
+  "unknown_or_ignored_regions": [],
+  "occlusion_annotation_status": "not_separately_annotated",
+  "scale_vs_864": 0.7407,
+  "eval_tolerances_px": {
+    "native_4px": 4,
+    "equiv_864_4px": 2.96
+  },
+  "pixel_sha256": "9d569ccc94120c39c750b14c3a3c3742503dde93de7b708502b9eb4b9517251e",
+  "source_file": "img\\Power_line_fault_detection__broken1394_jpg.rf.60aecdb7c27797483a6990d6291e3fe5__dda9b0d4.jpg",
+  "notes": "草地强杂波背景与橙色吊挂物强负例",
+  "instances": [
+    {
+      "instance_id": "1",
+      "group_id": null,
+      "track_id": null,
+      "fragment_order_rule": "manual_storage_order",
+      "occluded_geometry_ground_truth_available": false,
+      "fragments": [
+        {
+          "fragment_id": "c001",
+          "polyline_xy": [
+            [
+              3.1,
+              294.6
+            ],
+            [
+              259.7,
+              221.6
+            ],
+            [
+              284.6,
+              214.5
+            ]
+          ]
+        },
+        {
+          "fragment_id": "c002",
+          "polyline_xy": [
+            [
+              322,
+              202.4
+            ],
+            [
+              493,
+              150.7
+            ],
+            [
+              611.6,
+              115.9
+            ],
+            [
+              638.5,
+              107.7
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "updated_at": "2026-12-26T14:49:03+08:00"
+}

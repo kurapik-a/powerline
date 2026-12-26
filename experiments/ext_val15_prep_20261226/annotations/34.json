@@ -1,0 +1,344 @@
+{
+  "schema_version": "visible_polylines_revision_v1",
+  "image_id": "ext_val15_34",
+  "ext_id": "34",
+  "viewpoint_group": "V8",
+  "category": "field",
+  "width": 1920,
+  "height": 1080,
+  "image_path": "D:\\DeepLearning\\paper_work\\experiments\\img_inference_20261226\\rgb\\34.png",
+  "split": "ext_val15",
+  "coordinate_system": "original_image_pixel_xy",
+  "annotation_status": "human_verified",
+  "qa_status": "verified",
+  "all_target_instances_confirmed_by_annotator": true,
+  "unknown_or_ignored_regions": [],
+  "occlusion_annotation_status": "not_separately_annotated",
+  "scale_vs_864": 2.2222,
+  "eval_tolerances_px": {
+    "native_4px": 4,
+    "equiv_864_4px": 8.89
+  },
+  "pixel_sha256": "3d9e9bc4b418ca88abb1897d51d9e9d94bb050f8733334178d4b907f1005b9c9",
+  "source_file": "img\\472838等5项文件\\472846\\11905674.jpg",
+  "notes": "472846/472854 夜间塔内强钢构负例与角标文字水印",
+  "instances": [
+    {
+      "instance_id": "1",
+      "group_id": null,
+      "track_id": null,
+      "fragment_order_rule": "manual_storage_order",
+      "occluded_geometry_ground_truth_available": false,
+      "fragments": [
+        {
+          "fragment_id": "c001",
+          "polyline_xy": [
+            [
+              92.2,
+              848.1
+            ],
+            [
+              125.8,
+              868.2
+            ],
+            [
+              149.2,
+              880.4
+            ],
+            [
+              188.8,
+              896.9
+            ],
+            [
+              236.9,
+              914.3
+            ],
+            [
+              280.1,
+              927.9
+            ],
+            [
+              298.2,
+              933.5
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "instance_id": "2",
+      "group_id": null,
+      "track_id": null,
+      "fragment_order_rule": "manual_storage_order",
+      "occluded_geometry_ground_truth_available": false,
+      "fragments": [
+        {
+          "fragment_id": "c001",
+          "polyline_xy": [
+            [
+              77,
+              865.5
+            ],
+            [
+              115.6,
+              888.7
+            ],
+            [
+              151.3,
+              906.7
+            ],
+            [
+              184,
+              922.1
+            ],
+            [
+              219.3,
+              934.9
+            ],
+            [
+              252.2,
+              949.1
+            ],
+            [
+              291.2,
+              959.2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "instance_id": "3",
+      "group_id": null,
+      "track_id": null,
+      "fragment_order_rule": "manual_storage_order",
+      "occluded_geometry_ground_truth_available": false,
+      "fragments": [
+        {
+          "fragment_id": "c001",
+          "polyline_xy": [
+            [
+              43.4,
+              893
+            ],
+            [
+              87.4,
+              919
+            ],
+            [
+              123.6,
+              934.6
+            ],
+            [
+              164.1,
+              949.1
+            ],
+            [
+              207.4,
+              963
+            ],
+            [
+              256,
+              977.2
+            ],
+            [
+              290.5,
+              986
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "instance_id": "4",
+      "group_id": null,
+      "track_id": null,
+      "fragment_order_rule": "manual_storage_order",
+      "occluded_geometry_ground_truth_available": false,
+      "fragments": [
+        {
+          "fragment_id": "c001",
+          "polyline_xy": [
+            [
+              98.3,
+              896.3
+            ],
+            [
+              136.4,
+              911.4
+            ],
+            [
+              158.4,
+              919.7
+            ],
+            [
+              169.8,
+              922.1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "instance_id": "5",
+      "group_id": null,
+      "track_id": null,
+      "fragment_order_rule": "manual_storage_order",
+      "occluded_geometry_ground_truth_available": false,
+      "fragments": [
+        {
+          "fragment_id": "c001",
+          "polyline_xy": [
+            [
+              1634.7,
+              939.6
+            ],
+            [
+              1673.6,
+              928.6
+            ],
+            [
+              1713.9,
+              913.3
+            ],
+            [
+              1755.4,
+              896.1
+            ],
+            [
+              1804.6,
+              869.6
+            ],
+            [
+              1824.8,
+              856.4
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "instance_id": "6",
+      "group_id": null,
+      "track_id": null,
+      "fragment_order_rule": "manual_storage_order",
+      "occluded_geometry_ground_truth_available": false,
+      "fragments": [
+        {
+          "fragment_id": "c001",
+          "polyline_xy": [
+            [
+              1630.7,
+              948.9
+            ],
+            [
+              1665.4,
+              941.3
+            ],
+            [
+              1704.9,
+              929.9
+            ],
+            [
+              1753.3,
+              911
+            ],
+            [
+              1802.8,
+              888
+            ],
+            [
+              1853.6,
+              859.7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "instance_id": "7",
+      "group_id": null,
+      "track_id": null,
+      "fragment_order_rule": "manual_storage_order",
+      "occluded_geometry_ground_truth_available": false,
+      "fragments": [
+        {
+          "fragment_id": "c001",
+          "polyline_xy": [
+            [
+              1643.9,
+              977.3
+            ],
+            [
+              1697.3,
+              961.6
+            ],
+            [
+              1745.8,
+              945.6
+            ],
+            [
+              1801.2,
+              921.9
+            ],
+            [
+              1843.3,
+              902.2
+            ],
+            [
+              1887.6,
+              876.8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "instance_id": "8",
+      "group_id": null,
+      "track_id": null,
+      "fragment_order_rule": "manual_storage_order",
+      "occluded_geometry_ground_truth_available": false,
+      "fragments": [
+        {
+          "fragment_id": "c001",
+          "polyline_xy": [
+            [
+              1915.5,
+              877.4
+            ],
+            [
+              1857.9,
+              909.7
+            ],
+            [
+              1817.7,
+              931.3
+            ],
+            [
+              1777.1,
+              949.8
+            ],
+            [
+              1743.6,
+              961.2
+            ],
+            [
+              1710.7,
+              971.6
+            ],
+            [
+              1681,
+              979.7
+            ],
+            [
+              1658.2,
+              986.1
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "updated_at": "2026-12-26T14:55:34+08:00"
+}
