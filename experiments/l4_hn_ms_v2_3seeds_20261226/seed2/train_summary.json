@@ -1,0 +1,20 @@
+{
+  "arm": "L4_hn_ms_v2",
+  "seed": 2,
+  "init_ckpt": "experiments/light_hr_3seeds_v1_20261225/seed2/L4_thinline_hrnet/fine_phase2.pt",
+  "init_state_sha256": "a504363f3bbf2b969c406e8a81282f94228c9679320dc3d96c95b3cfec4b452e",
+  "final_state_sha256": "df987269235bb25ef6ded7a5658027d7e5bd1890fcede0dfd180a0f8a5dbf11e",
+  "epochs": 40,
+  "updates": 320,
+  "skips": 0,
+  "weak_hn_mining": false,
+  "lambda_ohem_weak": 0.0,
+  "lambda_ohem_manual": 0.06,
+  "ohem_topk_manual": 1024,
+  "lambda_osd": 0.2,
+  "weak_replay_weight": 0.35,
+  "train_seconds": 505.0,
+  "total_seconds": 509.9,
+  "protected_hashes_unchanged": true,
+  "test_sealed_disjoint": true
+}

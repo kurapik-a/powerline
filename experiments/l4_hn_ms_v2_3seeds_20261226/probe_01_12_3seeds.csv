@@ -1,0 +1,9 @@
+﻿arm,model,text_hit_mean,text_hit_sd,top_res_mean,through_mean
+L4_base,A_native,8.67,0.58,93.33,61.67
+L4_base,A_864,2.67,2.52,48.0,47.0
+L4_base,C2F_A,4.33,4.51,93.33,61.67
+L4_base,C2F_A_scale,2.0,3.46,93.0,60.67
+L4_hn_ms_v2,A_native,0.33,0.58,93.33,66.67
+L4_hn_ms_v2,A_864,0.0,0.0,50.67,46.67
+L4_hn_ms_v2,C2F_A,0.0,0.0,93.33,67.0
+L4_hn_ms_v2,C2F_A_scale,0.0,0.0,92.67,66.67

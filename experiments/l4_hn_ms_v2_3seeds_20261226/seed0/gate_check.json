@@ -1,0 +1,12 @@
+{
+  "passed": false,
+  "checks": {
+    "val22_short4_ge_78.5": false,
+    "val22_f1_4_ge_96.6": true,
+    "val22_complete_ge_160": true,
+    "osd_c2f_a_zero": true,
+    "ext_ptf1_eq4_ge_89.0": true,
+    "ext_inf1_eq4_ge_33.0": true,
+    "ext_closeup_ptr_ge_81.0": false
+  }
+}
