@@ -1,0 +1,123 @@
+{
+  "ckpt": "fine_ep40.pt",
+  "ckpt_sha256": "999895bc4bffbd15e5a5398e1b68050e660d6583a3982042b1cb46724d882681",
+  "val22": [
+    {
+      "model": "L4_seed0",
+      "f1_2": 92.07,
+      "f1_4": 96.64,
+      "short4": 80.61,
+      "short4_ex1854": 66.16,
+      "complete": 160,
+      "visible_whole": 164,
+      "splits": 33,
+      "gaps": 15,
+      "dup": 4,
+      "ep_hit4": 264,
+      "ep_med": 2.5,
+      "ep_p90": 20.31,
+      "empty_fp": 1,
+      "empty_arc": 29.1,
+      "snow14_arc": 0.0,
+      "063014_bldg": 81.16,
+      "031501_r4": 100.0,
+      "020214_r4": 89.09,
+      "1854_r4": 91.55,
+      "anch_inst_f1_4": 49.59,
+      "anch_cwsr": 9.09,
+      "anch_empty_fp": 1
+    },
+    {
+      "model": "L4_hn_ms_fine_ep40",
+      "f1_2": 92.26,
+      "f1_4": 96.86,
+      "short4": 75.76,
+      "short4_ex1854": 55.68,
+      "complete": 163,
+      "visible_whole": 167,
+      "splits": 34,
+      "gaps": 11,
+      "dup": 6,
+      "ep_hit4": 265,
+      "ep_med": 2.27,
+      "ep_p90": 21.81,
+      "empty_fp": 0,
+      "empty_arc": 0.0,
+      "snow14_arc": 0.0,
+      "063014_bldg": 78.72,
+      "031501_r4": 99.55,
+      "020214_r4": 86.22,
+      "1854_r4": 92.0,
+      "anch_inst_f1_4": 52.16,
+      "anch_cwsr": 9.68,
+      "anch_empty_fp": 0
+    }
+  ],
+  "probe_01_12": [
+    {
+      "model": "L4_A_native",
+      "text_hit_12": 9,
+      "top_res_96": 96,
+      "L45": 45,
+      "R45": 51,
+      "through_60": 60
+    },
+    {
+      "model": "L4_A_864",
+      "text_hit_12": 5,
+      "top_res_96": 48,
+      "L45": 24,
+      "R45": 24,
+      "through_60": 48
+    },
+    {
+      "model": "L4_C2F_A",
+      "text_hit_12": 9,
+      "top_res_96": 96,
+      "L45": 45,
+      "R45": 51,
+      "through_60": 60
+    },
+    {
+      "model": "L4_C2F_A_scale",
+      "text_hit_12": 6,
+      "top_res_96": 95,
+      "L45": 45,
+      "R45": 50,
+      "through_60": 59
+    },
+    {
+      "model": "HN_A_native",
+      "text_hit_12": 1,
+      "top_res_96": 94,
+      "L45": 44,
+      "R45": 50,
+      "through_60": 72
+    },
+    {
+      "model": "HN_A_864",
+      "text_hit_12": 0,
+      "top_res_96": 56,
+      "L45": 24,
+      "R45": 32,
+      "through_60": 48
+    },
+    {
+      "model": "HN_C2F_A",
+      "text_hit_12": 0,
+      "top_res_96": 94,
+      "L45": 44,
+      "R45": 50,
+      "through_60": 72
+    },
+    {
+      "model": "HN_C2F_A_scale",
+      "text_hit_12": 0,
+      "top_res_96": 93,
+      "L45": 43,
+      "R45": 50,
+      "through_60": 68
+    }
+  ],
+  "frozen_verified": true
+}
