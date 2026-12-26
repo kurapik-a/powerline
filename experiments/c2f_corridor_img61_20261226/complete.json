@@ -1,0 +1,15 @@
+{
+  "completed_at": "2026-12-26T11:37:52+08:00",
+  "elapsed_s": 146.8,
+  "model_state_sha256": "346fb5461e73fc24ac99e6117d4a1f1a6dcc4517ef54ceaf4aa09f166e38dcb7",
+  "hyperparams": {
+    "coarse_side": 864,
+    "heat_thr": 0.2,
+    "min_area": 16,
+    "dilate_r": 18,
+    "blur_sigma": 6.0,
+    "floor_w": 0.2
+  },
+  "protected_files_verified": 398,
+  "test_sealed": true
+}

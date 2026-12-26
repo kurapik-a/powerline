@@ -1,0 +1,26 @@
+{
+  "schema_version": "visible_polylines_revision_v1",
+  "image_id": "ext_val15_04",
+  "ext_id": "04",
+  "viewpoint_group": "V1",
+  "category": "field",
+  "width": 1920,
+  "height": 1080,
+  "image_path": "D:\\DeepLearning\\paper_work\\experiments\\img_inference_20261226\\rgb\\04.png",
+  "split": "ext_val15",
+  "coordinate_system": "original_image_pixel_xy",
+  "annotation_status": "pending_human_annotation",
+  "qa_status": "pending_review",
+  "all_target_instances_confirmed_by_annotator": false,
+  "unknown_or_ignored_regions": [],
+  "occlusion_annotation_status": "not_separately_annotated",
+  "scale_vs_864": 2.2222,
+  "eval_tolerances_px": {
+    "native_4px": 4.0,
+    "equiv_864_4px": 8.89
+  },
+  "pixel_sha256": "9be3b906cb089790f84821d3ca0fd3e789d253e8290c37996997075c6146aa81",
+  "source_file": "img\\470917等5项文件\\470921\\11902910.jpg",
+  "notes": "470917/470921/470925/470929 山区双四分裂导线（同机位不同光照/时间）",
+  "instances": []
+}

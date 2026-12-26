@@ -1,0 +1,26 @@
+{
+  "schema_version": "visible_polylines_revision_v1",
+  "image_id": "ext_val15_58",
+  "ext_id": "58",
+  "viewpoint_group": "C16",
+  "category": "closeup",
+  "width": 640,
+  "height": 640,
+  "image_path": "D:\\DeepLearning\\paper_work\\experiments\\img_inference_20261226\\rgb\\58.png",
+  "split": "ext_val15",
+  "coordinate_system": "original_image_pixel_xy",
+  "annotation_status": "pending_human_annotation",
+  "qa_status": "pending_review",
+  "all_target_instances_confirmed_by_annotator": false,
+  "unknown_or_ignored_regions": [],
+  "occlusion_annotation_status": "not_separately_annotated",
+  "scale_vs_864": 0.7407,
+  "eval_tolerances_px": {
+    "native_4px": 4.0,
+    "equiv_864_4px": 2.96
+  },
+  "pixel_sha256": "80f487710a3f03c4b05020c4d1070bf4278662793d750aba9d1c0109b154cb07",
+  "source_file": "img\\Power_line_fault_detection__broken1387_jpg.rf.914fcd12a223b3921e096c580b29211d__87d35728.jpg",
+  "notes": "暗光铁塔横担背景多线交错",
+  "instances": []
+}

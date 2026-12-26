@@ -1,0 +1,26 @@
+{
+  "schema_version": "visible_polylines_revision_v1",
+  "image_id": "ext_val15_25",
+  "ext_id": "25",
+  "viewpoint_group": "V5",
+  "category": "field",
+  "width": 3264,
+  "height": 2448,
+  "image_path": "D:\\DeepLearning\\paper_work\\experiments\\img_inference_20261226\\rgb\\25.png",
+  "split": "ext_val15",
+  "coordinate_system": "original_image_pixel_xy",
+  "annotation_status": "pending_human_annotation",
+  "qa_status": "pending_review",
+  "all_target_instances_confirmed_by_annotator": false,
+  "unknown_or_ignored_regions": [],
+  "occlusion_annotation_status": "not_separately_annotated",
+  "scale_vs_864": 3.7778,
+  "eval_tolerances_px": {
+    "native_4px": 4.0,
+    "equiv_864_4px": 15.11
+  },
+  "pixel_sha256": "613788752864903757ca974412b9671efecb54a358d166d535115db3f6949060",
+  "source_file": "img\\471474等4项文件\\471486\\11904267.jpg",
+  "notes": "471486 前景斜梁交叉与多分裂线束",
+  "instances": []
+}

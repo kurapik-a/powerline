@@ -1,0 +1,26 @@
+{
+  "schema_version": "visible_polylines_revision_v1",
+  "image_id": "ext_val15_34",
+  "ext_id": "34",
+  "viewpoint_group": "V8",
+  "category": "field",
+  "width": 1920,
+  "height": 1080,
+  "image_path": "D:\\DeepLearning\\paper_work\\experiments\\img_inference_20261226\\rgb\\34.png",
+  "split": "ext_val15",
+  "coordinate_system": "original_image_pixel_xy",
+  "annotation_status": "pending_human_annotation",
+  "qa_status": "pending_review",
+  "all_target_instances_confirmed_by_annotator": false,
+  "unknown_or_ignored_regions": [],
+  "occlusion_annotation_status": "not_separately_annotated",
+  "scale_vs_864": 2.2222,
+  "eval_tolerances_px": {
+    "native_4px": 4.0,
+    "equiv_864_4px": 8.89
+  },
+  "pixel_sha256": "3d9e9bc4b418ca88abb1897d51d9e9d94bb050f8733334178d4b907f1005b9c9",
+  "source_file": "img\\472838等5项文件\\472846\\11905674.jpg",
+  "notes": "472846/472854 夜间塔内强钢构负例与角标文字水印",
+  "instances": []
+}

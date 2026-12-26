@@ -1,0 +1,13 @@
+﻿category,method,n_imgs,total_inst,med_inst,med_max_arc,sum_visible_links,sum_hidden_links
+field,L4_native_base,40,3121,61.0,688.9,0,0
+field,A_native_base,40,2210,53.0,785.0,720,191
+field,A_864_base,40,634,16.0,786.3,94,22
+field,C2F_L4,40,2541,45.5,688.9,0,0
+field,C2F_A,40,1699,32.0,785.0,680,162
+field,C2F_A_scale,40,1338,24.0,785.0,480,133
+closeup,L4_native_base,0,0,nan,nan,0,0
+closeup,A_native_base,0,0,nan,nan,0,0
+closeup,A_864_base,0,0,nan,nan,0,0
+closeup,C2F_L4,21,285,12.0,610.9,0,0
+closeup,C2F_A,21,224,10.0,610.9,38,23
+closeup,C2F_A_scale,21,224,10.0,610.9,38,23

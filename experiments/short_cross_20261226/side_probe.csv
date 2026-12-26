@@ -1,0 +1,15 @@
+﻿front,view,left,right,both
+C0,cap72,10,19,7
+C0,enh,12,21,9
+C0,enhzoom,11,24,8
+C0,short,13,24,11
+C0,weak,17,25,14
+C0,weak2,17,25,14
+C0,zoom,12,30,12
+L4,cap72,21,27,21
+L4,enh,22,32,22
+L4,enhzoom,21,31,21
+L4,short,23,29,23
+L4,weak,24,29,24
+L4,weak2,24,30,24
+L4,zoom,21,31,21

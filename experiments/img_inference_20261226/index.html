@@ -1,0 +1,84 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><title>输电线检测 · 61 图配对观察</title>
+<style>
+body{margin:18px;background:#101925;color:#e0e9f5;font:15px "Microsoft YaHei",sans-serif}
+header,nav{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:10px 0}
+b{font-size:20px;margin-right:14px}button,select,a{border:1px solid #425368;background:#1f2d42;color:white;border-radius:6px;padding:7px 12px;text-decoration:none;font:inherit;cursor:pointer}
+button:hover,a:hover{background:#395376}main{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+section{min-width:0;background:#1a293b}div{padding:7px;font-size:14px}canvas{display:block;width:100%;cursor:grab;touch-action:none}
+section:nth-child(4n) div{color:#63eddb}small{color:#adc2d8;font-size:13px}input{accent-color:#32b5a6}
+@media(max-width:900px){main{grid-template-columns:repeat(2,1fr)}}
+</style>
+<header><b>输电线检测 / 61 图</b><button onclick="go(-1)">←</button><select id="photo" onchange="go(0)"></select><button onclick="go(1)">→</button>
+<select id="mode" onchange="layout()"><option>全部模型</option><option>B0-Full</option><option>C0 · VGG16</option><option>L4 · HRNet</option><option selected>L4 + anchored</option><option>L4 对照关联</option></select>
+<a id="sheet" target="_blank">八格图</a><a id="src" target="_blank">原始像素</a><a href="metrics.csv">明细</a></header>
+<nav><button onclick="reset()">复位</button><label>同步放大 <input id="zoom" type="range" min="1" max="12" step=".1" value="1" oninput="draw()"></label>
+<label><input type="checkbox" checked id="overlay" onchange="draw()">显示预测</label><label><input type="checkbox" checked id="rings" onchange="draw()">连接端点</label>
+<small>滚轮缩放，拖动平移，按住空格看底图。点击线条单独查看该实例，点击空白恢复。</small></nav>
+<main id="grid"></main><p><small>原图与长边 864 输入配对 · Seed 0 · 无人工真值。颜色按实例循环，不跨图匹配。黄圈表示可见补线，白圈仅合并身份。预测数量不等于真实根数。</small></p>
+<script src="list.js"></script><script>
+const $=id=>document.getElementById(id),photo=$('photo'),grid=$('grid'),zoom=$('zoom')
+list.forEach(t=>photo.add(new Option(t)))
+let img,data,x=.5,y=.5,drag,hide=false
+function go(d){
+ photo.selectedIndex=(photo.selectedIndex+d+61)%61
+ const k=String(photo.selectedIndex+1).padStart(2,'0')
+ $('sheet').href='grids/'+k+'.jpg'
+ $('src').href='rgb/'+k+'.png'
+ data=null;grid.replaceChildren();img=new Image();img.onload=layout;img.src=$('src').href
+ const s=document.createElement('script');s.src='data/'+k+'.js';s.onload=()=>s.remove();document.body.append(s);reset()
+}
+function show(i,v){if(photo.selectedIndex===i-1){data=v;layout()}}
+function reset(){x=y=.5;zoom.value=1;draw()}
+function layout(){
+ if(!data||!img.naturalWidth)return
+ grid.replaceChildren()
+ let m=$('mode').selectedIndex
+ if(m)grid.style.gridTemplateColumns='repeat(2,1fr)';else grid.style.gridTemplateColumns=''
+ for(let i=0;i<8;i++){
+ if(m&&(m===5?i%4<2:i%4!==m-1))continue
+ let a=document.createElement('section'),c=document.createElement('canvas'),t=document.createElement('div'),d=data[i]
+ t.innerText=(i<4?'原图 ':'缩放 ')+d.size.join('×')+'  ·  '+['B0','C0','L4','L4 + anchored'][i%4]+'  ·  '+d.groups.length+' 个'+(i%4===3?' / '+d.links.length+' 连接':'')
+ c.width=m?1600:960;c.height=Math.round(c.width*img.height/img.width);c.dataset.i=i
+ c.onpointerdown=e=>{c.setPointerCapture(e.pointerId);drag=[e.clientX,e.clientY,x,y]}
+ c.onpointermove=e=>{if(drag&&c.hasPointerCapture(e.pointerId)){x=drag[2]-(e.clientX-drag[0])/c.clientWidth/zoom.value;y=drag[3]-(e.clientY-drag[1])/c.clientHeight/zoom.value;draw()}}
+ c.onpointercancel=()=>drag=null
+ c.onpointerup=e=>{
+   if(drag&&Math.hypot(e.clientX-drag[0],e.clientY-drag[1])<4){
+     let near=9,which=-1,z=+zoom.value
+     d.groups.forEach((g,j)=>g.forEach(line=>{for(let [u,v] of line){
+       let delta=Math.hypot(e.offsetX-c.clientWidth*(.5+((u+.5)/d.size[0]-x)*z),e.offsetY-c.clientHeight*(.5+((v+.5)/d.size[1]-y)*z))
+       if(delta<near){near=delta;which=j}
+     }}))
+     if(which===c.focusId)which=-1
+     c.focusId=which;t.innerText=t.innerText.split('  #')[0]+(which>=0?'  #'+(which+1):'');draw()
+   }
+   drag=null
+ }
+ c.onwheel=e=>{e.preventDefault();let z=+zoom.value;zoom.value=z*(e.deltaY>0?.8:1.25);x+=(e.offsetX/c.clientWidth-.5)*(1/z-1/zoom.value);y+=(e.offsetY/c.clientHeight-.5)*(1/z-1/zoom.value);draw()}
+ a.append(t,c);grid.append(a)
+ }
+ draw()
+}
+function draw(){
+ let z=+zoom.value,b=.5/z;x=Math.min(1-b,Math.max(b,x));y=Math.min(1-b,Math.max(b,y))
+ for(let c of grid.querySelectorAll('canvas')){
+ let h=c.height,w=c.width,k=c.getContext('2d'),d=data[c.dataset.i]
+ k.drawImage(img,w*(.5-x*z),h*(.5-y*z),w*z,h*z)
+ if(hide||!$('overlay').checked)continue
+ const p=([u,v])=>[w*(.5+((u+.5)/d.size[0]-x)*z),h*(.5+((v+.5)/d.size[1]-y)*z)]
+ k.lineJoin=k.lineCap='round'
+ d.groups.forEach((g,j)=>g.forEach(line=>{
+ if(c.focusId>=0&&c.focusId!==j)return
+ k.beginPath();for(let q of line)k.lineTo(...p(q))
+ k.lineWidth=5;k.strokeStyle='#051125bb';k.stroke()
+ k.lineWidth=2.7;k.strokeStyle='#'+['24F4FF','FF627A','9AFF44','FFAE28','CFA2FF','FA67E3','47A4FF','FFE959','39F7A1','FF844C','B2D7FF','FFACE6'][j%12];k.stroke()
+ }))
+ if(c.focusId>=0)continue
+ if($('rings').checked)for(let [a,b,v] of d.links)for(let q of [a,b]){
+ k.beginPath();k.arc(...p(q),8,0,7);k.strokeStyle='#182539';k.lineWidth=5;k.stroke();k.strokeStyle=v?'yellow':'white';k.lineWidth=3;k.stroke()}
+ }
+}
+onkeydown=e=>{if(e.code==='Space'){e.preventDefault();hide=true;draw()}else if(!['SELECT','INPUT'].includes(e.target.tagName)){if(e.key==='ArrowLeft')go(-1);if(e.key==='ArrowRight')go(1)}}
+onkeyup=onblur=()=>{hide=false;draw()}
+photo.selectedIndex=0;go(0)
+</script></html>

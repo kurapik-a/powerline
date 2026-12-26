@@ -1,0 +1,26 @@
+{
+  "schema_version": "visible_polylines_revision_v1",
+  "image_id": "ext_val15_51",
+  "ext_id": "51",
+  "viewpoint_group": "C09",
+  "category": "closeup",
+  "width": 640,
+  "height": 640,
+  "image_path": "D:\\DeepLearning\\paper_work\\experiments\\img_inference_20261226\\rgb\\51.png",
+  "split": "ext_val15",
+  "coordinate_system": "original_image_pixel_xy",
+  "annotation_status": "pending_human_annotation",
+  "qa_status": "pending_review",
+  "all_target_instances_confirmed_by_annotator": false,
+  "unknown_or_ignored_regions": [],
+  "occlusion_annotation_status": "not_separately_annotated",
+  "scale_vs_864": 0.7407,
+  "eval_tolerances_px": {
+    "native_4px": 4.0,
+    "equiv_864_4px": 2.96
+  },
+  "pixel_sha256": "e30b375eaf968b54f9e865c23a5fbf49fa1a887d2a55f163c2b38a64d06b8c98",
+  "source_file": "img\\Power_line_fault_detection__broken1340_jpg.rf.23f2c0bb391b2a3b0c5d7fb5d050d75f__26e63a66.jpg",
+  "notes": "多条水平平行线与挂物遮挡",
+  "instances": []
+}

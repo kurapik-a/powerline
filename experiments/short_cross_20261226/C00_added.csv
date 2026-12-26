@@ -1,0 +1,8 @@
+﻿front,seed,reg,image,arm,a,b,paths_added,label,hit
+C0,0,M4A-LowContrast,1854_20240520_050214_2_0_2_1,imageSide,49,98,1,unknown,False
+C0,0,M4A-LowContrast,1854_20240520_050214_2_0_2_1,imageSide,54,101,1,same,True
+C0,0,M4A-LowContrast,1854_20240520_050214_2_0_2_1,joint,49,98,1,unknown,False
+C0,0,M4A-LowContrast,1854_20240520_050214_2_0_2_1,joint,54,101,1,same,True
+C0,0,M4A-LowContrast,1854_20240520_050214_2_0_2_1,one,49,98,1,unknown,False
+C0,0,M4A-LowContrast,1854_20240520_050214_2_0_2_1,midJoint,49,98,1,unknown,False
+C0,0,M4A-LowContrast,1854_20240520_050214_2_0_2_1,midJoint,54,101,1,same,True

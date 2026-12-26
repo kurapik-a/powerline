@@ -1,0 +1,26 @@
+{
+  "schema_version": "visible_polylines_revision_v1",
+  "image_id": "ext_val15_54",
+  "ext_id": "54",
+  "viewpoint_group": "C12",
+  "category": "closeup",
+  "width": 640,
+  "height": 640,
+  "image_path": "D:\\DeepLearning\\paper_work\\experiments\\img_inference_20261226\\rgb\\54.png",
+  "split": "ext_val15",
+  "coordinate_system": "original_image_pixel_xy",
+  "annotation_status": "pending_human_annotation",
+  "qa_status": "pending_review",
+  "all_target_instances_confirmed_by_annotator": false,
+  "unknown_or_ignored_regions": [],
+  "occlusion_annotation_status": "not_separately_annotated",
+  "scale_vs_864": 0.7407,
+  "eval_tolerances_px": {
+    "native_4px": 4.0,
+    "equiv_864_4px": 2.96
+  },
+  "pixel_sha256": "0c124c149a98ab1b12ddcf9f45bc124b3db7375019f591e9d045db9344e709cd",
+  "source_file": "img\\Power_line_fault_detection__broken1351_jpg.rf.3e16388ddd13b690bbf1850ff1b7e852__ea386a1b.jpg",
+  "notes": "大角度交叉导线与悬垂布条",
+  "instances": []
+}

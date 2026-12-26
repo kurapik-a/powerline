@@ -1,0 +1,26 @@
+{
+  "schema_version": "visible_polylines_revision_v1",
+  "image_id": "ext_val15_37",
+  "ext_id": "37",
+  "viewpoint_group": "V9",
+  "category": "field",
+  "width": 1920,
+  "height": 1088,
+  "image_path": "D:\\DeepLearning\\paper_work\\experiments\\img_inference_20261226\\rgb\\37.png",
+  "split": "ext_val15",
+  "coordinate_system": "original_image_pixel_xy",
+  "annotation_status": "pending_human_annotation",
+  "qa_status": "pending_review",
+  "all_target_instances_confirmed_by_annotator": false,
+  "unknown_or_ignored_regions": [],
+  "occlusion_annotation_status": "not_separately_annotated",
+  "scale_vs_864": 2.2222,
+  "eval_tolerances_px": {
+    "native_4px": 4.0,
+    "equiv_864_4px": 8.89
+  },
+  "pixel_sha256": "602c8fbe730edd51d6a6b2fa8efe25b95211cd9dc8ca0b4dc78ca2b117802a47",
+  "source_file": "img\\472838等5项文件\\472850\\11905599.jpg",
+  "notes": "472850 黄昏山坡双塔",
+  "instances": []
+}

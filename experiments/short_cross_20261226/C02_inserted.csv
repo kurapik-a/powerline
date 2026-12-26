@@ -1,0 +1,4 @@
+﻿front,seed,reg,image,arm,a,b,label,hit
+C0,2,M4A-LowContrast,1854_20240520_050214_2_0_2_1,pairOnly,88,91,same,True
+C0,2,M4A-LowContrast,1854_20240520_050214_2_0_2_1,pair,88,91,same,True
+C0,2,M4A-LowContrast,1854_20240520_050214_2_0_2_1,pairPlus,88,91,same,True

@@ -1,0 +1,26 @@
+{
+  "schema_version": "visible_polylines_revision_v1",
+  "image_id": "ext_val15_45",
+  "ext_id": "45",
+  "viewpoint_group": "C05",
+  "category": "closeup",
+  "width": 640,
+  "height": 640,
+  "image_path": "D:\\DeepLearning\\paper_work\\experiments\\img_inference_20261226\\rgb\\45.png",
+  "split": "ext_val15",
+  "coordinate_system": "original_image_pixel_xy",
+  "annotation_status": "pending_human_annotation",
+  "qa_status": "pending_review",
+  "all_target_instances_confirmed_by_annotator": false,
+  "unknown_or_ignored_regions": [],
+  "occlusion_annotation_status": "not_separately_annotated",
+  "scale_vs_864": 0.7407,
+  "eval_tolerances_px": {
+    "native_4px": 4.0,
+    "equiv_864_4px": 2.96
+  },
+  "pixel_sha256": "b7c85b3181ab6b00e691d6e0b5163be321ddefc4696c12ec8a04d3be10852c17",
+  "source_file": "img\\Power_line_fault_detection__broken1318_jpg.rf.1369ca6ee0beeb968fae01dd599e0c77__0e98eb9b.jpg",
+  "notes": "塔架背景下的挂袋与斜线",
+  "instances": []
+}

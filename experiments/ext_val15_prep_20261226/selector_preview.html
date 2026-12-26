@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>ext_val15 独立跨场景验证集视角抽样预览</title>
+<style>
+  body { font-family: "Microsoft YaHei", system-ui, sans-serif; background: #0f172a; color: #e2e8f0; margin: 24px; }
+  h1 { margin-top: 0; font-size: 22px; }
+  .sub { color: #94a3b8; margin-bottom: 20px; line-height: 1.6; }
+  .grid { display: grid; grid-template-columns: 1fr; gap: 18px; max-width: 1360px; }
+  .card { background: #1e293b; border: 1px solid #334155; border-radius: 10px; padding: 14px 16px; }
+  .head { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 6px; }
+  .badge { padding: 2px 8px; border-radius: 999px; font-size: 12px; font-weight: 600; }
+  .badge.field { background: #0ea5e9; color: #082f49; }
+  .badge.closeup { background: #f59e0b; color: #451a03; }
+  .meta { color: #cbd5e1; font-size: 13px; }
+  .note { font-size: 14px; color: #f8fafc; margin-bottom: 4px; }
+  .members { font-size: 12px; color: #94a3b8; margin-bottom: 10px; }
+  .imgs { display: grid; grid-template-columns: 1fr 2fr; gap: 10px; align-items: start; }
+  .imgs img { width: 100%; border-radius: 6px; border: 1px solid #475569; background: #020617; }
+  .foot { margin-top: 8px; font-size: 12px; color: #94a3b8; }
+  code { background: #0f172a; padding: 2px 6px; border-radius: 4px; color: #7dd3fc; }
+</style>
+</head>
+<body>
+<h1>ext_val15 独立跨场景验证集（15 个独立视角代表帧）</h1>
+<div class="sub">
+  共从 61 张去重照片中归并出 <b>9 个高分辨现场固定视角</b>（<code>04, 13, 16, 19, 25, 28, 31, 34, 37</code>）+ <b>6 个多样化 640×640 近景视角</b>（<code>42, 45, 51, 54, 58, 61</code>）。<br>
+  左侧为冻结原图 PNG，右侧为既有模型 8 格对照图。点击任意图片可放大检查。<b>同视角其余帧严禁加入任何训练集。</b>
+</div>
+<div class="grid">
+        <div class="card">
+          <div class="head">
+            <span class="badge field">现场高分 · V1</span>
+            <strong>#04</strong>
+            <span class="meta">1920×1080 | scale=2.2222 | 双容差 4.0 / 8.89 px</span>
+          </div>
+          <div class="note">470917/470921/470925/470929 山区双四分裂导线（同机位不同光照/时间）</div>
+          <div class="members">同视角全部帧（严禁混入训练）：01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12</div>
+          <div class="imgs">
+            <a href="../img_inference_20261226/rgb/04.png" target="_blank"><img src="../img_inference_20261226/rgb/04.png" loading="lazy" alt="#04 原图"></a>
+            <a href="../img_inference_20261226/grids/04.jpg" target="_blank"><img src="../img_inference_20261226/grids/04.jpg" loading="lazy" alt="#04 模型对照"></a>
+          </div>
+          <div class="foot">模板：<code>templates/04.json</code></div>
+        </div>
+        <div class="card">
+          <div class="head">
+            <span class="badge field">现场高分 · V2</span>
+            <strong>#13</strong>
+            <span class="meta">2592×1944 | scale=3.0 | 双容差 4.0 / 12.0 px</span>
+          </div>
+          <div class="note">470933 近塔横担与远山背景</div>
+          <div class="members">同视角全部帧（严禁混入训练）：13, 14, 15</div>
+          <div class="imgs">
+            <a href="../img_inference_20261226/rgb/13.png" target="_blank"><img src="../img_inference_20261226/rgb/13.png" loading="lazy" alt="#13 原图"></a>
+            <a href="../img_inference_20261226/grids/13.jpg" target="_blank"><img src="../img_inference_20261226/grids/13.jpg" loading="lazy" alt="#13 模型对照"></a>
+          </div>
+          <div class="foot">模板：<code>templates/13.json</code></div>
+        </div>
+        <div class="card">
+          <div class="head">
+            <span class="badge field">现场高分 · V3</span>
+            <strong>#16</strong>
+            <span class="meta">2592×1944 | scale=3.0 | 双容差 4.0 / 12.0 px</span>
+          </div>
+          <div class="note">471474 仰拍蓝天铁塔与多束分裂线</div>
+          <div class="members">同视角全部帧（严禁混入训练）：16, 17, 18</div>
+          <div class="imgs">
+            <a href="../img_inference_20261226/rgb/16.png" target="_blank"><img src="../img_inference_20261226/rgb/16.png" loading="lazy" alt="#16 原图"></a>
+            <a href="../img_inference_20261226/grids/16.jpg" target="_blank"><img src="../img_inference_20261226/grids/16.jpg" loading="lazy" alt="#16 模型对照"></a>
+          </div>
+          <div class="foot">模板：<code>templates/16.json</code></div>
+        </div>
+        <div class="card">
+          <div class="head">
+            <span class="badge field">现场高分 · V4</span>
+            <strong>#19</strong>
+            <span class="meta">3264×2448 | scale=3.7778 | 双容差 4.0 / 15.11 px</span>
+          </div>
+          <div class="note">471478/471482 雾天远塔与林地植被背景</div>
+          <div class="members">同视角全部帧（严禁混入训练）：19, 20, 21, 22, 23, 24</div>
+          <div class="imgs">
+            <a href="../img_inference_20261226/rgb/19.png" target="_blank"><img src="../img_inference_20261226/rgb/19.png" loading="lazy" alt="#19 原图"></a>
+            <a href="../img_inference_20261226/grids/19.jpg" target="_blank"><img src="../img_inference_20261226/grids/19.jpg" loading="lazy" alt="#19 模型对照"></a>
+          </div>
+          <div class="foot">模板：<code>templates/19.json</code></div>
+        </div>
+        <div class="card">
+          <div class="head">
+            <span class="badge field">现场高分 · V5</span>
+            <strong>#25</strong>
+            <span class="meta">3264×2448 | scale=3.7778 | 双容差 4.0 / 15.11 px</span>
+          </div>
+          <div class="note">471486 前景斜梁交叉与多分裂线束</div>
+          <div class="members">同视角全部帧（严禁混入训练）：25, 26, 27</div>
+          <div class="imgs">
+            <a href="../img_inference_20261226/rgb/25.png" target="_blank"><img src="../img_inference_20261226/rgb/25.png" loading="lazy" alt="#25 原图"></a>
+            <a href="../img_inference_20261226/grids/25.jpg" target="_blank"><img src="../img_inference_20261226/grids/25.jpg" loading="lazy" alt="#25 模型对照"></a>
+          </div>
+          <div class="foot">模板：<code>templates/25.json</code></div>
+        </div>
+        <div class="card">
+          <div class="head">
+            <span class="badge field">现场高分 · V6</span>
+            <strong>#28</strong>
+            <span class="meta">1920×1088 | scale=2.2222 | 双容差 4.0 / 8.89 px</span>
+          </div>
+          <div class="note">472838 暗光/黄昏林地双塔</div>
+          <div class="members">同视角全部帧（严禁混入训练）：28, 29, 30</div>
+          <div class="imgs">
+            <a href="../img_inference_20261226/rgb/28.png" target="_blank"><img src="../img_inference_20261226/rgb/28.png" loading="lazy" alt="#28 原图"></a>
+            <a href="../img_inference_20261226/grids/28.jpg" target="_blank"><img src="../img_inference_20261226/grids/28.jpg" loading="lazy" alt="#28 模型对照"></a>
+          </div>
+          <div class="foot">模板：<code>templates/28.json</code></div>
+        </div>
+        <div class="card">
+          <div class="head">
+            <span class="badge field">现场高分 · V7</span>
+            <strong>#31</strong>
+            <span class="meta">1920×1088 | scale=2.2222 | 双容差 4.0 / 8.89 px</span>
+          </div>
+          <div class="note">472842 重度杆件遮挡与多线斜穿</div>
+          <div class="members">同视角全部帧（严禁混入训练）：31, 32, 33</div>
+          <div class="imgs">
+            <a href="../img_inference_20261226/rgb/31.png" target="_blank"><img src="../img_inference_20261226/rgb/31.png" loading="lazy" alt="#31 原图"></a>
+            <a href="../img_inference_20261226/grids/31.jpg" target="_blank"><img src="../img_inference_20261226/grids/31.jpg" loading="lazy" alt="#31 模型对照"></a>
+          </div>
+          <div class="foot">模板：<code>templates/31.json</code></div>
+        </div>
+        <div class="card">
+          <div class="head">
+            <span class="badge field">现场高分 · V8</span>
+            <strong>#34</strong>
+            <span class="meta">1920×1080 | scale=2.2222 | 双容差 4.0 / 8.89 px</span>
+          </div>
+          <div class="note">472846/472854 夜间塔内强钢构负例与角标文字水印</div>
+          <div class="members">同视角全部帧（严禁混入训练）：34, 35, 36, 40</div>
+          <div class="imgs">
+            <a href="../img_inference_20261226/rgb/34.png" target="_blank"><img src="../img_inference_20261226/rgb/34.png" loading="lazy" alt="#34 原图"></a>
+            <a href="../img_inference_20261226/grids/34.jpg" target="_blank"><img src="../img_inference_20261226/grids/34.jpg" loading="lazy" alt="#34 模型对照"></a>
+          </div>
+          <div class="foot">模板：<code>templates/34.json</code></div>
+        </div>
+        <div class="card">
+          <div class="head">
+            <span class="badge field">现场高分 · V9</span>
+            <strong>#37</strong>
+            <span class="meta">1920×1088 | scale=2.2222 | 双容差 4.0 / 8.89 px</span>
+          </div>
+          <div class="note">472850 黄昏山坡双塔</div>
+          <div class="members">同视角全部帧（严禁混入训练）：37, 38, 39</div>
+          <div class="imgs">
+            <a href="../img_inference_20261226/rgb/37.png" target="_blank"><img src="../img_inference_20261226/rgb/37.png" loading="lazy" alt="#37 原图"></a>
+            <a href="../img_inference_20261226/grids/37.jpg" target="_blank"><img src="../img_inference_20261226/grids/37.jpg" loading="lazy" alt="#37 模型对照"></a>
+          </div>
+          <div class="foot">模板：<code>templates/37.json</code></div>
+        </div>
+        <div class="card">
+          <div class="head">
+            <span class="badge closeup">近景 · C02</span>
+            <strong>#42</strong>
+            <span class="meta">640×640 | scale=0.7407 | 双容差 4.0 / 2.96 px</span>
+          </div>
+          <div class="note">铁塔横担边缘与复杂挂物交叉</div>
+          <div class="members">同视角全部帧（严禁混入训练）：42</div>
+          <div class="imgs">
+            <a href="../img_inference_20261226/rgb/42.png" target="_blank"><img src="../img_inference_20261226/rgb/42.png" loading="lazy" alt="#42 原图"></a>
+            <a href="../img_inference_20261226/grids/42.jpg" target="_blank"><img src="../img_inference_20261226/grids/42.jpg" loading="lazy" alt="#42 模型对照"></a>
+          </div>
+          <div class="foot">模板：<code>templates/42.json</code></div>
+        </div>
+        <div class="card">
+          <div class="head">
+            <span class="badge closeup">近景 · C05</span>
+            <strong>#45</strong>
+            <span class="meta">640×640 | scale=0.7407 | 双容差 4.0 / 2.96 px</span>
+          </div>
+          <div class="note">塔架背景下的挂袋与斜线</div>
+          <div class="members">同视角全部帧（严禁混入训练）：45</div>
+          <div class="imgs">
+            <a href="../img_inference_20261226/rgb/45.png" target="_blank"><img src="../img_inference_20261226/rgb/45.png" loading="lazy" alt="#45 原图"></a>
+            <a href="../img_inference_20261226/grids/45.jpg" target="_blank"><img src="../img_inference_20261226/grids/45.jpg" loading="lazy" alt="#45 模型对照"></a>
+          </div>
+          <div class="foot">模板：<code>templates/45.json</code></div>
+        </div>
+        <div class="card">
+          <div class="head">
+            <span class="badge closeup">近景 · C09</span>
+            <strong>#51</strong>
+            <span class="meta">640×640 | scale=0.7407 | 双容差 4.0 / 2.96 px</span>
+          </div>
+          <div class="note">多条水平平行线与挂物遮挡</div>
+          <div class="members">同视角全部帧（严禁混入训练）：51</div>
+          <div class="imgs">
+            <a href="../img_inference_20261226/rgb/51.png" target="_blank"><img src="../img_inference_20261226/rgb/51.png" loading="lazy" alt="#51 原图"></a>
+            <a href="../img_inference_20261226/grids/51.jpg" target="_blank"><img src="../img_inference_20261226/grids/51.jpg" loading="lazy" alt="#51 模型对照"></a>
+          </div>
+          <div class="foot">模板：<code>templates/51.json</code></div>
+        </div>
+        <div class="card">
+          <div class="head">
+            <span class="badge closeup">近景 · C12</span>
+            <strong>#54</strong>
+            <span class="meta">640×640 | scale=0.7407 | 双容差 4.0 / 2.96 px</span>
+          </div>
+          <div class="note">大角度交叉导线与悬垂布条</div>
+          <div class="members">同视角全部帧（严禁混入训练）：54</div>
+          <div class="imgs">
+            <a href="../img_inference_20261226/rgb/54.png" target="_blank"><img src="../img_inference_20261226/rgb/54.png" loading="lazy" alt="#54 原图"></a>
+            <a href="../img_inference_20261226/grids/54.jpg" target="_blank"><img src="../img_inference_20261226/grids/54.jpg" loading="lazy" alt="#54 模型对照"></a>
+          </div>
+          <div class="foot">模板：<code>templates/54.json</code></div>
+        </div>
+        <div class="card">
+          <div class="head">
+            <span class="badge closeup">近景 · C16</span>
+            <strong>#58</strong>
+            <span class="meta">640×640 | scale=0.7407 | 双容差 4.0 / 2.96 px</span>
+          </div>
+          <div class="note">暗光铁塔横担背景多线交错</div>
+          <div class="members">同视角全部帧（严禁混入训练）：58</div>
+          <div class="imgs">
+            <a href="../img_inference_20261226/rgb/58.png" target="_blank"><img src="../img_inference_20261226/rgb/58.png" loading="lazy" alt="#58 原图"></a>
+            <a href="../img_inference_20261226/grids/58.jpg" target="_blank"><img src="../img_inference_20261226/grids/58.jpg" loading="lazy" alt="#58 模型对照"></a>
+          </div>
+          <div class="foot">模板：<code>templates/58.json</code></div>
+        </div>
+        <div class="card">
+          <div class="head">
+            <span class="badge closeup">近景 · C19</span>
+            <strong>#61</strong>
+            <span class="meta">640×640 | scale=0.7407 | 双容差 4.0 / 2.96 px</span>
+          </div>
+          <div class="note">草地强杂波背景与橙色吊挂物强负例</div>
+          <div class="members">同视角全部帧（严禁混入训练）：61</div>
+          <div class="imgs">
+            <a href="../img_inference_20261226/rgb/61.png" target="_blank"><img src="../img_inference_20261226/rgb/61.png" loading="lazy" alt="#61 原图"></a>
+            <a href="../img_inference_20261226/grids/61.jpg" target="_blank"><img src="../img_inference_20261226/grids/61.jpg" loading="lazy" alt="#61 模型对照"></a>
+          </div>
+          <div class="foot">模板：<code>templates/61.json</code></div>
+        </div></div>
+</body>
+</html>

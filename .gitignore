@@ -2,6 +2,7 @@
 /_handoff_packages/
 /transmission_line_dataset_*/
 /输电线检测_同事讨论/
+/img/
 
 # Python, local settings and transient files
 __pycache__/
@@ -58,6 +59,13 @@ Thumbs.db
 !/experiments/**/sources.json
 !/experiments/**/preflight.json
 !/experiments/**/实验方案.json
+!/experiments/ext_val15_prep_20261226/*.html
+!/experiments/ext_val15_prep_20261226/*.bat
+!/experiments/ext_val15_prep_20261226/templates/*.json
+!/experiments/ext_val15_prep_20261226/annotations/*.json
+!/experiments/img_inference_20261226/index.html
+!/experiments/img_inference_20261226/*.cjs
+/experiments/img_inference_20261226/data/
 
 # Legacy editor tests, screenshots and local pointers
 /work/editor_test_fixture/

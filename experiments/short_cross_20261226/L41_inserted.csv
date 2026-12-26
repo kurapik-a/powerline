@@ -1,0 +1,4 @@
+﻿front,seed,reg,image,arm,a,b,label,hit
+L4,1,M4A-Spacer,1854_20240520_050214_2_0_2_1,pairOnly,92,95,same,True
+L4,1,M4A-Spacer,1854_20240520_050214_2_0_2_1,pair,92,95,same,True
+L4,1,M4A-Spacer,1854_20240520_050214_2_0_2_1,pairPlus,92,95,same,True
