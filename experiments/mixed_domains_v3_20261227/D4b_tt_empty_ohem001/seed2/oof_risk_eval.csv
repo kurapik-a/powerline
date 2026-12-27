@@ -1,0 +1,16 @@
+﻿arm,seed,mode,reg,inf1,same,cross,unknown,links,unk_pct,cwsr,cov_cwsr,edge_f1,pt_f1
+D4b_tt_empty_ohem001,2,adaptive,M4A-Glare,34.0,53,2,17,72,23.6111,3.6364,,76.4045,
+D4b_tt_empty_ohem001,2,adaptive,M4A-LowContrast,30.9278,35,3,19,57,33.3333,7.8947,,78.5714,
+D4b_tt_empty_ohem001,2,adaptive,M4A-Spacer,44.0748,76,3,13,92,14.1304,3.7975,,93.4426,
+D4b_tt_empty_ohem001,2,adaptive,ext_eq4,32.9238,60,7,28,95,29.4737,10.4478,18.3099,,90.0729
+D4b_tt_empty_ohem001,2,adaptive,val,45.5115,27,3,14,44,31.8182,10.0,,,
+D4b_tt_empty_ohem001,2,anchored,M4A-Glare,34.6774,56,2,18,76,23.6842,3.4483,,77.7778,
+D4b_tt_empty_ohem001,2,anchored,M4A-LowContrast,31.8658,37,6,22,65,33.8462,13.9535,,80.7018,
+D4b_tt_empty_ohem001,2,anchored,M4A-Spacer,45.666,80,3,17,100,17.0,3.6145,,93.4426,
+D4b_tt_empty_ohem001,2,anchored,ext_eq4,32.5581,68,12,35,115,30.4348,15.0,23.5294,,90.0813
+D4b_tt_empty_ohem001,2,anchored,val,47.1579,28,5,15,48,31.25,15.1515,,,
+D4b_tt_empty_ohem001,2,oof_risk,M4A-Glare,33.5306,49,2,14,65,21.5385,3.9216,,76.4045,
+D4b_tt_empty_ohem001,2,oof_risk,M4A-LowContrast,30.0203,32,2,15,49,30.6122,5.8824,,75.4717,
+D4b_tt_empty_ohem001,2,oof_risk,M4A-Spacer,41.7178,67,2,15,84,17.8571,2.8986,,91.6667,
+D4b_tt_empty_ohem001,2,oof_risk,ext_eq4,31.8907,36,8,19,63,30.1587,18.1818,17.0213,,90.0869
+D4b_tt_empty_ohem001,2,oof_risk,val,45.3988,20,4,10,34,29.4118,16.6667,,,

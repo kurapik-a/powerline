@@ -1,0 +1,30 @@
+{
+  "arm": "D4b_tt_empty_ohem001",
+  "seed": 2,
+  "lam_ohem_tt": 0.01,
+  "init_ckpt": "experiments/l4_hn_ms_v2_3seeds_20261226/seed2/fine_final.pt",
+  "init_file_sha256": "9227cb3310788b58833355af9dc6711a2b544dcfb2c133211393e6bddb348332",
+  "init_state_sha256": "df987269235bb25ef6ded7a5658027d7e5bd1890fcede0dfd180a0f8a5dbf11e",
+  "final_weight_sha256": "f12d0d4628f8ed32083d19babd0c0514761f2eb09414cca3e8f9cf838af2f524",
+  "final_state_sha256": "456791bf063f393967b140bd6bd767d9b3f5e9d48bd1160da8cfd828ca0cb6a0",
+  "steps": 724,
+  "skips": 0,
+  "tt_total_crops": 1810,
+  "tt_empty_sampled": 175,
+  "m_total_crops": 724,
+  "w_total_crops": 1448,
+  "tt_empty_keys": [
+    "63_01256",
+    "63_01291",
+    "63_01946",
+    "63_01091",
+    "63_01901",
+    "19_00656"
+  ],
+  "plan_sha256": "a253a9f29a4db5076accd377afaca42c11abf2f502519d3b1bc33a7036255289",
+  "train_seconds": 433.6,
+  "total_seconds": 435.1,
+  "peak_mem_MB": 3458.9,
+  "protected_hashes_unchanged": true,
+  "test_sealed_disjoint": true
+}

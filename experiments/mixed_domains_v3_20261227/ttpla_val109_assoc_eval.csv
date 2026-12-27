@@ -1,0 +1,4 @@
+﻿mode,mean_instances_per_img,total_instances,skel_f1_4,segmAP,segmAP50,segmAP75,bboxAP,bboxAP50,bboxAP75
+raw_trace,21.09,2299,86.3,4.63,14.3,0.99,21.81,31.15,21.73
+anchored,13.07,1425,86.36,6.38,19.15,1.71,29.15,39.2,29.85
+oof_risk,13.07,1425,86.36,6.38,19.15,1.71,29.15,39.2,29.85

@@ -1,0 +1,7 @@
+﻿arm,seed,mode,mean_instances_per_img,total_instances,skel_f1_4,segmAP,segmAP50,segmAP75,bboxAP,bboxAP50,bboxAP75
+D4b_tt_empty_ohem001,0,raw_trace,22.76,5008,85.5,4.9935,16.4334,1.8952,23.0679,33.2471,22.4789
+D4b_tt_empty_ohem001,0,anchored,14.4,3168,85.61,5.8319,18.696,2.3172,25.9448,37.4013,25.6889
+D4b_tt_empty_ohem001,1,raw_trace,36.38,8003,83.51,2.8371,10.61,0.7299,16.3214,24.1031,16.0057
+D4b_tt_empty_ohem001,1,anchored,18.69,4111,83.78,4.9759,18.0116,1.3099,26.3412,37.9998,26.2744
+D4b_tt_empty_ohem001,2,raw_trace,27.66,6085,84.71,4.0413,13.454,1.9548,19.4333,29.2646,18.9523
+D4b_tt_empty_ohem001,2,anchored,16.52,3634,84.82,5.6943,18.9161,2.5041,25.6164,37.0298,25.3713
