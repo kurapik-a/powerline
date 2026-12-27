@@ -1,0 +1,35 @@
+{
+  "arm": "D3_tt_empty",
+  "seed": 0,
+  "init_ckpt": "experiments/l4_hn_ms_v2_3seeds_20261226/seed0/fine_final.pt",
+  "init_file_sha256": "2277ffe82797fec3bc969ae85bfe5d1622ae20ede8712d3c3c420e86cb27e256",
+  "init_state_sha256": "dfc0bf7414b3c380de23567ca16f106fd8a528e4815ddf7cb64b37e522ab3d38",
+  "final_weight_sha256": "b32fdf6520a39f937b0085f3c057486c5abda0d6fad32d12960e6dfb40937fd9",
+  "final_state_sha256": "922aad21c0db1e9f764a1abb300d730848636548c78ad0ef7443c78d8103c872",
+  "steps": 724,
+  "skips": 0,
+  "tt_total_crops": 1810,
+  "tt_empty_sampled": 191,
+  "m_total_crops": 724,
+  "w_total_crops": 1448,
+  "mon_empty_sampled": 0,
+  "mon_empty_ids": [
+    "20240520_092900_1_0_2_1",
+    "20_20240518_210214_2_0_2_1",
+    "snow_164_2_1"
+  ],
+  "tt_empty_keys": [
+    "63_01256",
+    "63_01291",
+    "63_01946",
+    "63_01091",
+    "63_01901",
+    "19_00656"
+  ],
+  "plan_sha256": "6327ccdd4d0b2bd5100300f4862a98818b21dd4feb9d28aef304164b4392923d",
+  "train_seconds": 427.5,
+  "total_seconds": 428.8,
+  "peak_mem_MB": 3458.9,
+  "protected_hashes_unchanged": true,
+  "test_sealed_disjoint": true
+}

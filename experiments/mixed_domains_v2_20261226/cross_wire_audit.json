@@ -1,0 +1,1684 @@
+{
+  "refit_D_meta": {
+    "train": "2e20ccbc4e1c08225338209a66d4861f69f62bc9e1a40cbef3582ddff2fab58a",
+    "fit": "6f8381748df65317ee0619e3f494aca5d394f7b3b0e34179520fbe8d50e02652",
+    "tau": 0.46,
+    "vis": 0.3
+  },
+  "val22_link_counts": {
+    "same": 38,
+    "unknown": 13,
+    "cross": 2
+  },
+  "val22_unknown_types": {
+    "one_unassigned": 9,
+    "both_unassigned": 4
+  },
+  "val22_unknown_subcauses": {
+    "partial_wire_cov_40_to_70": 7,
+    "near_gt_shifted_or_noisy_frag": 3,
+    "background_false_path": 3
+  },
+  "val22_cross_links": [
+    {
+      "reg": "val",
+      "image": "20240520_020214_2_0_2_1",
+      "a": 15,
+      "b": 20,
+      "path_a": 7,
+      "path_b": 10,
+      "visible": true,
+      "label": "cross",
+      "ownerA": 10,
+      "ownerB": 12,
+      "raw_assign_A": [
+        10,
+        0.0
+      ],
+      "raw_assign_B": [
+        12,
+        0.0
+      ],
+      "xyA": [
+        167.91,
+        335.97
+      ],
+      "xyB": [
+        169.27,
+        347.13
+      ],
+      "features": {
+        "prob": 0.6435817995474649,
+        "gap": 11.24095344543457,
+        "par": 0.9994776365065647,
+        "cos": 0.9930859546607497,
+        "lat": 1.1388374219078403,
+        "rms": 0.3075471100181876,
+        "step": 0.3080855524859558,
+        "heat": 0.4455731213092804,
+        "align": 0.9975234270095825,
+        "lo": 14,
+        "guided": false,
+        "near": 2.95637105907402,
+        "far": 3.7421344239894934
+      },
+      "heat_line": {
+        "min_heat": 0.1987,
+        "mean_heat": 0.4328,
+        "max_heat": 0.6943,
+        "frac_gt_035": 0.6667,
+        "frac_gt_050": 0.381
+      },
+      "juncA": {
+        "nearest_inst": 12,
+        "nearest_dist": 13.65,
+        "second_inst": 11,
+        "second_dist": 47.92,
+        "is_near_crossing_12px": false
+      },
+      "juncB": {
+        "nearest_inst": 12,
+        "nearest_dist": 3.3,
+        "second_inst": 11,
+        "second_dist": 47.05,
+        "is_near_crossing_12px": false
+      },
+      "gtA": {
+        "best_inst": 10,
+        "best_cov": 0.7536,
+        "best_mean_dist": 11.091,
+        "best_min_dist": 0.048,
+        "second_inst": 18,
+        "second_cov": 0.0,
+        "any_gt_cov4": 0.7536,
+        "mean_dist_any_gt": 7.526,
+        "n_pts": 345,
+        "length_px": 343.15
+      },
+      "gtB": {
+        "best_inst": 12,
+        "best_cov": 1.0,
+        "best_mean_dist": 1.791,
+        "best_min_dist": 1.016,
+        "second_inst": 18,
+        "second_cov": 0.0,
+        "any_gt_cov4": 1.0,
+        "mean_dist_any_gt": 1.791,
+        "n_pts": 15,
+        "length_px": 13.66
+      }
+    },
+    {
+      "reg": "val",
+      "image": "snow_110_2_1",
+      "a": 13,
+      "b": 18,
+      "path_a": 6,
+      "path_b": 9,
+      "visible": true,
+      "label": "cross",
+      "ownerA": 5,
+      "ownerB": 6,
+      "raw_assign_A": [
+        5,
+        0.0
+      ],
+      "raw_assign_B": [
+        6,
+        0.0
+      ],
+      "xyA": [
+        233.87,
+        576.02
+      ],
+      "xyB": [
+        235.91,
+        580.17
+      ],
+      "features": {
+        "prob": 0.49599661648628995,
+        "gap": 4.630144119262695,
+        "par": 0.9998357976508989,
+        "cos": 0.9889363995458161,
+        "lat": 0.6452938014300634,
+        "rms": 0.3893989334368341,
+        "step": 2.4141718028213863,
+        "heat": 0.7222474217414856,
+        "align": 0.9956033825874329,
+        "lo": 14,
+        "guided": false,
+        "near": 4.9853759215803155,
+        "far": 5.311048077898754
+      },
+      "heat_line": {
+        "min_heat": 0.6711,
+        "mean_heat": 0.7326,
+        "max_heat": 0.8183,
+        "frac_gt_035": 1.0,
+        "frac_gt_050": 1.0
+      },
+      "juncA": {
+        "nearest_inst": 6,
+        "nearest_dist": 0.34,
+        "second_inst": 7,
+        "second_dist": 5.34,
+        "is_near_crossing_12px": true
+      },
+      "juncB": {
+        "nearest_inst": 6,
+        "nearest_dist": 0.38,
+        "second_inst": 7,
+        "second_dist": 5.15,
+        "is_near_crossing_12px": true
+      },
+      "gtA": {
+        "best_inst": 5,
+        "best_cov": 0.9714,
+        "best_mean_dist": 0.895,
+        "best_min_dist": 0.018,
+        "second_inst": 6,
+        "second_cov": 0.1208,
+        "any_gt_cov4": 1.0,
+        "mean_dist_any_gt": 0.56,
+        "n_pts": 629,
+        "length_px": 627.85
+      },
+      "gtB": {
+        "best_inst": 6,
+        "best_cov": 1.0,
+        "best_mean_dist": 2.021,
+        "best_min_dist": 0.212,
+        "second_inst": 8,
+        "second_cov": 0.125,
+        "any_gt_cov4": 1.0,
+        "mean_dist_any_gt": 2.021,
+        "n_pts": 16,
+        "length_px": 14.12
+      }
+    }
+  ],
+  "val22_unknown_links": [
+    {
+      "reg": "val",
+      "image": "1854_20240520_050214_2_0_2_1",
+      "a": 5,
+      "b": 26,
+      "path_a": 2,
+      "path_b": 13,
+      "visible": true,
+      "label": "unknown",
+      "ownerA": -1,
+      "ownerB": 18,
+      "raw_assign_A": [
+        -1,
+        -1.0
+      ],
+      "raw_assign_B": [
+        18,
+        0.0
+      ],
+      "xyA": [
+        50.97,
+        390.09
+      ],
+      "xyB": [
+        52.96,
+        390.04
+      ],
+      "features": {
+        "prob": 0.7242348805678528,
+        "gap": 1.9920239448547363,
+        "par": 0.998934759812574,
+        "cos": 0.9884700083105467,
+        "lat": 0.25603398507661845,
+        "rms": 0.2644774837217796,
+        "step": 0.2946745445927509,
+        "heat": 0.8624820709228516,
+        "align": 0.9996330142021179,
+        "lo": 23,
+        "guided": false,
+        "near": 2.791378666838559,
+        "far": 2.8268171208525916
+      },
+      "heat_line": {
+        "min_heat": 0.861,
+        "mean_heat": 0.8625,
+        "max_heat": 0.8643,
+        "frac_gt_035": 1.0,
+        "frac_gt_050": 1.0
+      },
+      "juncA": {
+        "nearest_inst": 18,
+        "nearest_dist": 1.34,
+        "second_inst": 19,
+        "second_dist": 2.78,
+        "is_near_crossing_12px": true
+      },
+      "juncB": {
+        "nearest_inst": 18,
+        "nearest_dist": 1.54,
+        "second_inst": 19,
+        "second_dist": 2.68,
+        "is_near_crossing_12px": true
+      },
+      "gtA": {
+        "best_inst": 19,
+        "best_cov": 1.0,
+        "best_mean_dist": 1.316,
+        "best_min_dist": 0.034,
+        "second_inst": 18,
+        "second_cov": 0.4717,
+        "any_gt_cov4": 1.0,
+        "mean_dist_any_gt": 0.676,
+        "n_pts": 53,
+        "length_px": 51.19
+      },
+      "gtB": {
+        "best_inst": 18,
+        "best_cov": 1.0,
+        "best_mean_dist": 0.82,
+        "best_min_dist": 0.257,
+        "second_inst": 19,
+        "second_cov": 0.5417,
+        "any_gt_cov4": 1.0,
+        "mean_dist_any_gt": 0.82,
+        "n_pts": 24,
+        "length_px": 22.81
+      },
+      "unknown_type": "one_unassigned",
+      "unknown_subcause": "partial_wire_cov_40_to_70"
+    },
+    {
+      "reg": "val",
+      "image": "20240518_183215_2_0_2_1",
+      "a": 21,
+      "b": 22,
+      "path_a": 10,
+      "path_b": 11,
+      "visible": true,
+      "label": "unknown",
+      "ownerA": 10,
+      "ownerB": -1,
+      "raw_assign_A": [
+        10,
+        0.0
+      ],
+      "raw_assign_B": [
+        -1,
+        -1.0
+      ],
+      "xyA": [
+        455.9,
+        335.98
+      ],
+      "xyB": [
+        456.83,
+        332.91
+      ],
+      "features": {
+        "prob": 0.6818898541323078,
+        "gap": 3.2063205242156982,
+        "par": 0.9909520726893227,
+        "cos": 0.9745987436309417,
+        "lat": 0.5051288462361797,
+        "rms": 0.34250433765511457,
+        "step": 0.8923900898283844,
+        "heat": 0.9430434107780457,
+        "align": 0.9982882738113403,
+        "lo": 52,
+        "guided": false,
+        "near": 12.347222659156257,
+        "far": 12.348089354832002
+      },
+      "heat_line": {
+        "min_heat": 0.936,
+        "mean_heat": 0.9454,
+        "max_heat": 0.9546,
+        "frac_gt_035": 1.0,
+        "frac_gt_050": 1.0
+      },
+      "juncA": {
+        "nearest_inst": 10,
+        "nearest_dist": 0.76,
+        "second_inst": 0,
+        "second_dist": 2.27,
+        "is_near_crossing_12px": true
+      },
+      "juncB": {
+        "nearest_inst": 10,
+        "nearest_dist": 0.49,
+        "second_inst": 0,
+        "second_dist": 2.61,
+        "is_near_crossing_12px": true
+      },
+      "gtA": {
+        "best_inst": 10,
+        "best_cov": 1.0,
+        "best_mean_dist": 0.7,
+        "best_min_dist": 0.122,
+        "second_inst": 0,
+        "second_cov": 0.125,
+        "any_gt_cov4": 1.0,
+        "mean_dist_any_gt": 0.698,
+        "n_pts": 56,
+        "length_px": 54.02
+      },
+      "gtB": {
+        "best_inst": 10,
+        "best_cov": 1.0,
+        "best_mean_dist": 1.03,
+        "best_min_dist": 0.053,
+        "second_inst": 0,
+        "second_cov": 1.0,
+        "any_gt_cov4": 1.0,
+        "mean_dist_any_gt": 0.76,
+        "n_pts": 99,
+        "length_px": 97.3
+      },
+      "unknown_type": "one_unassigned",
+      "unknown_subcause": "partial_wire_cov_40_to_70"
+    },
+    {
+      "reg": "val",
+      "image": "20240520_113101_1_0_2_1",
+      "a": 17,
+      "b": 18,
+      "path_a": 8,
+      "path_b": 9,
+      "visible": true,
+      "label": "unknown",
+      "ownerA": -1,
+      "ownerB": -1,
+      "raw_assign_A": [
+        -1,
+        -1.0
+      ],
+      "raw_assign_B": [
+        -1,
+        -1.0
+      ],
+      "xyA": [
+        213.72,
+        112.93
+      ],
+      "xyB": [
+        214.66,
+        134.1
+      ],
+      "features": {
+        "prob": 0.7186033413909113,
+        "gap": 21.19997215270996,
+        "par": 0.9998986235815982,
+        "cos": 0.9995191154692368,
+        "lat": 0.5065317529875596,
+        "rms": 0.12943373618496293,
+        "step": 0.2325589904911238,
+        "heat": 0.4969062805175781,
+        "align": 0.9999366402626038,
+        "lo": 25,
+        "guided": false,
+        "near": 4.235815020249375,
+        "far": 4.330125462873796
+      },
+      "heat_line": {
+        "min_heat": 0.1697,
+        "mean_heat": 0.4841,
+        "max_heat": 0.639,
+        "frac_gt_035": 0.7619,
+        "frac_gt_050": 0.619
+      },
+      "juncA": {
+        "nearest_inst": 1,
+        "nearest_dist": 5.18,
+        "second_inst": 9,
+        "second_dist": 10.38,
+        "is_near_crossing_12px": true
+      },
+      "juncB": {
+        "nearest_inst": 1,
+        "nearest_dist": 4.92,
+        "second_inst": 9,
+        "second_dist": 10.15,
+        "is_near_crossing_12px": true
+      },
+      "gtA": {
+        "best_inst": 9,
+        "best_cov": 0.0,
+        "best_mean_dist": 11.547,
+        "best_min_dist": 10.383,
+        "second_inst": 8,
+        "second_cov": 0.0,
+        "any_gt_cov4": 0.0,
+        "mean_dist_any_gt": 5.836,
+        "n_pts": 114,
+        "length_px": 112.6
+      },
+      "gtB": {
+        "best_inst": 1,
+        "best_cov": 0.0385,
+        "best_mean_dist": 4.801,
+        "best_min_dist": 3.905,
+        "second_inst": 9,
+        "second_cov": 0.0,
+        "any_gt_cov4": 0.0385,
+        "mean_dist_any_gt": 4.801,
+        "n_pts": 26,
+        "length_px": 24.26
+      },
+      "unknown_type": "both_unassigned",
+      "unknown_subcause": "near_gt_shifted_or_noisy_frag"
+    },
+    {
+      "reg": "val",
+      "image": "232_20240518_210215_2_0_2_1",
+      "a": 5,
+      "b": 10,
+      "path_a": 2,
+      "path_b": 5,
+      "visible": true,
+      "label": "unknown",
+      "ownerA": -1,
+      "ownerB": 8,
+      "raw_assign_A": [
+        -1,
+        -1.0
+      ],
+      "raw_assign_B": [
+        8,
+        0.0
+      ],
+      "xyA": [
+        105.3,
+        479.9
+      ],
+      "xyB": [
+        119.24,
+        512.95
+      ],
+      "features": {
+        "prob": 0.6938623230021597,
+        "gap": 35.871734619140625,
+        "par": 0.9980926857809685,
+        "cos": 0.9990003979201897,
+        "lat": 1.1076612270742228,
+        "rms": 0.2234822429792771,
+        "step": 0.22081539351281712,
+        "heat": 0.8214848637580872,
+        "align": 0.9996502995491028,
+        "lo": 31,
+        "guided": false,
+        "near": 1.7870406343608018,
+        "far": 2.781221463889242
+      },
+      "heat_line": {
+        "min_heat": 0.6939,
+        "mean_heat": 0.8271,
+        "max_heat": 0.899,
+        "frac_gt_035": 1.0,
+        "frac_gt_050": 1.0
+      },
+      "juncA": {
+        "nearest_inst": 8,
+        "nearest_dist": 1.81,
+        "second_inst": 10,
+        "second_dist": 8.69,
+        "is_near_crossing_12px": true
+      },
+      "juncB": {
+        "nearest_inst": 8,
+        "nearest_dist": 1.64,
+        "second_inst": 10,
+        "second_dist": 8.33,
+        "is_near_crossing_12px": true
+      },
+      "gtA": {
+        "best_inst": 9,
+        "best_cov": 0.5955,
+        "best_mean_dist": 26.873,
+        "best_min_dist": 0.054,
+        "second_inst": 8,
+        "second_cov": 0.4363,
+        "any_gt_cov4": 1.0,
+        "mean_dist_any_gt": 1.144,
+        "n_pts": 314,
+        "length_px": 312.11
+      },
+      "gtB": {
+        "best_inst": 8,
+        "best_cov": 1.0,
+        "best_mean_dist": 2.603,
+        "best_min_dist": 1.645,
+        "second_inst": 11,
+        "second_cov": 0.0,
+        "any_gt_cov4": 1.0,
+        "mean_dist_any_gt": 2.603,
+        "n_pts": 35,
+        "length_px": 33.29
+      },
+      "unknown_type": "one_unassigned",
+      "unknown_subcause": "partial_wire_cov_40_to_70"
+    },
+    {
+      "reg": "val",
+      "image": "232_20240518_210215_2_0_2_1",
+      "a": 7,
+      "b": 14,
+      "path_a": 3,
+      "path_b": 7,
+      "visible": true,
+      "label": "unknown",
+      "ownerA": -1,
+      "ownerB": 10,
+      "raw_assign_A": [
+        -1,
+        -1.0
+      ],
+      "raw_assign_B": [
+        10,
+        0.0
+      ],
+      "xyA": [
+        124.27,
+        548.87
+      ],
+      "xyB": [
+        130.15,
+        558.93
+      ],
+      "features": {
+        "prob": 0.6772873151392828,
+        "gap": 11.655503273010254,
+        "par": 0.9999104036563337,
+        "cos": 0.998543942950154,
+        "lat": 0.5508198090000738,
+        "rms": 0.25153554149279456,
+        "step": 0.5862520442263501,
+        "heat": 0.8419367074966431,
+        "align": 0.9968970417976379,
+        "lo": 38,
+        "guided": false,
+        "near": 2.067288386450372,
+        "far": 2.54129070548682
+      },
+      "heat_line": {
+        "min_heat": 0.7756,
+        "mean_heat": 0.8468,
+        "max_heat": 0.8979,
+        "frac_gt_035": 1.0,
+        "frac_gt_050": 1.0
+      },
+      "juncA": {
+        "nearest_inst": 10,
+        "nearest_dist": 1.36,
+        "second_inst": 8,
+        "second_dist": 10.8,
+        "is_near_crossing_12px": true
+      },
+      "juncB": {
+        "nearest_inst": 10,
+        "nearest_dist": 0.17,
+        "second_inst": 8,
+        "second_dist": 9.24,
+        "is_near_crossing_12px": true
+      },
+      "gtA": {
+        "best_inst": 10,
+        "best_cov": 0.5364,
+        "best_mean_dist": 4.053,
+        "best_min_dist": 1.129,
+        "second_inst": 11,
+        "second_cov": 0.4461,
+        "any_gt_cov4": 0.9825,
+        "mean_dist_any_gt": 1.537,
+        "n_pts": 343,
+        "length_px": 341.12
+      },
+      "gtB": {
+        "best_inst": 10,
+        "best_cov": 1.0,
+        "best_mean_dist": 0.383,
+        "best_min_dist": 0.065,
+        "second_inst": 11,
+        "second_cov": 0.0,
+        "any_gt_cov4": 1.0,
+        "mean_dist_any_gt": 0.383,
+        "n_pts": 43,
+        "length_px": 41.61
+      },
+      "unknown_type": "one_unassigned",
+      "unknown_subcause": "partial_wire_cov_40_to_70"
+    },
+    {
+      "reg": "val",
+      "image": "232_20240518_210215_2_0_2_1",
+      "a": 41,
+      "b": 42,
+      "path_a": 20,
+      "path_b": 21,
+      "visible": true,
+      "label": "unknown",
+      "ownerA": 6,
+      "ownerB": -1,
+      "raw_assign_A": [
+        6,
+        0.0
+      ],
+      "raw_assign_B": [
+        -1,
+        -1.0
+      ],
+      "xyA": [
+        549.13,
+        477.22
+      ],
+      "xyB": [
+        554.99,
+        470.0
+      ],
+      "features": {
+        "prob": 0.6620654296410428,
+        "gap": 9.301108360290527,
+        "par": 0.9806014605241489,
+        "cos": 0.985032209051595,
+        "lat": 0.9134713744294412,
+        "rms": 0.3731293737966009,
+        "step": 0.21961893739902671,
+        "heat": 0.8935198783874512,
+        "align": 0.9960804581642151,
+        "lo": 60,
+        "guided": false,
+        "near": 5.292926668513618,
+        "far": 6.228039789804234
+      },
+      "heat_line": {
+        "min_heat": 0.8696,
+        "mean_heat": 0.8955,
+        "max_heat": 0.9369,
+        "frac_gt_035": 1.0,
+        "frac_gt_050": 1.0
+      },
+      "juncA": {
+        "nearest_inst": 6,
+        "nearest_dist": 4.05,
+        "second_inst": 2,
+        "second_dist": 6.59,
+        "is_near_crossing_12px": true
+      },
+      "juncB": {
+        "nearest_inst": 6,
+        "nearest_dist": 3.41,
+        "second_inst": 2,
+        "second_dist": 7.53,
+        "is_near_crossing_12px": true
+      },
+      "gtA": {
+        "best_inst": 6,
+        "best_cov": 0.9938,
+        "best_mean_dist": 1.136,
+        "best_min_dist": 0.13,
+        "second_inst": 11,
+        "second_cov": 0.0,
+        "any_gt_cov4": 0.9938,
+        "mean_dist_any_gt": 1.136,
+        "n_pts": 161,
+        "length_px": 159.56
+      },
+      "gtB": {
+        "best_inst": 6,
+        "best_cov": 0.2778,
+        "best_mean_dist": 5.048,
+        "best_min_dist": 2.727,
+        "second_inst": 11,
+        "second_cov": 0.0,
+        "any_gt_cov4": 0.2778,
+        "mean_dist_any_gt": 4.878,
+        "n_pts": 72,
+        "length_px": 70.06
+      },
+      "unknown_type": "one_unassigned",
+      "unknown_subcause": "near_gt_shifted_or_noisy_frag"
+    },
+    {
+      "reg": "val",
+      "image": "232_20240518_210215_2_0_2_1",
+      "a": 43,
+      "b": 44,
+      "path_a": 21,
+      "path_b": 22,
+      "visible": true,
+      "label": "unknown",
+      "ownerA": -1,
+      "ownerB": 3,
+      "raw_assign_A": [
+        -1,
+        -1.0
+      ],
+      "raw_assign_B": [
+        3,
+        0.0
+      ],
+      "xyA": [
+        591.16,
+        412.35
+      ],
+      "xyB": [
+        593.42,
+        409.33
+      ],
+      "features": {
+        "prob": 0.7518808373749359,
+        "gap": 3.772278308868408,
+        "par": 0.9997840252316254,
+        "cos": 0.9963310896870682,
+        "lat": 0.28374971107455516,
+        "rms": 0.15915539415826513,
+        "step": 0.024226306441653245,
+        "heat": 0.8433908820152283,
+        "align": 0.9990830421447754,
+        "lo": 60,
+        "guided": false,
+        "near": 3.3400767965880496,
+        "far": 3.5415629112832803
+      },
+      "heat_line": {
+        "min_heat": 0.8303,
+        "mean_heat": 0.8506,
+        "max_heat": 0.8647,
+        "frac_gt_035": 1.0,
+        "frac_gt_050": 1.0
+      },
+      "juncA": {
+        "nearest_inst": 2,
+        "nearest_dist": 5.62,
+        "second_inst": 6,
+        "second_dist": 6.6,
+        "is_near_crossing_12px": true
+      },
+      "juncB": {
+        "nearest_inst": 2,
+        "nearest_dist": 5.97,
+        "second_inst": 6,
+        "second_dist": 6.25,
+        "is_near_crossing_12px": true
+      },
+      "gtA": {
+        "best_inst": 6,
+        "best_cov": 0.2778,
+        "best_mean_dist": 5.048,
+        "best_min_dist": 2.727,
+        "second_inst": 11,
+        "second_cov": 0.0,
+        "any_gt_cov4": 0.2778,
+        "mean_dist_any_gt": 4.878,
+        "n_pts": 72,
+        "length_px": 70.06
+      },
+      "gtB": {
+        "best_inst": 3,
+        "best_cov": 0.8091,
+        "best_mean_dist": 9.717,
+        "best_min_dist": 0.063,
+        "second_inst": 6,
+        "second_cov": 0.0851,
+        "any_gt_cov4": 0.8589,
+        "mean_dist_any_gt": 1.178,
+        "n_pts": 482,
+        "length_px": 480.22
+      },
+      "unknown_type": "one_unassigned",
+      "unknown_subcause": "near_gt_shifted_or_noisy_frag"
+    },
+    {
+      "reg": "val",
+      "image": "487_20240518_230214_2_0_2_1",
+      "a": 33,
+      "b": 38,
+      "path_a": 16,
+      "path_b": 19,
+      "visible": false,
+      "label": "unknown",
+      "ownerA": -1,
+      "ownerB": -1,
+      "raw_assign_A": [
+        -1,
+        -1.0
+      ],
+      "raw_assign_B": [
+        -1,
+        -1.0
+      ],
+      "xyA": [
+        401.37,
+        298.11
+      ],
+      "xyB": [
+        420.3,
+        235.92
+      ],
+      "features": {
+        "prob": 0.5441129604316003,
+        "gap": 65.00579833984375,
+        "par": 0.9900610820299753,
+        "cos": 0.9932687895500065,
+        "lat": 4.577792976976345,
+        "rms": 0.27939194659029676,
+        "step": 1.1806189401485443,
+        "heat": 0.07531441003084183,
+        "align": 0.9955300092697144,
+        "lo": 41,
+        "guided": false,
+        "near": 6.977677282441917,
+        "far": 8.078802916974748
+      },
+      "heat_line": {
+        "min_heat": 0.0007,
+        "mean_heat": 0.0885,
+        "max_heat": 0.4099,
+        "frac_gt_035": 0.0952,
+        "frac_gt_050": 0.0
+      },
+      "juncA": {
+        "nearest_inst": 0,
+        "nearest_dist": 8.95,
+        "second_inst": 1,
+        "second_dist": 18.37,
+        "is_near_crossing_12px": false
+      },
+      "juncB": {
+        "nearest_inst": 0,
+        "nearest_dist": 7.2,
+        "second_inst": 1,
+        "second_dist": 17.08,
+        "is_near_crossing_12px": false
+      },
+      "gtA": {
+        "best_inst": 11,
+        "best_cov": 0.0,
+        "best_mean_dist": 222.06,
+        "best_min_dist": 214.195,
+        "second_inst": 10,
+        "second_cov": 0.0,
+        "any_gt_cov4": 0.0,
+        "mean_dist_any_gt": 9.669,
+        "n_pts": 51,
+        "length_px": 49.39
+      },
+      "gtB": {
+        "best_inst": 11,
+        "best_cov": 0.0,
+        "best_mean_dist": 261.951,
+        "best_min_dist": 255.803,
+        "second_inst": 10,
+        "second_cov": 0.0,
+        "any_gt_cov4": 0.0,
+        "mean_dist_any_gt": 8.031,
+        "n_pts": 44,
+        "length_px": 42.47
+      },
+      "unknown_type": "both_unassigned",
+      "unknown_subcause": "background_false_path"
+    },
+    {
+      "reg": "val",
+      "image": "487_20240518_230214_2_0_2_1",
+      "a": 39,
+      "b": 42,
+      "path_a": 19,
+      "path_b": 21,
+      "visible": false,
+      "label": "unknown",
+      "ownerA": -1,
+      "ownerB": -1,
+      "raw_assign_A": [
+        -1,
+        -1.0
+      ],
+      "raw_assign_B": [
+        -1,
+        -1.0
+      ],
+      "xyA": [
+        431.39,
+        196.11
+      ],
+      "xyB": [
+        440.37,
+        156.91
+      ],
+      "features": {
+        "prob": 0.5777950768047456,
+        "gap": 40.213897705078125,
+        "par": 0.9996086154526928,
+        "cos": 0.9969619649952431,
+        "lat": 2.570895850792306,
+        "rms": 0.2601277524571682,
+        "step": 1.2562562457298834,
+        "heat": 0.16484946012496948,
+        "align": 0.9984554052352905,
+        "lo": 41,
+        "guided": false,
+        "near": 6.699347555215837,
+        "far": 8.79177547503892
+      },
+      "heat_line": {
+        "min_heat": 0.0601,
+        "mean_heat": 0.1713,
+        "max_heat": 0.3942,
+        "frac_gt_035": 0.0952,
+        "frac_gt_050": 0.0
+      },
+      "juncA": {
+        "nearest_inst": 0,
+        "nearest_dist": 7.05,
+        "second_inst": 1,
+        "second_dist": 17.24,
+        "is_near_crossing_12px": false
+      },
+      "juncB": {
+        "nearest_inst": 0,
+        "nearest_dist": 8.8,
+        "second_inst": 1,
+        "second_dist": 19.27,
+        "is_near_crossing_12px": false
+      },
+      "gtA": {
+        "best_inst": 11,
+        "best_cov": 0.0,
+        "best_mean_dist": 261.951,
+        "best_min_dist": 255.803,
+        "second_inst": 10,
+        "second_cov": 0.0,
+        "any_gt_cov4": 0.0,
+        "mean_dist_any_gt": 8.031,
+        "n_pts": 44,
+        "length_px": 42.47
+      },
+      "gtB": {
+        "best_inst": 11,
+        "best_cov": 0.0,
+        "best_mean_dist": 308.452,
+        "best_min_dist": 281.574,
+        "second_inst": 10,
+        "second_cov": 0.0,
+        "any_gt_cov4": 0.0,
+        "mean_dist_any_gt": 8.943,
+        "n_pts": 165,
+        "length_px": 163.62
+      },
+      "unknown_type": "both_unassigned",
+      "unknown_subcause": "background_false_path"
+    },
+    {
+      "reg": "val",
+      "image": "snow_110_2_1",
+      "a": 39,
+      "b": 40,
+      "path_a": 19,
+      "path_b": 20,
+      "visible": true,
+      "label": "unknown",
+      "ownerA": 11,
+      "ownerB": -1,
+      "raw_assign_A": [
+        11,
+        0.0
+      ],
+      "raw_assign_B": [
+        -1,
+        -1.0
+      ],
+      "xyA": [
+        648.76,
+        569.86
+      ],
+      "xyB": [
+        653.99,
+        563.0
+      ],
+      "features": {
+        "prob": 0.672333445469833,
+        "gap": 8.631044387817383,
+        "par": 0.9989080246446089,
+        "cos": 0.9970430569533529,
+        "lat": 0.4618678876043565,
+        "rms": 0.37862778425787746,
+        "step": 0.2942273294994144,
+        "heat": 0.6335961818695068,
+        "align": 0.9990696907043457,
+        "lo": 54,
+        "guided": false,
+        "near": 3.9287477136455697,
+        "far": 4.073687159383379
+      },
+      "heat_line": {
+        "min_heat": 0.5639,
+        "mean_heat": 0.6411,
+        "max_heat": 0.7261,
+        "frac_gt_035": 1.0,
+        "frac_gt_050": 1.0
+      },
+      "juncA": {
+        "nearest_inst": 11,
+        "nearest_dist": 1.81,
+        "second_inst": 10,
+        "second_dist": 5.63,
+        "is_near_crossing_12px": true
+      },
+      "juncB": {
+        "nearest_inst": 11,
+        "nearest_dist": 1.54,
+        "second_inst": 10,
+        "second_dist": 7.21,
+        "is_near_crossing_12px": true
+      },
+      "gtA": {
+        "best_inst": 11,
+        "best_cov": 0.7246,
+        "best_mean_dist": 4.971,
+        "best_min_dist": 1.055,
+        "second_inst": 10,
+        "second_cov": 0.2464,
+        "any_gt_cov4": 0.8551,
+        "mean_dist_any_gt": 2.468,
+        "n_pts": 69,
+        "length_px": 67.43
+      },
+      "gtB": {
+        "best_inst": 11,
+        "best_cov": 0.453,
+        "best_mean_dist": 4.362,
+        "best_min_dist": 0.039,
+        "second_inst": 10,
+        "second_cov": 0.3419,
+        "any_gt_cov4": 0.7949,
+        "mean_dist_any_gt": 2.172,
+        "n_pts": 234,
+        "length_px": 232.22
+      },
+      "unknown_type": "one_unassigned",
+      "unknown_subcause": "partial_wire_cov_40_to_70"
+    },
+    {
+      "reg": "val",
+      "image": "snow_110_2_1",
+      "a": 41,
+      "b": 46,
+      "path_a": 20,
+      "path_b": 23,
+      "visible": true,
+      "label": "unknown",
+      "ownerA": -1,
+      "ownerB": 10,
+      "raw_assign_A": [
+        -1,
+        -1.0
+      ],
+      "raw_assign_B": [
+        10,
+        0.0
+      ],
+      "xyA": [
+        779.0,
+        373.13
+      ],
+      "xyB": [
+        782.0,
+        370.93
+      ],
+      "features": {
+        "prob": 0.6328366659177111,
+        "gap": 3.7185850143432617,
+        "par": 0.991241271416674,
+        "cos": 0.8696919280820204,
+        "lat": 1.6138884473727932,
+        "rms": 0.6139890114047858,
+        "step": 0.7228805456774315,
+        "heat": 0.8259100317955017,
+        "align": 0.8879096508026123,
+        "lo": 64,
+        "guided": false,
+        "near": 8.182640995121208,
+        "far": 9.002563495856078
+      },
+      "heat_line": {
+        "min_heat": 0.7785,
+        "mean_heat": 0.8325,
+        "max_heat": 0.899,
+        "frac_gt_035": 1.0,
+        "frac_gt_050": 1.0
+      },
+      "juncA": {
+        "nearest_inst": 10,
+        "nearest_dist": 1.38,
+        "second_inst": 11,
+        "second_dist": 10.49,
+        "is_near_crossing_12px": true
+      },
+      "juncB": {
+        "nearest_inst": 10,
+        "nearest_dist": 2.58,
+        "second_inst": 11,
+        "second_dist": 9.33,
+        "is_near_crossing_12px": true
+      },
+      "gtA": {
+        "best_inst": 11,
+        "best_cov": 0.453,
+        "best_mean_dist": 4.362,
+        "best_min_dist": 0.039,
+        "second_inst": 10,
+        "second_cov": 0.3419,
+        "any_gt_cov4": 0.7949,
+        "mean_dist_any_gt": 2.172,
+        "n_pts": 234,
+        "length_px": 232.22
+      },
+      "gtB": {
+        "best_inst": 10,
+        "best_cov": 1.0,
+        "best_mean_dist": 1.321,
+        "best_min_dist": 0.18,
+        "second_inst": 18,
+        "second_cov": 0.0,
+        "any_gt_cov4": 1.0,
+        "mean_dist_any_gt": 1.321,
+        "n_pts": 78,
+        "length_px": 76.66
+      },
+      "unknown_type": "one_unassigned",
+      "unknown_subcause": "partial_wire_cov_40_to_70"
+    },
+    {
+      "reg": "val",
+      "image": "snow_15_2_1",
+      "a": 3,
+      "b": 6,
+      "path_a": 1,
+      "path_b": 3,
+      "visible": true,
+      "label": "unknown",
+      "ownerA": -1,
+      "ownerB": -1,
+      "raw_assign_A": [
+        -1,
+        -1.0
+      ],
+      "raw_assign_B": [
+        -1,
+        -1.0
+      ],
+      "xyA": [
+        448.34,
+        180.16
+      ],
+      "xyB": [
+        456.14,
+        157.87
+      ],
+      "features": {
+        "prob": 0.5554140975251408,
+        "gap": 23.620529174804688,
+        "par": 0.9524610935387551,
+        "cos": 0.9468765389443683,
+        "lat": 4.008764700773198,
+        "rms": 0.3390940706913476,
+        "step": 0.1579518966124594,
+        "heat": 0.12376123666763306,
+        "align": 0.9929236769676208,
+        "lo": 34,
+        "guided": false,
+        "near": 9.622828273661876,
+        "far": 15.175262476096213
+      },
+      "heat_line": {
+        "min_heat": 0.008,
+        "mean_heat": 0.1178,
+        "max_heat": 0.3671,
+        "frac_gt_035": 0.0952,
+        "frac_gt_050": 0.0
+      },
+      "juncA": {
+        "nearest_inst": -1,
+        "nearest_dist": 999.0,
+        "second_inst": -1,
+        "second_dist": 999.0,
+        "is_near_crossing_12px": false
+      },
+      "juncB": {
+        "nearest_inst": -1,
+        "nearest_dist": 999.0,
+        "second_inst": -1,
+        "second_dist": 999.0,
+        "is_near_crossing_12px": false
+      },
+      "gtA": {
+        "owner": -1,
+        "best_inst": -1,
+        "best_cov": 0.0,
+        "best_mean_dist": 999.0,
+        "best_min_dist": 999.0,
+        "second_inst": -1,
+        "second_cov": 0.0,
+        "any_gt_cov4": 0.0,
+        "mean_dist_any_gt": 999.0,
+        "n_pts": 35,
+        "length_px": 0.0
+      },
+      "gtB": {
+        "owner": -1,
+        "best_inst": -1,
+        "best_cov": 0.0,
+        "best_mean_dist": 999.0,
+        "best_min_dist": 999.0,
+        "second_inst": -1,
+        "second_cov": 0.0,
+        "any_gt_cov4": 0.0,
+        "mean_dist_any_gt": 999.0,
+        "n_pts": 46,
+        "length_px": 0.0
+      },
+      "unknown_type": "both_unassigned",
+      "unknown_subcause": "background_false_path"
+    },
+    {
+      "reg": "val",
+      "image": "snow_90_2_1",
+      "a": 1,
+      "b": 10,
+      "path_a": 0,
+      "path_b": 5,
+      "visible": true,
+      "label": "unknown",
+      "ownerA": -1,
+      "ownerB": 0,
+      "raw_assign_A": [
+        -1,
+        -1.0
+      ],
+      "raw_assign_B": [
+        0,
+        0.0
+      ],
+      "xyA": [
+        117.99,
+        147.96
+      ],
+      "xyB": [
+        117.99,
+        147.96
+      ],
+      "features": {
+        "prob": 0.7263742877385074,
+        "gap": 0.0,
+        "par": 0.9969574385718838,
+        "cos": 1.0,
+        "lat": 0.0,
+        "rms": 0.15542939444504328,
+        "step": 0.005702487773629916,
+        "heat": 0.9190195202827454,
+        "align": 0.9884279370307922,
+        "lo": 123,
+        "guided": false,
+        "near": 6.601258208440687,
+        "far": 6.601258208440687
+      },
+      "heat_line": {
+        "min_heat": 0.9188,
+        "mean_heat": 0.9188,
+        "max_heat": 0.9188,
+        "frac_gt_035": 1.0,
+        "frac_gt_050": 1.0
+      },
+      "juncA": {
+        "nearest_inst": 0,
+        "nearest_dist": 1.36,
+        "second_inst": 7,
+        "second_dist": 6.74,
+        "is_near_crossing_12px": true
+      },
+      "juncB": {
+        "nearest_inst": 0,
+        "nearest_dist": 1.36,
+        "second_inst": 7,
+        "second_dist": 6.74,
+        "is_near_crossing_12px": true
+      },
+      "gtA": {
+        "best_inst": 0,
+        "best_cov": 1.0,
+        "best_mean_dist": 1.344,
+        "best_min_dist": 0.532,
+        "second_inst": 10,
+        "second_cov": 0.6418,
+        "any_gt_cov4": 1.0,
+        "mean_dist_any_gt": 0.967,
+        "n_pts": 134,
+        "length_px": 132.57
+      },
+      "gtB": {
+        "best_inst": 0,
+        "best_cov": 1.0,
+        "best_mean_dist": 0.328,
+        "best_min_dist": 0.023,
+        "second_inst": 10,
+        "second_cov": 0.0,
+        "any_gt_cov4": 1.0,
+        "mean_dist_any_gt": 0.328,
+        "n_pts": 166,
+        "length_px": 164.48
+      },
+      "unknown_type": "one_unassigned",
+      "unknown_subcause": "partial_wire_cov_40_to_70"
+    }
+  ],
+  "m4a_cross_links": [
+    {
+      "reg": "M4A-Spacer",
+      "image": "232_20240518_210215_2_0_2_1",
+      "a": 3,
+      "b": 8,
+      "visible": true,
+      "ownerA": 9,
+      "ownerB": 8,
+      "xyA": [
+        82.48,
+        421.82
+      ],
+      "xyB": [
+        82.42,
+        423.94
+      ],
+      "features": {
+        "prob": 0.7202733813468146,
+        "gap": 2.118699789047241,
+        "par": 0.9906345016084521,
+        "cos": 0.8362150769125855,
+        "lat": 1.035504225218495,
+        "rms": 0.4334808962571962,
+        "step": 0.6811598890696582,
+        "heat": 0.7112964987754822,
+        "align": 0.9242135882377625,
+        "lo": 57,
+        "guided": false,
+        "near": 3.663888633447064,
+        "far": 4.282614543411643
+      },
+      "heat_line": {
+        "min_heat": 0.6511,
+        "mean_heat": 0.7208,
+        "max_heat": 0.7871,
+        "frac_gt_035": 1.0,
+        "frac_gt_050": 1.0
+      },
+      "juncA": {
+        "nearest_inst": 8,
+        "nearest_dist": 0.8,
+        "second_inst": 10,
+        "second_dist": 9.21,
+        "is_near_crossing_12px": true
+      },
+      "juncB": {
+        "nearest_inst": 8,
+        "nearest_dist": 1.5,
+        "second_inst": 10,
+        "second_dist": 8.44,
+        "is_near_crossing_12px": true
+      },
+      "gtA": {
+        "best_inst": 9,
+        "best_cov": 0.751,
+        "best_mean_dist": 8.971,
+        "best_min_dist": 0.053,
+        "second_inst": 8,
+        "second_cov": 0.2892,
+        "any_gt_cov4": 1.0,
+        "mean_dist_any_gt": 0.995,
+        "n_pts": 249,
+        "length_px": 247.86
+      },
+      "gtB": {
+        "best_inst": 8,
+        "best_cov": 1.0,
+        "best_mean_dist": 1.746,
+        "best_min_dist": 0.79,
+        "second_inst": 11,
+        "second_cov": 0.0,
+        "any_gt_cov4": 1.0,
+        "mean_dist_any_gt": 1.746,
+        "n_pts": 64,
+        "length_px": 62.28
+      }
+    },
+    {
+      "reg": "M4A-Spacer",
+      "image": "snow_110_2_1",
+      "a": 13,
+      "b": 30,
+      "visible": true,
+      "ownerA": 5,
+      "ownerB": 6,
+      "xyA": [
+        233.91,
+        575.99
+      ],
+      "xyB": [
+        244.08,
+        603.07
+      ],
+      "features": {
+        "prob": 0.6140591019921835,
+        "gap": 28.933523178100586,
+        "par": 0.9999799801383411,
+        "cos": 0.9999689450986506,
+        "lat": 0.13647802929342667,
+        "rms": 0.37639523924590557,
+        "step": 1.643638084761617,
+        "heat": 0.5160550475120544,
+        "align": 0.9991628527641296,
+        "lo": 26,
+        "guided": false,
+        "near": 4.589699777516243,
+        "far": 5.0638659976746405
+      },
+      "heat_line": {
+        "min_heat": 0.2751,
+        "mean_heat": 0.551,
+        "max_heat": 0.7948,
+        "frac_gt_035": 0.7619,
+        "frac_gt_050": 0.619
+      },
+      "juncA": {
+        "nearest_inst": 6,
+        "nearest_dist": 0.38,
+        "second_inst": 7,
+        "second_dist": 5.29,
+        "is_near_crossing_12px": true
+      },
+      "juncB": {
+        "nearest_inst": 6,
+        "nearest_dist": 1.62,
+        "second_inst": 8,
+        "second_dist": 4.64,
+        "is_near_crossing_12px": true
+      },
+      "gtA": {
+        "best_inst": 5,
+        "best_cov": 0.9714,
+        "best_mean_dist": 0.887,
+        "best_min_dist": 0.024,
+        "second_inst": 6,
+        "second_cov": 0.1145,
+        "any_gt_cov4": 1.0,
+        "mean_dist_any_gt": 0.553,
+        "n_pts": 629,
+        "length_px": 627.82
+      },
+      "gtB": {
+        "best_inst": 6,
+        "best_cov": 1.0,
+        "best_mean_dist": 1.753,
+        "best_min_dist": 1.069,
+        "second_inst": 8,
+        "second_cov": 0.5667,
+        "any_gt_cov4": 1.0,
+        "mean_dist_any_gt": 1.753,
+        "n_pts": 30,
+        "length_px": 28.75
+      }
+    },
+    {
+      "reg": "M4A-Glare",
+      "image": "20240520_020214_2_0_2_1",
+      "a": 15,
+      "b": 22,
+      "visible": true,
+      "ownerA": 10,
+      "ownerB": 12,
+      "xyA": [
+        167.9,
+        335.98
+      ],
+      "xyB": [
+        169.26,
+        347.13
+      ],
+      "features": {
+        "prob": 0.6430574848776806,
+        "gap": 11.238565444946289,
+        "par": 0.9994202843944383,
+        "cos": 0.9928342870172907,
+        "lat": 1.152664778588176,
+        "rms": 0.3080531182047352,
+        "step": 0.29859351769525466,
+        "heat": 0.45128872990608215,
+        "align": 0.9975852966308594,
+        "lo": 14,
+        "guided": false,
+        "near": 2.9586556107602293,
+        "far": 3.739996090916826
+      },
+      "heat_line": {
+        "min_heat": 0.2013,
+        "mean_heat": 0.4366,
+        "max_heat": 0.7013,
+        "frac_gt_035": 0.6667,
+        "frac_gt_050": 0.381
+      },
+      "juncA": {
+        "nearest_inst": 12,
+        "nearest_dist": 13.65,
+        "second_inst": 11,
+        "second_dist": 47.91,
+        "is_near_crossing_12px": false
+      },
+      "juncB": {
+        "nearest_inst": 12,
+        "nearest_dist": 3.32,
+        "second_inst": 11,
+        "second_dist": 47.03,
+        "is_near_crossing_12px": false
+      },
+      "gtA": {
+        "best_inst": 10,
+        "best_cov": 0.7536,
+        "best_mean_dist": 11.025,
+        "best_min_dist": 0.048,
+        "second_inst": 18,
+        "second_cov": 0.0,
+        "any_gt_cov4": 0.7536,
+        "mean_dist_any_gt": 7.468,
+        "n_pts": 345,
+        "length_px": 343.7
+      },
+      "gtB": {
+        "best_inst": 12,
+        "best_cov": 1.0,
+        "best_mean_dist": 1.807,
+        "best_min_dist": 1.036,
+        "second_inst": 18,
+        "second_cov": 0.0,
+        "any_gt_cov4": 1.0,
+        "mean_dist_any_gt": 1.807,
+        "n_pts": 15,
+        "length_px": 13.66
+      }
+    },
+    {
+      "reg": "M4A-LowContrast",
+      "image": "20240520_020214_2_0_2_1",
+      "a": 15,
+      "b": 20,
+      "visible": true,
+      "ownerA": 10,
+      "ownerB": 12,
+      "xyA": [
+        167.91,
+        335.97
+      ],
+      "xyB": [
+        169.28,
+        347.13
+      ],
+      "features": {
+        "prob": 0.6435898455628362,
+        "gap": 11.242682456970215,
+        "par": 0.9994494052127021,
+        "cos": 0.9930352614273101,
+        "lat": 1.1390066778397885,
+        "rms": 0.30804188475268096,
+        "step": 0.3063909458965469,
+        "heat": 0.4478205740451813,
+        "align": 0.9975486993789673,
+        "lo": 14,
+        "guided": false,
+        "near": 2.965081628327178,
+        "far": 3.750982456108296
+      },
+      "heat_line": {
+        "min_heat": 0.1995,
+        "mean_heat": 0.4351,
+        "max_heat": 0.699,
+        "frac_gt_035": 0.6667,
+        "frac_gt_050": 0.381
+      },
+      "juncA": {
+        "nearest_inst": 12,
+        "nearest_dist": 13.66,
+        "second_inst": 11,
+        "second_dist": 47.93,
+        "is_near_crossing_12px": false
+      },
+      "juncB": {
+        "nearest_inst": 12,
+        "nearest_dist": 3.3,
+        "second_inst": 11,
+        "second_dist": 47.05,
+        "is_near_crossing_12px": false
+      },
+      "gtA": {
+        "best_inst": 10,
+        "best_cov": 0.7536,
+        "best_mean_dist": 11.087,
+        "best_min_dist": 0.02,
+        "second_inst": 18,
+        "second_cov": 0.0,
+        "any_gt_cov4": 0.7536,
+        "mean_dist_any_gt": 7.523,
+        "n_pts": 345,
+        "length_px": 343.18
+      },
+      "gtB": {
+        "best_inst": 12,
+        "best_cov": 1.0,
+        "best_mean_dist": 1.792,
+        "best_min_dist": 1.018,
+        "second_inst": 18,
+        "second_cov": 0.0,
+        "any_gt_cov4": 1.0,
+        "mean_dist_any_gt": 1.792,
+        "n_pts": 15,
+        "length_px": 13.66
+      }
+    }
+  ]
+}

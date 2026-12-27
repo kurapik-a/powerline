@@ -1,0 +1,61 @@
+{
+  "commit": "a6ac76d",
+  "date": "2026-12-26",
+  "winner": "D1_long_anchor",
+  "phase1_seed0_arms": [
+    "D1_long_anchor",
+    "D2_empty_ohem",
+    "D3_tt_empty"
+  ],
+  "phase2_seeds": [
+    0,
+    1,
+    2
+  ],
+  "protected_files_verified": 398,
+  "frozen_sources_verified": true,
+  "private_test14": "sealed",
+  "ttpla_splits": [
+    905,
+    109,
+    220
+  ],
+  "ttpla_disjoint": true,
+  "runs_verified": 5,
+  "total_new_steps": 3620,
+  "total_skips": 0,
+  "winner_cross_wires": {
+    "seed0": {
+      "counts": {
+        "same": 34,
+        "unknown": 21,
+        "cross": 1
+      },
+      "cross": 1,
+      "has_020214": false,
+      "has_snow110": false
+    },
+    "seed1": {
+      "counts": {
+        "unknown": 13,
+        "same": 39,
+        "cross": 5
+      },
+      "cross": 5,
+      "has_020214": false,
+      "has_snow110": false
+    },
+    "seed2": {
+      "counts": {
+        "same": 27,
+        "unknown": 13,
+        "cross": 3
+      },
+      "cross": 3,
+      "has_020214": false,
+      "has_snow110": false
+    }
+  },
+  "checksums_count": 73,
+  "checksums_sha256": "c0794c3dccacd21a90daa7c087ee0c2c62f2f128f4af43cf5f9042e20bcb3666"
+}
