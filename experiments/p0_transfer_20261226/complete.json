@@ -1,0 +1,17 @@
+{
+ "commit": "a6ac76d",
+ "weight_pairs": 3,
+ "cases": 540,
+ "policies": 13,
+ "ext_replay_links": 313,
+ "ttpla_split": [
+  905,
+  109,
+  220
+ ],
+ "transfer_steps": 362,
+ "skips": 0,
+ "checksums": 544,
+ "sha256": "df503a31799615657d3de641e38657375f15a6fab615db23215c8b9cdbc0d223",
+ "private_test14": "sealed"
+}
