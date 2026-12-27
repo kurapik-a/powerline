@@ -1,0 +1,15 @@
+{
+  "commit": "337c723",
+  "date": "2026-12-27",
+  "phase1_d1_ttpla_assoc_3seeds": true,
+  "phase2_public_baselines_verified": 4,
+  "phase2_total_skips": 0,
+  "phase3_runtime_benchmark": true,
+  "phase4_frozen_manifest_models": 14,
+  "private_test14": "SEALED_NOT_ACCESSED",
+  "protected_files_verified": 398,
+  "frozen_sources_verified": true,
+  "ttpla_disjoint": true,
+  "checksums_count": 21,
+  "checksums_sha256": "d15ffad09653cd4fddfdb74168330371b072d2a1cfdcac92a9cc9daefca6bfc8"
+}

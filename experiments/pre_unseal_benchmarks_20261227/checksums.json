@@ -1,0 +1,23 @@
+{
+  "experiments/pre_unseal_benchmarks_20261227/benchmark_runtime.py": "80f6c2cb6e8e51469e0d3dcd47a1c8bb1210d9103686116258a58b41f637bd37",
+  "experiments/pre_unseal_benchmarks_20261227/d1_ttpla_assoc_per_seed.csv": "d287e25de36a5baf5891cab2b6f9aff43f19c17bb907d9d8fcd669e5cfab69a7",
+  "experiments/pre_unseal_benchmarks_20261227/d1_vs_d4b_ttpla_assoc_summary.csv": "29ef75af26ff20ec90f8b2eafea809dd57cec14c2a98d44da2c3b9a7d05fa81c",
+  "experiments/pre_unseal_benchmarks_20261227/eval_d1_ttpla_assoc_3seeds.py": "3bfacc8d3c51fcd0317ec5982d5ec7ad726aede07e2c1319614a599a6d84df79",
+  "experiments/pre_unseal_benchmarks_20261227/frozen_manifest_pre_unseal.json": "9749baebf5916038dc4a0244aef0802d906dc38235c3b99a6977762b76533b78",
+  "experiments/pre_unseal_benchmarks_20261227/monitor_baselines/deeplabv3_r50/train_log.jsonl": "c68526f52a5251d097d711aaaf3965bf5b4c8683f3f64d6c4ebc9d188238aece",
+  "experiments/pre_unseal_benchmarks_20261227/monitor_baselines/deeplabv3_r50/val22_summary.json": "92a820fc863f8c3b63b7cafdd279b46b0a1e280bb4ef0cf21a9b7f31e9e10e22",
+  "experiments/pre_unseal_benchmarks_20261227/monitor_baselines/lraspp_mnv3/train_log.jsonl": "bd05f356e5efe91ff318d0d73625cd9aa81962624806c000ae806c5a02730f66",
+  "experiments/pre_unseal_benchmarks_20261227/monitor_baselines/lraspp_mnv3/val22_summary.json": "9c138b53055ba11a78668bd3ba6368012c9565685b7df6d5b5cb82bbc8903a84",
+  "experiments/pre_unseal_benchmarks_20261227/public_baselines_ttpla.csv": "886d0bb697a206fc11b8581ff5af0e4fda346a94cabb398b38bfec0eccdb99ae",
+  "experiments/pre_unseal_benchmarks_20261227/public_baselines_val22.csv": "1c5724bc4c4ec91befae1e504ec5ad33002686b7a0516a1b8ca06e6c59a9f56f",
+  "experiments/pre_unseal_benchmarks_20261227/run_public_baselines.py": "d39b2b05b39320d80a76492359bcc0bc74e3392cbeb8c28f301f1adb3e4f615e",
+  "experiments/pre_unseal_benchmarks_20261227/runtime_benchmark.csv": "973371b62f0f8073d33c051c327686d48d626f325a10a95607f5fca03b3904ec",
+  "experiments/pre_unseal_benchmarks_20261227/ttpla_baselines/deeplabv3_r50/train_log.jsonl": "71ad6271cc5a25c963fec879fcfd7a9362c9b4f77ba01c1a6688e2de32ec91b0",
+  "experiments/pre_unseal_benchmarks_20261227/ttpla_baselines/deeplabv3_r50/ttpla_summary.json": "a4a25383f5859ec74f9dd0acb45f0349b1533a9109e96ac853e686d9eee8dbcf",
+  "experiments/pre_unseal_benchmarks_20261227/ttpla_baselines/lraspp_mnv3/train_log.jsonl": "5d185982dad4c861a2e4bba4baf0f68c00a3d374a4e2c38d773971bcac417308",
+  "experiments/pre_unseal_benchmarks_20261227/ttpla_baselines/lraspp_mnv3/ttpla_summary.json": "6b30f68608228ed1c31b2f0bfa7ab976a4cb58ed7b5b504b52339c3e360d66ed",
+  "experiments/pre_unseal_benchmarks_20261227/verify_pre_unseal.py": "7b6b4dfb3301b61a600d3fb5124168d8f7c0eb109b6fdc39a8f169595974cbf3",
+  "experiments/pre_unseal_benchmarks_20261227/实验报告.md": "8387990450a72b748e6d403cb92c5ddbf1f2f0bd3811f8567cc6ea6e91bd43f6",
+  "experiments/pre_unseal_benchmarks_20261227/实验方案.md": "d0ad0401e2bf64ee475f0a79171058819a3842fd1de4a887293c064374e2d4a8",
+  "experiments/pre_unseal_benchmarks_20261227/封存测试集揭盲前冻结协议.md": "c7b08f2bed19b29384dcb1bbbbc18613f69944a8ad2e8bf77cb1689414dd8d1a"
+}
