@@ -1,0 +1,13 @@
+seed,module,registered_parameters,sample_tensor,mean_abs
+0,sgf_half,4656,sgf_half.gate_conv.weight,0.0229763
+0,sgf_full,1176,sgf_full.gate_conv.weight,0.0260683
+0,strip_half,8736,strip_half.gamma,0.1285131
+0,strip_full,1952,strip_full.gamma,0.3274669
+1,sgf_half,4656,sgf_half.gate_conv.weight,0.0228875
+1,sgf_full,1176,sgf_full.gate_conv.weight,0.0268792
+1,strip_half,8736,strip_half.gamma,0.1276948
+1,strip_full,1952,strip_full.gamma,0.2966584
+2,sgf_half,4656,sgf_half.gate_conv.weight,0.0239906
+2,sgf_full,1176,sgf_full.gate_conv.weight,0.0290504
+2,strip_half,8736,strip_half.gamma,0.1321873
+2,strip_full,1952,strip_full.gamma,0.308212
