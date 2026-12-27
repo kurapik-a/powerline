@@ -1,0 +1,20 @@
+{
+  "commit": "a6ac76d",
+  "seed": 0,
+  "arms": "ABCDE",
+  "reused": "AB",
+  "new_steps": 1086,
+  "skipped": 0,
+  "private_test14": "sealed",
+  "paired": true,
+  "monitor": 22,
+  "m4a": 57,
+  "ttpla": [
+    905,
+    109,
+    220
+  ],
+  "views": 131,
+  "hashes": 221,
+  "sha": "fd79f737836191f554ae24d834a099b60383aca555347cc8560f189caaeaac8c"
+}
