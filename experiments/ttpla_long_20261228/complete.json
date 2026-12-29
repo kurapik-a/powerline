@@ -1,0 +1,23 @@
+{
+ "commit": "0be3e10",
+ "seed": 0,
+ "split": [
+  905,
+  109,
+  220
+ ],
+ "arms": [
+  "yolact",
+  "mask",
+  "seg"
+ ],
+ "additional_steps": 5430,
+ "total_steps": 6516,
+ "skips": 0,
+ "grid_points": 264,
+ "val_rows": 28776,
+ "lock": "ed878999e5f18a7806502a1dd286efe97c8d7f6a2cb4144e8d0aa42f3682cc98",
+ "hashes": 110,
+ "sha256": "dec418fa8fca4c7660d61f23ea3c29b2b9f9e6e1b6f397193a94eb313d8ef41b",
+ "private14": "untouched"
+}

@@ -1,0 +1,20 @@
+{
+ "commit": "0be3e10",
+ "seed": 0,
+ "arms": [
+  "seg",
+  "mask",
+  "yolact"
+ ],
+ "steps": 1086,
+ "skips": 0,
+ "split": [
+  905,
+  109,
+  220
+ ],
+ "verified_maps": 987,
+ "private14": "sealed",
+ "hashes": 1044,
+ "sha256": "e72bdab7c5e737c37d31d0fe2ffdad67e9ac236494449c1c1553e976441fe67d"
+}

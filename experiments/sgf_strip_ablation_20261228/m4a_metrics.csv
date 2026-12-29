@@ -1,0 +1,13 @@
+﻿arm,seed,regime,edge_recall_pct,edge_prec_pct,edge_f1_pct,link_cwsr_pct,link_cross_fp,cat_mean_px,picp_90
+L3_base,0,M4A-Spacer,60.27,96.92,74.33,3.08,2,1.247,87.1
+L3_base,0,M4A-Glare,77.27,95.71,85.51,4.29,3,1.317,90.9
+L3_base,0,M4A-LowContrast,83.33,92.45,87.66,7.55,4,1.323,56.2
+L3_sgf_only,0,M4A-Spacer,79.73,96.2,87.19,3.8,3,1.245,88.7
+L3_sgf_only,0,M4A-Glare,68.18,95.31,79.5,4.69,3,1.375,87.2
+L3_sgf_only,0,M4A-LowContrast,87.67,94.87,91.13,5.13,2,1.35,52.4
+L3_strip_only,0,M4A-Spacer,55.56,92.45,69.41,7.55,4,1.368,87.6
+L3_strip_only,0,M4A-Glare,69.23,91.18,78.7,8.82,6,1.454,86.0
+L3_strip_only,0,M4A-LowContrast,84.51,87.1,85.78,12.9,4,1.106,32.7
+L4_full,0,M4A-Spacer,58.9,93.55,72.29,6.45,4,1.283,87.6
+L4_full,0,M4A-Glare,49.23,92.45,64.25,7.55,4,1.292,89.2
+L4_full,0,M4A-LowContrast,72.6,89.74,80.27,10.26,4,1.194,55.3

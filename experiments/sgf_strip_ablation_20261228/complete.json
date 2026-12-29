@@ -1,0 +1,64 @@
+{
+  "experiment": "sgf_strip_ablation_20261228",
+  "status": "COMPLETE",
+  "seeds": [
+    0
+  ],
+  "protected_files_checked": 398,
+  "protected_hashes_ok": true,
+  "frozen_integrity_ok": true,
+  "sealed_test14_accessed": false,
+  "ttpla_test220_accessed": false,
+  "train_infos": {
+    "L3_base_s0": {
+      "params_M": 13.514,
+      "pretrain_skips": 0,
+      "fine_skips": 0,
+      "final_state_sha256": "a001754e383d4275d8db03d9f43c388deb8a1db60f9991fdce7a9169dbb95ff2"
+    },
+    "L3_sgf_only_s0": {
+      "params_M": 13.519,
+      "pretrain_skips": 0,
+      "fine_skips": 0,
+      "final_state_sha256": "3eb8c47f0ad38f6452966e6b3cd3bf756577316259a097d64e36f0dac1b3d695"
+    },
+    "L3_strip_only_s0": {
+      "params_M": 13.524,
+      "pretrain_skips": 0,
+      "fine_skips": 0,
+      "final_state_sha256": "6c4bef5847972accc9a0fef08e0d431fc74ca59a5187ed35a828b918330da3a0"
+    },
+    "L4_full_s0": {
+      "params_M": 13.53,
+      "pretrain_skips": 0,
+      "fine_skips": 0,
+      "final_state_sha256": "346fb5461e73fc24ac99e6117d4a1f1a6dcc4517ef54ceaf4aa09f166e38dcb7"
+    }
+  },
+  "anchors": {
+    "L3_base_f1_4": {
+      "got": 96.32,
+      "expected": 96.32,
+      "tol": 0.05,
+      "ok": true
+    },
+    "L3_base_empty_arc": {
+      "got": 569.6,
+      "expected": 569.6,
+      "tol": 2.0,
+      "ok": true
+    },
+    "L4_full_f1_4": {
+      "got": 96.64,
+      "expected": 96.64,
+      "tol": 0.05,
+      "ok": true
+    },
+    "L4_full_empty_arc": {
+      "got": 29.1,
+      "expected": 29.1,
+      "tol": 2.0,
+      "ok": true
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "source": "c4f7581620e4d98a212aa57b06b345753dea748745b592405fabf95cf0305533",
+  "freeze": "ed878999e5f18a7806502a1dd286efe97c8d7f6a2cb4144e8d0aa42f3682cc98",
+  "split": "val",
+  "n": 109,
+  "totals": {
+    "yolact": 64.58,
+    "mask": 73.57,
+    "seg": 86.74,
+    "d1": 86.3
+  },
+  "raw": {
+    "source": "c1e85286e9cd53a8b3ff6a7d396a12d074ac004d73e06f3980842dc899933fda",
+    "graph": "6ce3b2866a117de0ab842c615c3440653560a570918bd2326aba92e2b4db0aab",
+    "weight": "07ea13332a2c8e0a340777c85503bc9e7fa56697768dd64330b81cbdc7f44ddb",
+    "seed": 0
+  },
+  "raw_code": "6db4e35f82033daff7806df6bc44a3a78344d3835d139b72f1b3206c758400b1",
+  "metrics": "313999eee1b3a85a66b7804871638c7937e2e05cd9e5cd40e24835db471cbd2c",
+  "labels": "9a06e09442d996f40bccd7abf967f59d65c9e26fd357a06694e837ae3ee85651",
+  "manifest": "ac23e98a3f3212137c12eb29b1b462cb8f1155b4da8a6b7ac747e8f63759fbe2",
+  "cache": "6df4302df6de003675056b0b6ee20bb8e320d71ead8e4a2bb77e14332e66652d",
+  "code": "0be3e10",
+  "seed": 0,
+  "gallery_sha": "86ef5e440d297b45b1c7a0398c1e338dc76fb85b53dfffea4452c015eb4ac882",
+  "views_sha": "ceb640fcca01482cb6e3630c3af83a0ed74a837a49ab262176857402d75c68b4",
+  "views": 981
+}

@@ -1,0 +1,14 @@
+{
+  "arch": "segformer_b0",
+  "seed": 0,
+  "steps": 3145,
+  "weak_steps": 1865,
+  "fine_steps": 1280,
+  "skips": 0,
+  "train_seconds": 1077.9,
+  "params_M": 3.714,
+  "weight_sha256": "0c2d02bbca2b96ca93c7db17772b59de001ef3628af5fc04aefe1123918ef494",
+  "state_sha256": "9aa5233f420412832c08ec86d5b13430edb182aeaaed8a5c263c65391365b5ba",
+  "protected_hashes_ok": true,
+  "frozen_integrity_ok": true
+}

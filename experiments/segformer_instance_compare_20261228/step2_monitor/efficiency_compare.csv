@@ -1,0 +1,3 @@
+﻿model,params_M,GFLOPs_512,peak_vram_MB,frontend_ms,trace_ms,assoc_ms,total_raw_ms,total_full_ms,fps_raw,fps_full
+SegFormer-B0,3.714,15.53,528.1,24.78,32.02,229.93,56.8,254.71,17.6,3.93
+ThinLine-HRNet (L4_v2),13.53,74.64,1209.7,144.33,61.52,117.22,205.85,261.55,4.86,3.82

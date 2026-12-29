@@ -1,0 +1,5 @@
+﻿seed,arm,params,sgf_half_w_norm,sgf_full_w_norm,sgf_half_gate_mean,sgf_full_gate_mean,strip_half_gamma_mean,strip_half_gamma_max,strip_full_gamma_mean,strip_full_gamma_max
+0,L3_base,13513525,,,,,,,,
+0,L3_sgf_only,13519357,2.0316,1.001,0.8319,0.8886,,,,
+0,L3_strip_only,13524213,,,,,0.1178,0.1723,0.3382,0.571
+0,L4_full,13530045,1.9385,1.055,0.829,0.8585,0.1283,0.1976,0.3297,0.5789

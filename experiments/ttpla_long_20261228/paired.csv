@@ -1,0 +1,16 @@
+﻿model,later,earlier,delta_pp,p025,p975
+YOLACT R50,short_calibrated,short_default,55.61361,52.47456,58.64638
+YOLACT R50,selected_default,short_default,2.86099,1.57621,4.23525
+YOLACT R50,selected_calibrated,selected_default,56.17446,52.57851,59.6485
+YOLACT R50,selected_calibrated,short_calibrated,3.42184,1.90304,4.93646
+YOLACT R50,selected_calibrated,short_default,59.03545,55.56127,62.36818
+Mask R-CNN R50-FPN,short_calibrated,short_default,9.86843,7.78572,11.95282
+Mask R-CNN R50-FPN,selected_default,short_default,11.3945,9.31198,13.48929
+Mask R-CNN R50-FPN,selected_calibrated,selected_default,7.5921,5.90849,9.4861
+Mask R-CNN R50-FPN,selected_calibrated,short_calibrated,9.11816,7.66867,10.65235
+Mask R-CNN R50-FPN,selected_calibrated,short_default,18.98659,16.81049,21.22542
+SegFormer-B0,short_calibrated,short_default,0.0,0.0,0.0
+SegFormer-B0,selected_default,short_default,9.5732,8.3221,10.89788
+SegFormer-B0,selected_calibrated,selected_default,-0.12479,-0.37617,0.12343
+SegFormer-B0,selected_calibrated,short_calibrated,9.4484,8.11926,10.83698
+SegFormer-B0,selected_calibrated,short_default,9.4484,8.11926,10.83698
